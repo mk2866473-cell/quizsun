@@ -1,0 +1,59 @@
+export type Grade = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+
+export type Subject =
+  | 'Maths'
+  | 'English'
+  | 'Science'
+  | 'General Knowledge'
+  | 'Geography'
+  | 'History';
+
+export type QuestionTimeLimit = 15 | 30 | 60;
+
+export interface QuizQuestion {
+  id: string;
+  question: string;
+  options: [string, string, string, string];
+  correctIndex: 0 | 1 | 2 | 3;
+  timeLimit: QuestionTimeLimit;
+}
+
+export interface Quiz {
+  id: string;
+  title: string;
+  teacherName?: string;
+  grade: Grade;
+  subject: Subject;
+  questions: QuizQuestion[];
+  isBuiltIn?: boolean;
+  createdAt?: number;
+}
+
+export interface PlayAnswerRecord {
+  questionId: string;
+  questionText: string;
+  options: [string, string, string, string];
+  selectedIndex: number | null;
+  correctIndex: 0 | 1 | 2 | 3;
+  isCorrect: boolean;
+  timedOut: boolean;
+}
+
+export type AppView =
+  | 'home'
+  | 'library'
+  | 'create'
+  | 'my-quizzes'
+  | 'play'
+  | 'result';
+
+export const GRADES: Grade[] = [1, 2, 3, 4, 5, 6, 7, 8];
+
+export const SUBJECTS: Subject[] = [
+  'Maths',
+  'English',
+  'Science',
+  'General Knowledge',
+  'Geography',
+  'History',
+];

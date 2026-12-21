@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Note: Add Sitemap: https://your-domain.example/sitemap.xml once the final domain is decided.
