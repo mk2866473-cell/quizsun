@@ -26,6 +26,8 @@ jobs:
         run: npm install --legacy-peer-deps --no-audit --no-fund
       - name: Build
         run: npm run build -- --base=/quizsun/
+      - name: Fix root-relative asset paths for Pages subpath
+        run: grep -rl '/src/assets' dist | xargs -r sed -i 's|/src/assets|/quizsun/src/assets|g'
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
