@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { Quiz } from '../types/quiz';
 import { buildShareUrl } from '../utils/quizStorage';
+import { getTextDir, hasRtlText } from '../utils/rtl';
 
 interface MyQuizzesPageProps {
   quizzes: Quiz[];
@@ -148,13 +149,18 @@ export function MyQuizzesPage({
                 }`}
               >
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                  <div className="space-y-1 min-w-0">
+                  <div className="space-y-1 min-w-0 flex-1">
                     <div className="flex items-center gap-2.5 flex-wrap">
-                      <h2 className="font-display text-xl font-bold text-slate-900">
+                      <h2
+                        dir={getTextDir(quiz.title)}
+                        className={`font-display text-xl font-bold text-slate-900 ${
+                          hasRtlText(quiz.title) ? 'text-right flex-1 min-w-0' : ''
+                        }`}
+                      >
                         {quiz.title}
                       </h2>
                       {isJustSaved && (
-                        <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700">
+                        <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 shrink-0">
                           <Check className="w-3.5 h-3.5" aria-hidden="true" />
                           Saved
                         </span>
@@ -168,7 +174,10 @@ export function MyQuizzesPage({
                       {quiz.teacherName ? (
                         <>
                           {' '}
-                          <span aria-hidden="true">·</span> By {quiz.teacherName}
+                          <span aria-hidden="true">·</span> By{' '}
+                          <bdi dir={getTextDir(quiz.teacherName)}>
+                            {quiz.teacherName}
+                          </bdi>
                         </>
                       ) : null}
                     </p>

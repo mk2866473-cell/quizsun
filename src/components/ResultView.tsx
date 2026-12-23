@@ -11,6 +11,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { PlayAnswerRecord, Quiz } from '../types/quiz';
+import { getTextDir, hasRtlText } from '../utils/rtl';
 import { playCelebrationSound } from '../utils/soundEffects';
 
 interface ResultViewProps {
@@ -97,12 +98,20 @@ export function ResultView({
             <p className="text-sm font-bold text-blue-600">
               Class {quiz.grade} <span aria-hidden="true">·</span> {quiz.subject}
             </p>
-            <h1 className="font-display text-2xl sm:text-3xl font-bold text-slate-900">
+            <h1
+              dir={getTextDir(quiz.title)}
+              className={`font-display text-2xl sm:text-3xl font-bold text-slate-900 ${
+                hasRtlText(quiz.title) ? 'text-right' : ''
+              }`}
+            >
               {quiz.title}
             </h1>
             {quiz.teacherName && (
               <p className="text-sm text-slate-600">
-                Quiz by {quiz.teacherName}
+                Quiz by{' '}
+                <bdi dir={getTextDir(quiz.teacherName)}>
+                  {quiz.teacherName}
+                </bdi>
               </p>
             )}
           </div>
@@ -190,34 +199,111 @@ export function ResultView({
                       aria-hidden="true"
                     />
                   )}
-                  <div className="space-y-1 flex-1">
-                    <p className="font-semibold text-slate-900 text-base">
+                  <div className="space-y-1.5 flex-1 min-w-0">
+                    <p
+                      dir={getTextDir(rec.questionText)}
+                      className={`font-semibold text-slate-900 text-base ${
+                        hasRtlText(rec.questionText) ? 'text-right' : ''
+                      }`}
+                    >
                       {idx + 1}. {rec.questionText}
                     </p>
-                    <p className="text-sm text-slate-600">
-                      Your answer:{' '}
-                      <span
-                        className={
-                          rec.isCorrect
-                            ? 'font-bold text-emerald-700'
-                            : 'font-bold text-rose-700'
-                        }
-                      >
-                        {rec.selectedIndex !== null
-                          ? `${OPTION_LETTERS[rec.selectedIndex]}. ${rec.options[rec.selectedIndex]}`
-                          : 'Time ran out'}
-                      </span>
-                      {!rec.isCorrect && (
-                        <>
-                          {' '}
-                          <span aria-hidden="true">·</span> Correct answer:{' '}
-                          <span className="font-bold text-emerald-700">
-                            {OPTION_LETTERS[rec.correctIndex]}.{' '}
-                            {rec.options[rec.correctIndex]}
-                          </span>
-                        </>
-                      )}
-                    </p>
+                    {(() => {
+                      const selectedOpt =
+                        rec.selectedIndex !== null
+                          ? rec.options[rec.selectedIndex]
+                          : null;
+                      const correctOpt = rec.options[rec.correctIndex];
+                      const selectedIsRtl = hasRtlText(selectedOpt);
+                      const correctIsRtl = hasRtlText(correctOpt);
+
+                      if (!selectedIsRtl && (!correctIsRtl || rec.isCorrect)) {
+                        return (
+                          <p className="text-sm text-slate-600">
+                            Your answer:{' '}
+                            <span
+                              className={
+                                rec.isCorrect
+                                  ? 'font-bold text-emerald-700'
+                                  : 'font-bold text-rose-700'
+                              }
+                            >
+                              {rec.selectedIndex !== null
+                                ? `${OPTION_LETTERS[rec.selectedIndex]}. ${selectedOpt}`
+                                : 'Time ran out'}
+                            </span>
+                            {!rec.isCorrect && (
+                              <>
+                                {' '}
+                                <span aria-hidden="true">·</span> Correct
+                                answer:{' '}
+                                <span className="font-bold text-emerald-700">
+                                  {OPTION_LETTERS[rec.correctIndex]}.{' '}
+                                  {correctOpt}
+                                </span>
+                              </>
+                            )}
+                          </p>
+                        );
+                      }
+
+                      return (
+                        <div className="text-sm text-slate-600 space-y-1">
+                          <div className="flex flex-wrap items-baseline gap-1.5">
+                            <span className="shrink-0">Your answer:</span>
+                            {rec.selectedIndex !== null ? (
+                              <>
+                                <span
+                                  className={`shrink-0 ${
+                                    rec.isCorrect
+                                      ? 'font-bold text-emerald-700'
+                                      : 'font-bold text-rose-700'
+                                  }`}
+                                >
+                                  {OPTION_LETTERS[rec.selectedIndex]}.
+                                </span>
+                                <span
+                                  dir={getTextDir(selectedOpt)}
+                                  className={`${
+                                    selectedIsRtl
+                                      ? 'flex-1 min-w-0 text-right'
+                                      : ''
+                                  } ${
+                                    rec.isCorrect
+                                      ? 'font-bold text-emerald-700'
+                                      : 'font-bold text-rose-700'
+                                  }`}
+                                >
+                                  {selectedOpt}
+                                </span>
+                              </>
+                            ) : (
+                              <span className="font-bold text-rose-700">
+                                Time ran out
+                              </span>
+                            )}
+                          </div>
+                          {!rec.isCorrect && (
+                            <div className="flex flex-wrap items-baseline gap-1.5">
+                              <span className="shrink-0">Correct answer:</span>
+                              <span className="shrink-0 font-bold text-emerald-700">
+                                {OPTION_LETTERS[rec.correctIndex]}.
+                              </span>
+                              <span
+                                dir={getTextDir(correctOpt)}
+                                className={`font-bold text-emerald-700 ${
+                                  correctIsRtl
+                                    ? 'flex-1 min-w-0 text-right'
+                                    : ''
+                                }`}
+                              >
+                                {correctOpt}
+                              </span>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })()}
                   </div>
                 </div>
               </div>

@@ -17,6 +17,7 @@ import {
   Subject,
   SUBJECTS,
 } from '../types/quiz';
+import { getTextDir, hasRtlText } from '../utils/rtl';
 
 interface CreateQuizPageProps {
   editingQuiz?: Quiz | null;
@@ -219,13 +220,16 @@ export function CreateQuizPage({
               <input
                 id="quiz-title"
                 type="text"
+                dir={getTextDir(title)}
                 value={title}
                 onChange={(e) => {
                   setTitle(e.target.value);
                   if (errorMessage) setErrorMessage(null);
                 }}
                 placeholder="e.g., Fractions & Decimals Practice"
-                className="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base font-medium placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                className={`w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base font-medium placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 ${
+                  hasRtlText(title) ? 'text-right' : ''
+                }`}
               />
             </div>
 
@@ -239,10 +243,13 @@ export function CreateQuizPage({
               <input
                 id="teacher-name"
                 type="text"
+                dir={getTextDir(teacherName)}
                 value={teacherName}
                 onChange={(e) => setTeacherName(e.target.value)}
                 placeholder="e.g., Ms. Sharma"
-                className="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                className={`w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 ${
+                  hasRtlText(teacherName) ? 'text-right' : ''
+                }`}
               />
             </div>
 
@@ -365,10 +372,13 @@ export function CreateQuizPage({
                 <input
                   id={`question-text-${qIdx}`}
                   type="text"
+                  dir={getTextDir(item.question)}
                   value={item.question}
                   onChange={(e) => updateQuestionText(qIdx, e.target.value)}
                   placeholder="Type your question here..."
-                  className="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base font-medium placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600"
+                  className={`w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base font-medium placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 ${
+                    hasRtlText(item.question) ? 'text-right' : ''
+                  }`}
                 />
               </div>
 
@@ -407,6 +417,7 @@ export function CreateQuizPage({
                         </button>
                         <input
                           type="text"
+                          dir={getTextDir(item.options[optIdx])}
                           value={item.options[optIdx]}
                           onChange={(e) =>
                             updateOptionText(qIdx, optIdx, e.target.value)
@@ -415,7 +426,9 @@ export function CreateQuizPage({
                           aria-label={`Question ${qIdx + 1} Option ${
                             OPTION_LABELS[optIdx]
                           }`}
-                          className="flex-1 min-w-0 bg-transparent px-1 py-1.5 text-base text-slate-900 placeholder:text-slate-400 focus:outline-none"
+                          className={`flex-1 min-w-0 bg-transparent px-1 py-1.5 text-base text-slate-900 placeholder:text-slate-400 focus:outline-none ${
+                            hasRtlText(item.options[optIdx]) ? 'text-right' : ''
+                          }`}
                         />
                         {isCorrect && (
                           <span className="text-xs font-bold text-emerald-700 shrink-0 pr-1">

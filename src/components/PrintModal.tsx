@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CheckCircle2, FileText, Key, Printer, X } from 'lucide-react';
 import { Quiz } from '../types/quiz';
+import { getTextDir, hasRtlText } from '../utils/rtl';
 
 interface PrintModalProps {
   quiz: Quiz | null;
@@ -57,7 +58,8 @@ export function PrintModal({
               Print Quiz Material
             </h2>
             <p className="text-sm text-slate-600 mt-0.5">
-              {quiz.title} <span aria-hidden="true">·</span> Class {quiz.grade}{' '}
+              <bdi dir={getTextDir(quiz.title)}>{quiz.title}</bdi>{' '}
+              <span aria-hidden="true">·</span> Class {quiz.grade}{' '}
               <span aria-hidden="true">·</span> {quiz.subject}
             </p>
           </div>
@@ -113,12 +115,20 @@ export function PrintModal({
                 <span>·</span>
                 <span>Class {quiz.grade} {quiz.subject}</span>
               </div>
-              <h1 className="font-display text-2xl font-extrabold text-slate-900">
+              <h1
+                dir={getTextDir(quiz.title)}
+                className={`font-display text-2xl font-extrabold text-slate-900 ${
+                  hasRtlText(quiz.title) ? 'text-right' : ''
+                }`}
+              >
                 {quiz.title}
               </h1>
               {quiz.teacherName && (
                 <p className="text-sm font-medium text-slate-600">
-                  Teacher: {quiz.teacherName}
+                  Teacher:{' '}
+                  <bdi dir={getTextDir(quiz.teacherName)}>
+                    {quiz.teacherName}
+                  </bdi>
                 </p>
               )}
 
@@ -161,7 +171,12 @@ export function PrintModal({
                     key={item.id}
                     className="space-y-2.5 break-inside-avoid pb-4 border-b border-slate-200 last:border-0"
                   >
-                    <p className="font-display font-bold text-slate-900 text-base tabular-nums">
+                    <p
+                      dir={getTextDir(item.question)}
+                      className={`font-display font-bold text-slate-900 text-base tabular-nums ${
+                        hasRtlText(item.question) ? 'text-right' : ''
+                      }`}
+                    >
                       {qIdx + 1}. {item.question}
                     </p>
 
@@ -181,7 +196,14 @@ export function PrintModal({
                             <span className="w-6 h-6 rounded-md bg-slate-100 border border-slate-300 flex items-center justify-center font-bold text-xs shrink-0 text-slate-800">
                               {OPTION_LETTERS[optIdx]}
                             </span>
-                            <span className="flex-1">{optText}</span>
+                            <span
+                              dir={getTextDir(optText)}
+                              className={`flex-1 ${
+                                hasRtlText(optText) ? 'text-right' : ''
+                              }`}
+                            >
+                              {optText}
+                            </span>
                             {isAnswerKey && isCorrect && (
                               <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 shrink-0">
                                 <CheckCircle2 className="w-4 h-4" />

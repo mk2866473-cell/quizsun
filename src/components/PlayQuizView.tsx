@@ -17,6 +17,7 @@ import {
   playCorrectSound,
   playWrongSound,
 } from '../utils/soundEffects';
+import { getTextDir, hasRtlText } from '../utils/rtl';
 
 interface PlayQuizViewProps {
   quiz: Quiz;
@@ -215,12 +216,20 @@ export function PlayQuizView({
                 Class {quiz.grade} <span aria-hidden="true">·</span>{' '}
                 {quiz.subject}
               </p>
-              <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 text-balance">
+              <h1
+                dir={getTextDir(quiz.title)}
+                className={`font-display text-3xl sm:text-4xl font-extrabold text-slate-900 text-balance ${
+                  hasRtlText(quiz.title) ? 'text-right' : ''
+                }`}
+              >
                 {quiz.title}
               </h1>
               {quiz.teacherName && (
                 <p className="text-base text-slate-600 font-medium">
-                  Created by {quiz.teacherName}
+                  Created by{' '}
+                  <bdi dir={getTextDir(quiz.teacherName)}>
+                    {quiz.teacherName}
+                  </bdi>
                 </p>
               )}
             </div>
@@ -305,7 +314,12 @@ export function PlayQuizView({
       {/* Minimal Play Top Bar */}
       <header className="bg-white border-b border-slate-200 px-4 sm:px-6 h-16 flex items-center justify-between gap-4 no-print">
         <div className="min-w-0">
-          <h1 className="font-display text-base sm:text-lg font-bold text-slate-900 truncate">
+          <h1
+            dir={getTextDir(quiz.title)}
+            className={`font-display text-base sm:text-lg font-bold text-slate-900 truncate ${
+              hasRtlText(quiz.title) ? 'text-right' : ''
+            }`}
+          >
             {quiz.title}
           </h1>
           <p className="text-xs sm:text-sm font-semibold text-slate-500 tabular-nums">
@@ -379,7 +393,12 @@ export function PlayQuizView({
 
         {/* Question Card */}
         <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
-          <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">
+          <h2
+            dir={getTextDir(currentQuestion.question)}
+            className={`font-display text-2xl sm:text-3xl font-bold text-slate-900 leading-snug ${
+              hasRtlText(currentQuestion.question) ? 'text-right' : ''
+            }`}
+          >
             {currentQuestion.question}
           </h2>
         </section>
@@ -419,7 +438,12 @@ export function PlayQuizView({
                 <span className="w-10 h-10 rounded-xl bg-black/15 flex items-center justify-center font-display text-lg font-extrabold shrink-0">
                   {OPTION_LETTERS[idx]}
                 </span>
-                <span className="flex-1 text-lg sm:text-xl font-bold leading-snug">
+                <span
+                  dir={getTextDir(optionText)}
+                  className={`flex-1 text-lg sm:text-xl font-bold leading-snug ${
+                    hasRtlText(optionText) ? 'text-right' : 'text-left'
+                  }`}
+                >
                   {optionText}
                 </span>
                 {isAnswered && isCorrectOption && (
@@ -468,11 +492,22 @@ export function PlayQuizView({
                     {userGotItRight ? 'Correct!' : 'Oops!'}
                   </p>
                   <p className="text-sm font-medium">
-                    {userGotItRight
-                      ? 'Great job! Keep going.'
-                      : timedOut
-                        ? `Time's up! The right answer is ${OPTION_LETTERS[currentQuestion.correctIndex]}: ${currentQuestion.options[currentQuestion.correctIndex]}`
-                        : `The right answer is ${OPTION_LETTERS[currentQuestion.correctIndex]}: ${currentQuestion.options[currentQuestion.correctIndex]}`}
+                    {userGotItRight ? (
+                      'Great job! Keep going.'
+                    ) : (
+                      <>
+                        {timedOut ? "Time's up! " : ''}
+                        The right answer is{' '}
+                        {OPTION_LETTERS[currentQuestion.correctIndex]}:{' '}
+                        <bdi
+                          dir={getTextDir(
+                            currentQuestion.options[currentQuestion.correctIndex]
+                          )}
+                        >
+                          {currentQuestion.options[currentQuestion.correctIndex]}
+                        </bdi>
+                      </>
+                    )}
                   </p>
                 </div>
               </div>

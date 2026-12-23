@@ -3,6 +3,7 @@ import QRCode from 'qrcode';
 import { Check, Copy, Download, MessageCircle, X } from 'lucide-react';
 import { Quiz } from '../types/quiz';
 import { buildShareUrl } from '../utils/quizStorage';
+import { getTextDir, hasRtlText } from '../utils/rtl';
 
 interface ShareModalProps {
   quiz: Quiz | null;
@@ -98,7 +99,7 @@ export function ShareModal({ quiz, onClose }: ShareModalProps) {
     >
       <div className="bg-white rounded-3xl border border-slate-200 max-w-md w-full p-6 sm:p-7 space-y-6 shadow-xl">
         <div className="flex items-start justify-between gap-4">
-          <div>
+          <div className="flex-1 min-w-0">
             <h2
               id="share-modal-title"
               className="font-display text-2xl font-extrabold text-slate-900"
@@ -106,7 +107,18 @@ export function ShareModal({ quiz, onClose }: ShareModalProps) {
               Share Quiz
             </h2>
             <p className="text-sm text-slate-600 mt-1">
-              {quiz.title} <span aria-hidden="true">·</span> Class {quiz.grade}
+              <span
+                dir={getTextDir(quiz.title)}
+                className={
+                  hasRtlText(quiz.title)
+                    ? 'block text-right font-medium text-slate-800'
+                    : undefined
+                }
+              >
+                {quiz.title}
+              </span>
+              {!hasRtlText(quiz.title) && <span aria-hidden="true"> · </span>}
+              <span>Class {quiz.grade}</span>
             </p>
           </div>
           <button
@@ -181,7 +193,12 @@ export function ShareModal({ quiz, onClose }: ShareModalProps) {
             {qrDataUrl && (
               <a
                 href={qrDataUrl}
-                download={`${quiz.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-qr.png`}
+                download={`${
+                  quiz.title
+                    .toLowerCase()
+                    .replace(/[^a-z0-9]+/g, '-')
+                    .replace(/^-+|-+$/g, '') || 'quiz'
+                }-qr.png`}
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-700 py-1"
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
