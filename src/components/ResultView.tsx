@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import {
   CheckCircle2,
+  Flame,
   Home,
   PlusCircle,
   Printer,
@@ -14,9 +15,18 @@ import { PlayAnswerRecord, Quiz } from '../types/quiz';
 import { getTextDir, hasRtlText } from '../utils/rtl';
 import { playCelebrationSound } from '../utils/soundEffects';
 
+export interface DailyResultSummary {
+  streak: number;
+  isReplay: boolean;
+  recordedScore: number;
+  recordedTotal: number;
+  isViewingSaved?: boolean;
+}
+
 interface ResultViewProps {
   quiz: Quiz;
   records: PlayAnswerRecord[];
+  dailyResultInfo?: DailyResultSummary | null;
   isMuted: boolean;
   onToggleMute: () => void;
   onPlayAgain: () => void;
@@ -29,6 +39,7 @@ const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
 export function ResultView({
   quiz,
   records,
+  dailyResultInfo,
   isMuted,
   onToggleMute,
   onPlayAgain,
@@ -44,11 +55,11 @@ export function ResultView({
   useEffect(() => {
     if (!celebratedRef.current) {
       celebratedRef.current = true;
-      if (percentage >= 40) {
+      if (percentage >= 40 && !dailyResultInfo?.isViewingSaved) {
         playCelebrationSound(isMuted);
       }
     }
-  }, [percentage, isMuted]);
+  }, [percentage, isMuted, dailyResultInfo?.isViewingSaved]);
 
   let starsEarned = 1;
   if (percentage >= 90) starsEarned = 5;
@@ -96,7 +107,16 @@ export function ResultView({
         <section className="bg-white rounded-3xl border border-slate-200 p-7 sm:p-10 text-center space-y-6 shadow-sm print-card">
           <div className="space-y-1.5">
             <p className="text-sm font-bold text-blue-600">
-              Class {quiz.grade} <span aria-hidden="true">·</span> {quiz.subject}
+              {quiz.isDaily ? (
+                <>
+                  Daily Challenge <span aria-hidden="true">·</span> Class 1–8 Mix
+                </>
+              ) : (
+                <>
+                  Class {quiz.grade} <span aria-hidden="true">·</span>{' '}
+                  {quiz.subject}
+                </>
+              )}
             </p>
             <h1
               dir={getTextDir(quiz.title)}
@@ -148,6 +168,31 @@ export function ResultView({
             </p>
           </div>
 
+          {quiz.isDaily && dailyResultInfo && (
+            <div className="max-w-lg mx-auto rounded-2xl bg-slate-50 border border-slate-200 px-5 py-4 space-y-1.5 text-sm text-slate-700">
+              <p className="font-bold text-slate-900 inline-flex items-center justify-center gap-1.5 tabular-nums">
+                <Flame className="w-4 h-4 text-amber-500 shrink-0" aria-hidden="true" />
+                <span>
+                  Current Streak: {dailyResultInfo.streak}{' '}
+                  {dailyResultInfo.streak === 1 ? 'day' : 'days'}
+                </span>
+              </p>
+              {dailyResultInfo.isReplay && (
+                <p className="font-medium text-slate-700 tabular-nums">
+                  Practice replay — today&apos;s recorded score remains{' '}
+                  <strong>
+                    {dailyResultInfo.recordedScore}/
+                    {dailyResultInfo.recordedTotal}
+                  </strong>
+                  .
+                </p>
+              )}
+              <p className="text-slate-600">
+                Come back tomorrow for a new Daily Quiz!
+              </p>
+            </div>
+          )}
+
           {/* Primary Result Actions */}
           <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 no-print">
             <button
@@ -156,7 +201,7 @@ export function ResultView({
               className="inline-flex items-center justify-center gap-2 px-6 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
             >
               <RotateCcw className="w-5 h-5" aria-hidden="true" />
-              <span>Play Again</span>
+              <span>{quiz.isDaily ? 'Practice Again' : 'Play Again'}</span>
             </button>
 
             <button

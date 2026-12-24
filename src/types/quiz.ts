@@ -26,6 +26,8 @@ export interface Quiz {
   subject: Subject;
   questions: QuizQuestion[];
   isBuiltIn?: boolean;
+  isDaily?: boolean;
+  dailyDateKey?: string;
   createdAt?: number;
 }
 

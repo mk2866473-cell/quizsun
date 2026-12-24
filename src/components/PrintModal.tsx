@@ -59,8 +59,10 @@ export function PrintModal({
             </h2>
             <p className="text-sm text-slate-600 mt-0.5">
               <bdi dir={getTextDir(quiz.title)}>{quiz.title}</bdi>{' '}
-              <span aria-hidden="true">·</span> Class {quiz.grade}{' '}
-              <span aria-hidden="true">·</span> {quiz.subject}
+              <span aria-hidden="true">·</span>{' '}
+              {quiz.isDaily
+                ? 'Class 1–8 Mix'
+                : `Class ${quiz.grade} · ${quiz.subject}`}
             </p>
           </div>
           <button
@@ -113,7 +115,11 @@ export function PrintModal({
               <div className="flex items-center justify-center gap-2 text-blue-700 font-display font-extrabold text-sm tracking-wider uppercase">
                 <span>QuizSun Education</span>
                 <span>·</span>
-                <span>Class {quiz.grade} {quiz.subject}</span>
+                <span>
+                  {quiz.isDaily
+                    ? 'Daily Challenge · Class 1–8 Mix'
+                    : `Class ${quiz.grade} ${quiz.subject}`}
+                </span>
               </div>
               <h1
                 dir={getTextDir(quiz.title)}

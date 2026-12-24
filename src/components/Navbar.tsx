@@ -5,9 +5,15 @@ interface NavbarProps {
   currentView: AppView;
   myQuizCount: number;
   onNavigate: (view: AppView) => void;
+  onOpenDailyQuiz: () => void;
 }
 
-export function Navbar({ currentView, myQuizCount, onNavigate }: NavbarProps) {
+export function Navbar({
+  currentView,
+  myQuizCount,
+  onNavigate,
+  onOpenDailyQuiz,
+}: NavbarProps) {
   const isPlayExperience = currentView === 'play' || currentView === 'result';
 
   if (isPlayExperience) {
@@ -58,6 +64,13 @@ export function Navbar({ currentView, myQuizCount, onNavigate }: NavbarProps) {
               }`}
             >
               Home
+            </button>
+            <button
+              type="button"
+              onClick={onOpenDailyQuiz}
+              className="whitespace-nowrap shrink-0 py-1 border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+            >
+              Daily Quiz
             </button>
             <button
               type="button"

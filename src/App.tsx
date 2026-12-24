@@ -7,10 +7,18 @@ import { MyQuizzesPage } from './components/MyQuizzesPage';
 import { Navbar } from './components/Navbar';
 import { PlayQuizView } from './components/PlayQuizView';
 import { PrintModal } from './components/PrintModal';
-import { ResultView } from './components/ResultView';
+import { DailyResultSummary, ResultView } from './components/ResultView';
 import { ShareModal } from './components/ShareModal';
 import { READY_QUIZZES } from './data/readyQuizzes';
 import { AppView, Grade, PlayAnswerRecord, Quiz } from './types/quiz';
+import {
+  buildDailyQuiz,
+  DailyQuizStatus,
+  formatShortDailyDate,
+  getDailyQuizStatus,
+  getLocalDateKey,
+  recordDailyQuizCompletion,
+} from './utils/dailyQuiz';
 import {
   deleteMyQuiz,
   loadMyQuizzes,
@@ -57,6 +65,32 @@ export default function App() {
   );
   const [isMuted, setIsMuted] = useState(false);
   const [hashError, setHashError] = useState<string | null>(initialHashError);
+  const [todayKey, setTodayKey] = useState<string>(() => getLocalDateKey());
+  const [dailyStatus, setDailyStatus] = useState<DailyQuizStatus>(() =>
+    getDailyQuizStatus(getLocalDateKey())
+  );
+  const [dailyResultInfo, setDailyResultInfo] =
+    useState<DailyResultSummary | null>(null);
+
+  useEffect(() => {
+    setDailyStatus(getDailyQuizStatus(todayKey));
+  }, [todayKey]);
+
+  useEffect(() => {
+    const syncDate = () => {
+      const current = getLocalDateKey();
+      setTodayKey((prev) => (prev === current ? prev : current));
+    };
+
+    const intervalId = window.setInterval(syncDate, 30000);
+    window.addEventListener('focus', syncDate);
+    document.addEventListener('visibilitychange', syncDate);
+    return () => {
+      window.clearInterval(intervalId);
+      window.removeEventListener('focus', syncDate);
+      document.removeEventListener('visibilitychange', syncDate);
+    };
+  }, []);
 
   useEffect(() => {
     const onHashChange = () => {
@@ -94,7 +128,9 @@ export default function App() {
     } else if (view === 'my-quizzes') {
       document.title = 'My Quizzes — QuizSun';
     } else if (view === 'play' && activeQuiz) {
-      document.title = `${activeQuiz.title} (Class ${activeQuiz.grade}) — QuizSun`;
+      document.title = activeQuiz.isDaily
+        ? `${activeQuiz.title} — QuizSun`
+        : `${activeQuiz.title} (Class ${activeQuiz.grade}) — QuizSun`;
     } else if (view === 'result' && activeQuiz) {
       document.title = `Results: ${activeQuiz.title} — QuizSun`;
     } else {
@@ -118,10 +154,46 @@ export default function App() {
 
   const handlePlayQuiz = (quiz: Quiz) => {
     setHashError(null);
+    setDailyResultInfo(null);
     setActiveQuiz(quiz);
     setLastResults([]);
     setPlaySessionKey((k) => k + 1);
     setView('play');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handlePlayDailyQuiz = () => {
+    clearUrlHash();
+    const currentDateKey = getLocalDateKey();
+    setTodayKey(currentDateKey);
+    const dailyQuiz = buildDailyQuiz(READY_QUIZZES, currentDateKey);
+    handlePlayQuiz(dailyQuiz);
+  };
+
+  const handleViewDailyResults = () => {
+    const currentDateKey = getLocalDateKey();
+    const status = getDailyQuizStatus(currentDateKey);
+    setTodayKey(currentDateKey);
+    setDailyStatus(status);
+    if (!status.isCompletedToday || !status.todayRecords) {
+      handlePlayDailyQuiz();
+      return;
+    }
+    const dailyQuiz = buildDailyQuiz(READY_QUIZZES, currentDateKey);
+    setHashError(null);
+    setActiveQuiz({
+      ...dailyQuiz,
+      title: `Daily Quiz · ${formatShortDailyDate(currentDateKey)}`,
+    });
+    setLastResults(status.todayRecords);
+    setDailyResultInfo({
+      streak: status.streak,
+      isReplay: false,
+      recordedScore: status.todayScore ?? 0,
+      recordedTotal: status.todayTotal,
+      isViewingSaved: true,
+    });
+    setView('result');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -161,6 +233,25 @@ export default function App() {
   };
 
   const handleFinishQuiz = (records: PlayAnswerRecord[]) => {
+    if (activeQuiz?.isDaily && activeQuiz.dailyDateKey) {
+      const score = records.filter((r) => r.isCorrect).length;
+      const outcome = recordDailyQuizCompletion(
+        activeQuiz.dailyDateKey,
+        score,
+        activeQuiz.questions.length,
+        records
+      );
+      setTodayKey(getLocalDateKey());
+      setDailyStatus(outcome.status);
+      setDailyResultInfo({
+        streak: outcome.status.streak,
+        isReplay: outcome.wasReplay,
+        recordedScore: outcome.recordedScore,
+        recordedTotal: outcome.recordedTotal,
+      });
+    } else {
+      setDailyResultInfo(null);
+    }
     setLastResults(records);
     setView('result');
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -168,6 +259,11 @@ export default function App() {
 
   const handlePlayAgain = () => {
     if (!activeQuiz) return;
+    if (activeQuiz.isDaily) {
+      handlePlayDailyQuiz();
+      return;
+    }
+    setDailyResultInfo(null);
     setLastResults([]);
     setPlaySessionKey((k) => k + 1);
     setView('play');
@@ -192,6 +288,7 @@ export default function App() {
           currentView={view}
           myQuizCount={myQuizzes.length}
           onNavigate={navigateTo}
+          onOpenDailyQuiz={handlePlayDailyQuiz}
         />
 
         <main className="flex-1">
@@ -223,6 +320,10 @@ export default function App() {
           {view === 'home' && (
             <HomePage
               readyQuizzes={READY_QUIZZES}
+              dailyDateKey={todayKey}
+              dailyStatus={dailyStatus}
+              onPlayDailyQuiz={handlePlayDailyQuiz}
+              onViewDailyResults={handleViewDailyResults}
               onCreateQuiz={() => navigateTo('create')}
               onPlayDemo={handlePlayDemo}
               onBrowseLibrary={handleBrowseLibrary}
@@ -236,7 +337,10 @@ export default function App() {
           {view === 'library' && (
             <LibraryPage
               readyQuizzes={READY_QUIZZES}
+              dailyDateKey={todayKey}
+              dailyStatus={dailyStatus}
               initialGrade={libraryInitialGrade}
+              onPlayDailyQuiz={handlePlayDailyQuiz}
               onPlayQuiz={handlePlayQuiz}
               onShareQuiz={(quiz) => setSharingQuiz(quiz)}
               onPrintWorksheet={(quiz) => openPrint(quiz, 'worksheet')}
@@ -274,6 +378,7 @@ export default function App() {
             <PlayQuizView
               key={`${activeQuiz.id}-${playSessionKey}`}
               quiz={activeQuiz}
+              dailyStatus={activeQuiz.isDaily ? dailyStatus : undefined}
               isMuted={isMuted}
               onToggleMute={() => setIsMuted((m) => !m)}
               onFinish={handleFinishQuiz}
@@ -288,6 +393,7 @@ export default function App() {
             <ResultView
               quiz={activeQuiz}
               records={lastResults}
+              dailyResultInfo={activeQuiz.isDaily ? dailyResultInfo : null}
               isMuted={isMuted}
               onToggleMute={() => setIsMuted((m) => !m)}
               onPlayAgain={handlePlayAgain}

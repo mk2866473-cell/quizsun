@@ -1,12 +1,16 @@
 import { useMemo, useState } from 'react';
-import { RotateCcw, Search } from 'lucide-react';
+import { Calendar, CheckCircle2, Flame, Play, RotateCcw, Search } from 'lucide-react';
 import { Grade, GRADES, Quiz, Subject, SUBJECTS } from '../types/quiz';
+import { DailyQuizStatus, formatShortDailyDate } from '../utils/dailyQuiz';
 import { AdBanner } from './AdBanner';
 import { QuizCard } from './QuizCard';
 
 interface LibraryPageProps {
   readyQuizzes: Quiz[];
+  dailyDateKey: string;
+  dailyStatus: DailyQuizStatus;
   initialGrade?: Grade | 'all';
+  onPlayDailyQuiz: () => void;
   onPlayQuiz: (quiz: Quiz) => void;
   onShareQuiz: (quiz: Quiz) => void;
   onPrintWorksheet: (quiz: Quiz) => void;
@@ -15,7 +19,10 @@ interface LibraryPageProps {
 
 export function LibraryPage({
   readyQuizzes,
+  dailyDateKey,
+  dailyStatus,
   initialGrade = 'all',
+  onPlayDailyQuiz,
   onPlayQuiz,
   onShareQuiz,
   onPrintWorksheet,
@@ -60,6 +67,77 @@ export function LibraryPage({
           print worksheets &amp; answer keys.
         </p>
       </div>
+
+      {/* Compact Daily Quiz Strip */}
+      <section
+        aria-label="Daily Quiz"
+        className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+      >
+        <div className="space-y-1 min-w-0">
+          <p className="text-xs font-bold text-blue-600 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+            <span className="inline-flex items-center gap-1">
+              <Calendar className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <span>Daily Quiz</span>
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>{formatShortDailyDate(dailyDateKey)}</span>
+            {dailyStatus.isCompletedToday && (
+              <>
+                <span aria-hidden="true">·</span>
+                <span className="inline-flex items-center gap-1 text-emerald-700">
+                  <CheckCircle2 className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span>Completed</span>
+                </span>
+              </>
+            )}
+          </p>
+          <p className="font-display text-lg font-bold text-slate-900 tabular-nums">
+            {dailyStatus.isCompletedToday ? (
+              <span className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-0.5">
+                <span>
+                  Score: {dailyStatus.todayScore ?? 0}/{dailyStatus.todayTotal}
+                </span>
+                <span aria-hidden="true" className="text-slate-300">
+                  ·
+                </span>
+                <span className="inline-flex items-center gap-1 text-slate-700">
+                  <Flame className="w-4 h-4 text-amber-500 shrink-0" aria-hidden="true" />
+                  <span>{dailyStatus.streak}-day streak</span>
+                </span>
+              </span>
+            ) : (
+              '10 Mixed Questions from Class 1 to 8'
+            )}
+          </p>
+          {dailyStatus.isCompletedToday && (
+            <p className="text-xs text-slate-600">
+              Come back tomorrow for a new Daily Quiz.
+            </p>
+          )}
+        </div>
+
+        <button
+          type="button"
+          onClick={onPlayDailyQuiz}
+          className={`inline-flex items-center justify-center gap-2 px-5 py-2.5 min-h-[44px] rounded-xl text-sm font-bold transition-colors cursor-pointer whitespace-nowrap shrink-0 self-start sm:self-auto ${
+            dailyStatus.isCompletedToday
+              ? 'bg-slate-100 text-slate-800 hover:bg-slate-200'
+              : 'bg-blue-600 text-white hover:bg-blue-700'
+          }`}
+        >
+          {dailyStatus.isCompletedToday ? (
+            <>
+              <RotateCcw className="w-4 h-4" aria-hidden="true" />
+              <span>Practice Again</span>
+            </>
+          ) : (
+            <>
+              <Play className="w-4 h-4 fill-current" aria-hidden="true" />
+              <span>Play Daily Quiz</span>
+            </>
+          )}
+        </button>
+      </section>
 
       {/* Ad Placeholder — Library Only */}
       <AdBanner slotLabel="Library Sponsor Banner · Curriculum Workbooks & Teacher Tools" />

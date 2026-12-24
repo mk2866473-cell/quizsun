@@ -1,11 +1,27 @@
 import { useState } from 'react';
-import { ArrowRight, Play, PlusCircle, QrCode, ShieldCheck, Zap } from 'lucide-react';
+import {
+  ArrowRight,
+  Calendar,
+  CheckCircle2,
+  Flame,
+  Play,
+  PlusCircle,
+  QrCode,
+  RotateCcw,
+  ShieldCheck,
+  Zap,
+} from 'lucide-react';
 import { Grade, GRADES, Quiz } from '../types/quiz';
+import { DailyQuizStatus, formatDailyDate } from '../utils/dailyQuiz';
 import { AdBanner } from './AdBanner';
 import { QuizCard } from './QuizCard';
 
 interface HomePageProps {
   readyQuizzes: Quiz[];
+  dailyDateKey: string;
+  dailyStatus: DailyQuizStatus;
+  onPlayDailyQuiz: () => void;
+  onViewDailyResults: () => void;
   onCreateQuiz: () => void;
   onPlayDemo: () => void;
   onBrowseLibrary: (gradeFilter?: Grade) => void;
@@ -17,6 +33,10 @@ interface HomePageProps {
 
 export function HomePage({
   readyQuizzes,
+  dailyDateKey,
+  dailyStatus,
+  onPlayDailyQuiz,
+  onViewDailyResults,
   onCreateQuiz,
   onPlayDemo,
   onBrowseLibrary,
@@ -107,6 +127,126 @@ export function HomePage({
                 </div>
               )}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Daily Quiz Section */}
+      <section
+        aria-labelledby="daily-quiz-heading"
+        className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm"
+      >
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-2 flex-1 min-w-0">
+            <p className="text-sm font-bold text-blue-600 flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span className="inline-flex items-center gap-1.5">
+                <Calendar className="w-4 h-4 shrink-0" aria-hidden="true" />
+                <span>Daily Quiz</span>
+              </span>
+              <span aria-hidden="true">·</span>
+              <span>{formatDailyDate(dailyDateKey)}</span>
+              {dailyStatus.isCompletedToday && (
+                <>
+                  <span aria-hidden="true">·</span>
+                  <span className="inline-flex items-center gap-1 text-emerald-700">
+                    <CheckCircle2 className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>Completed</span>
+                  </span>
+                </>
+              )}
+            </p>
+
+            <h2
+              id="daily-quiz-heading"
+              className="font-display text-2xl sm:text-3xl font-bold text-slate-900"
+            >
+              {dailyStatus.isCompletedToday
+                ? "Today's Daily Quiz Completed"
+                : "Today's 10-Question Daily Quiz"}
+            </h2>
+
+            {dailyStatus.isCompletedToday ? (
+              <div className="space-y-1.5">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-base font-semibold text-slate-800 tabular-nums">
+                  <span>
+                    Today&apos;s score:{' '}
+                    <strong className="text-emerald-700">
+                      {dailyStatus.todayScore ?? 0}/{dailyStatus.todayTotal}
+                    </strong>
+                  </span>
+                  <span aria-hidden="true" className="text-slate-300">
+                    ·
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <Flame
+                      className="w-4 h-4 text-amber-500 shrink-0"
+                      aria-hidden="true"
+                    />
+                    <span>
+                      {dailyStatus.streak}-day streak
+                    </span>
+                  </span>
+                </div>
+                <p className="text-sm text-slate-600">
+                  Come back tomorrow for a new Daily Quiz. Replays let you
+                  practice without changing today&apos;s score or streak.
+                </p>
+              </div>
+            ) : (
+              <div className="space-y-1.5">
+                <p className="text-base text-slate-600 max-w-2xl">
+                  10 questions picked deterministically for today from our
+                  Class 1–8 bank. Same challenge for everyone today, fresh
+                  questions every day.
+                </p>
+                {dailyStatus.streak > 0 && (
+                  <p className="text-sm font-semibold text-amber-700 flex items-center gap-1.5 tabular-nums">
+                    <Flame
+                      className="w-4 h-4 text-amber-500 shrink-0"
+                      aria-hidden="true"
+                    />
+                    <span>
+                      Active streak: {dailyStatus.streak}{' '}
+                      {dailyStatus.streak === 1 ? 'day' : 'days'} — finish
+                      today&apos;s quiz to keep it going
+                    </span>
+                  </p>
+                )}
+              </div>
+            )}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            {dailyStatus.isCompletedToday ? (
+              <>
+                {dailyStatus.todayRecords && (
+                  <button
+                    type="button"
+                    onClick={onViewDailyResults}
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
+                  >
+                    <span>View Today&apos;s Results</span>
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={onPlayDailyQuiz}
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-slate-100 text-slate-800 text-sm font-bold hover:bg-slate-200 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
+                >
+                  <RotateCcw className="w-4 h-4" aria-hidden="true" />
+                  <span>Practice Again</span>
+                </button>
+              </>
+            ) : (
+              <button
+                type="button"
+                onClick={onPlayDailyQuiz}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] transition-all shadow-sm cursor-pointer whitespace-nowrap"
+              >
+                <Play className="w-5 h-5 fill-current" aria-hidden="true" />
+                <span>Play Daily Quiz</span>
+              </button>
+            )}
           </div>
         </div>
       </section>

@@ -13,6 +13,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { PlayAnswerRecord, Quiz, QuizQuestion } from '../types/quiz';
+import { DailyQuizStatus } from '../utils/dailyQuiz';
 import {
   playCorrectSound,
   playWrongSound,
@@ -21,6 +22,7 @@ import { getTextDir, hasRtlText } from '../utils/rtl';
 
 interface PlayQuizViewProps {
   quiz: Quiz;
+  dailyStatus?: DailyQuizStatus;
   isMuted: boolean;
   onToggleMute: () => void;
   onFinish: (records: PlayAnswerRecord[]) => void;
@@ -67,6 +69,7 @@ function shuffleQuestionOptions(question: QuizQuestion): QuizQuestion {
 
 export function PlayQuizView({
   quiz,
+  dailyStatus,
   isMuted,
   onToggleMute,
   onFinish,
@@ -213,8 +216,16 @@ export function PlayQuizView({
           <div className="w-full max-w-xl bg-white rounded-3xl border border-slate-200 p-7 sm:p-10 text-center space-y-7 shadow-sm">
             <div className="space-y-2.5">
               <p className="text-sm font-bold text-blue-600 tabular-nums">
-                Class {quiz.grade} <span aria-hidden="true">·</span>{' '}
-                {quiz.subject}
+                {quiz.isDaily ? (
+                  <>
+                    Daily Challenge <span aria-hidden="true">·</span> Class 1–8 Mix
+                  </>
+                ) : (
+                  <>
+                    Class {quiz.grade} <span aria-hidden="true">·</span>{' '}
+                    {quiz.subject}
+                  </>
+                )}
               </p>
               <h1
                 dir={getTextDir(quiz.title)}
@@ -233,6 +244,15 @@ export function PlayQuizView({
                 </p>
               )}
             </div>
+
+            {quiz.isDaily && dailyStatus?.isCompletedToday && (
+              <p className="text-sm font-medium text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-2xl px-4 py-3 tabular-nums">
+                Completed today ({dailyStatus.todayScore ?? 0}/
+                {dailyStatus.todayTotal}) · {dailyStatus.streak}-day streak.
+                Replaying lets you practice without changing today&apos;s score
+                or streak.
+              </p>
+            )}
 
             <div className="grid grid-cols-2 gap-4 bg-slate-50 rounded-2xl border border-slate-200 p-5">
               <div>
@@ -260,17 +280,23 @@ export function PlayQuizView({
                 className="w-full inline-flex items-center justify-center gap-3 px-6 py-4 min-h-[56px] rounded-2xl bg-blue-600 text-white font-display text-xl font-extrabold hover:bg-blue-700 active:scale-[0.98] transition-all shadow-sm cursor-pointer"
               >
                 <Play className="w-6 h-6 fill-current" aria-hidden="true" />
-                <span>Start Quiz</span>
+                <span>
+                  {quiz.isDaily && dailyStatus?.isCompletedToday
+                    ? 'Practice Again'
+                    : 'Start Quiz'}
+                </span>
               </button>
 
-              <button
-                type="button"
-                onClick={() => onShare(quiz)}
-                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-slate-100 text-slate-700 text-sm font-bold hover:bg-slate-200 transition-colors cursor-pointer"
-              >
-                <Share2 className="w-4 h-4" aria-hidden="true" />
-                <span>Share Quiz Link or QR Code</span>
-              </button>
+              {!quiz.isDaily && (
+                <button
+                  type="button"
+                  onClick={() => onShare(quiz)}
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-slate-100 text-slate-700 text-sm font-bold hover:bg-slate-200 transition-colors cursor-pointer"
+                >
+                  <Share2 className="w-4 h-4" aria-hidden="true" />
+                  <span>Share Quiz Link or QR Code</span>
+                </button>
+              )}
 
               <div className="grid grid-cols-2 gap-2 pt-2">
                 <button
