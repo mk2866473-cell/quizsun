@@ -62,7 +62,7 @@ export function LibraryPage({
           Ready Quiz Library
         </h1>
         <p className="text-base sm:text-lg text-slate-600">
-          64 ready-to-play quizzes for Class 1 to 8 across Maths, English,
+          88 ready-to-play quizzes for Class 1 to 8 across Maths, English,
           Science, General Knowledge, Geography, and History. Play online or
           print worksheets &amp; answer keys.
         </p>

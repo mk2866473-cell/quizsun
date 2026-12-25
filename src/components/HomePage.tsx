@@ -119,7 +119,7 @@ export function HomePage({
               ) : (
                 <div className="p-8 text-center">
                   <p className="font-display text-2xl font-bold text-blue-700">
-                    64 Ready Quizzes
+                    88 Ready Quizzes
                   </p>
                   <p className="text-sm text-slate-600 mt-1">
                     Class 1 to 8 · 6 Subjects
