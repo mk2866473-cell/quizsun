@@ -46,7 +46,6 @@ export function HomePage({
   onPrintKey,
 }: HomePageProps) {
   const [selectedGrade, setSelectedGrade] = useState<Grade | 'all'>('all');
-  const [imageError, setImageError] = useState(false);
 
   const displayedQuizzes =
     selectedGrade === 'all'
@@ -107,25 +106,201 @@ export function HomePage({
           </div>
 
           <div className="lg:col-span-5 flex">
-            <div className="w-full rounded-2xl overflow-hidden border border-slate-200 bg-sky-50 min-h-[240px] lg:h-full flex items-center justify-center">
-              {!imageError ? (
-                <img
-                  src="/src/assets/images/quizpop_classroom_hero_1797417943700.jpg"
-                  alt="Colorful classroom desk with books, globe, and learning shapes"
-                  referrerPolicy="no-referrer"
-                  onError={() => setImageError(true)}
-                  className="w-full h-full object-cover"
+            <div className="w-full rounded-2xl overflow-hidden border border-slate-200 bg-gradient-to-br from-sky-50 via-blue-50/70 to-amber-50/80 min-h-[250px] lg:h-full flex items-center justify-center p-4 sm:p-6">
+              <svg
+                viewBox="0 0 420 340"
+                className="w-full h-auto max-w-[380px] select-none"
+                role="img"
+                aria-label="Illustration of stacked books, an open notebook, pencil, stars, and learning shapes"
+              >
+                {/* Soft Background Geometric Halos */}
+                <circle cx="215" cy="165" r="128" fill="#E0F2FE" />
+                <circle cx="322" cy="86" r="46" fill="#FEF3C7" />
+                <circle cx="96" cy="240" r="38" fill="#DBEAFE" />
+
+                {/* Subtle Dot Grid */}
+                <g fill="#93C5FD" opacity="0.55">
+                  <circle cx="52" cy="48" r="3" />
+                  <circle cx="72" cy="48" r="3" />
+                  <circle cx="52" cy="68" r="3" />
+                  <circle cx="72" cy="68" r="3" />
+                  <circle cx="352" cy="264" r="3" />
+                  <circle cx="372" cy="264" r="3" />
+                  <circle cx="352" cy="284" r="3" />
+                  <circle cx="372" cy="284" r="3" />
+                </g>
+
+                {/* Learning Tile: Letter A */}
+                <g transform="translate(56 88) rotate(-8)">
+                  <rect
+                    x="0"
+                    y="0"
+                    width="64"
+                    height="64"
+                    rx="16"
+                    fill="#FFFFFF"
+                    stroke="#BFDBFE"
+                    strokeWidth="2.5"
+                  />
+                  <rect x="7" y="7" width="50" height="50" rx="11" fill="#EFF6FF" />
+                  <text
+                    x="32"
+                    y="42"
+                    textAnchor="middle"
+                    fill="#2563EB"
+                    fontSize="28"
+                    fontWeight="800"
+                    fontFamily="Outfit, sans-serif"
+                  >
+                    A
+                  </text>
+                </g>
+
+                {/* Learning Tile: 1+2 */}
+                <g transform="translate(292 66) rotate(7)">
+                  <rect
+                    x="0"
+                    y="0"
+                    width="74"
+                    height="58"
+                    rx="15"
+                    fill="#FFFFFF"
+                    stroke="#FDE68A"
+                    strokeWidth="2.5"
+                  />
+                  <rect x="6" y="6" width="62" height="46" rx="10" fill="#FFFBEB" />
+                  <text
+                    x="37"
+                    y="36"
+                    textAnchor="middle"
+                    fill="#B45309"
+                    fontSize="22"
+                    fontWeight="800"
+                    fontFamily="Outfit, sans-serif"
+                  >
+                    1+2
+                  </text>
+                </g>
+
+                {/* Geometric Set-Square Triangle */}
+                <g transform="translate(296 178) rotate(12)">
+                  <polygon
+                    points="0,68 68,68 0,0"
+                    fill="#D1FAE5"
+                    stroke="#10B981"
+                    strokeWidth="2.5"
+                    strokeLinejoin="round"
+                  />
+                  <polygon
+                    points="12,56 42,56 12,26"
+                    fill="#FFFFFF"
+                    stroke="#10B981"
+                    strokeWidth="2"
+                    strokeLinejoin="round"
+                  />
+                </g>
+
+                {/* Stacked Books Base */}
+                <g transform="translate(88 232)">
+                  {/* Bottom Green Book */}
+                  <rect
+                    x="8"
+                    y="30"
+                    width="224"
+                    height="30"
+                    rx="8"
+                    fill="#10B981"
+                    stroke="#047857"
+                    strokeWidth="2"
+                  />
+                  <rect x="26" y="36" width="194" height="18" rx="4" fill="#ECFDF5" />
+                  <line x1="56" y1="45" x2="188" y2="45" stroke="#A7F3D0" strokeWidth="2.5" strokeLinecap="round" />
+
+                  {/* Middle Blue Book */}
+                  <rect
+                    x="22"
+                    y="2"
+                    width="196"
+                    height="28"
+                    rx="8"
+                    fill="#2563EB"
+                    stroke="#1D4ED8"
+                    strokeWidth="2"
+                  />
+                  <rect x="38" y="8" width="168" height="16" rx="4" fill="#EFF6FF" />
+                  <line x1="68" y1="16" x2="178" y2="16" stroke="#BFDBFE" strokeWidth="2.5" strokeLinecap="round" />
+                </g>
+
+                {/* Open Book Centerpiece */}
+                <g transform="translate(110 132)">
+                  {/* Book Cover */}
+                  <rect
+                    x="0"
+                    y="12"
+                    width="200"
+                    height="96"
+                    rx="12"
+                    fill="#1E40AF"
+                  />
+                  {/* Left Page */}
+                  <path
+                    d="M10 16 C48 8, 84 10, 100 22 L100 100 C82 90, 46 88, 10 96 Z"
+                    fill="#FFFFFF"
+                    stroke="#DBEAFE"
+                    strokeWidth="2"
+                  />
+                  {/* Right Page */}
+                  <path
+                    d="M190 16 C152 8, 116 10, 100 22 L100 100 C118 90, 154 88, 190 96 Z"
+                    fill="#F8FAFC"
+                    stroke="#DBEAFE"
+                    strokeWidth="2"
+                  />
+                  {/* Page Lines Left */}
+                  <line x1="26" y1="36" x2="82" y2="34" stroke="#93C5FD" strokeWidth="3.5" strokeLinecap="round" />
+                  <line x1="26" y1="50" x2="78" y2="48" stroke="#CBD5E1" strokeWidth="3" strokeLinecap="round" />
+                  <line x1="26" y1="64" x2="84" y2="62" stroke="#CBD5E1" strokeWidth="3" strokeLinecap="round" />
+                  <line x1="26" y1="78" x2="66" y2="76" stroke="#CBD5E1" strokeWidth="3" strokeLinecap="round" />
+                  {/* Page Lines Right */}
+                  <rect x="116" y="30" width="56" height="24" rx="6" fill="#FEF3C7" stroke="#FBBF24" strokeWidth="1.5" />
+                  <line x1="116" y1="66" x2="172" y2="68" stroke="#CBD5E1" strokeWidth="3" strokeLinecap="round" />
+                  <line x1="116" y1="80" x2="158" y2="82" stroke="#CBD5E1" strokeWidth="3" strokeLinecap="round" />
+                </g>
+
+                {/* Angled Classic Pencil */}
+                <g transform="translate(232 92) rotate(32)">
+                  {/* Eraser */}
+                  <rect x="0" y="0" width="16" height="16" rx="4" fill="#FB7185" />
+                  {/* Ferrule */}
+                  <rect x="0" y="13" width="16" height="7" fill="#CBD5E1" />
+                  {/* Body */}
+                  <rect x="0" y="20" width="16" height="74" fill="#FBBF24" stroke="#D97706" strokeWidth="1.5" />
+                  <line x1="5.5" y1="21" x2="5.5" y2="93" stroke="#F59E0B" strokeWidth="1.5" />
+                  <line x1="10.5" y1="21" x2="10.5" y2="93" stroke="#F59E0B" strokeWidth="1.5" />
+                  {/* Wood Cone & Graphite Tip */}
+                  <polygon points="0,94 16,94 8,112" fill="#FDE68A" />
+                  <polygon points="5,105 11,105 8,112" fill="#1E293B" />
+                </g>
+
+                {/* Crisp 5-Point Stars & Sparkle Shapes */}
+                <path
+                  d="M210 42 L215.5 53 L227.5 54.8 L218.8 63.3 L220.8 75.3 L210 69.6 L199.2 75.3 L201.2 63.3 L192.5 54.8 L204.5 53 Z"
+                  fill="#FBBF24"
+                  stroke="#D97706"
+                  strokeWidth="1.5"
+                  strokeLinejoin="round"
                 />
-              ) : (
-                <div className="p-8 text-center">
-                  <p className="font-display text-2xl font-bold text-blue-700">
-                    88 Ready Quizzes
-                  </p>
-                  <p className="text-sm text-slate-600 mt-1">
-                    Class 1 to 8 · 6 Subjects
-                  </p>
-                </div>
-              )}
+                <path
+                  d="M150 68 L153.2 74.5 L160.4 75.5 L155.2 80.5 L156.4 87.6 L150 84.3 L143.6 87.6 L144.8 80.5 L139.6 75.5 L146.8 74.5 Z"
+                  fill="#38BDF8"
+                />
+                <path
+                  d="M72 192 L75.2 198.5 L82.4 199.5 L77.2 204.5 L78.4 211.6 L72 208.3 L65.6 211.6 L66.8 204.5 L61.6 199.5 L68.8 198.5 Z"
+                  fill="#A78BFA"
+                />
+                <circle cx="348" cy="148" r="7" fill="#34D399" />
+                <circle cx="106" cy="56" r="5" fill="#FBBF24" />
+              </svg>
             </div>
           </div>
         </div>
@@ -292,10 +467,10 @@ export function HomePage({
           <button
             type="button"
             onClick={() => setSelectedGrade('all')}
-            className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+            className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
               selectedGrade === 'all'
-                ? 'bg-slate-900 text-white'
-                : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
+                ? 'bg-slate-900 text-white shadow-sm'
+                : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:border-slate-300'
             }`}
           >
             Featured Mix
@@ -305,10 +480,10 @@ export function HomePage({
               key={grade}
               type="button"
               onClick={() => setSelectedGrade(grade)}
-              className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap tabular-nums ${
+              className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap tabular-nums ${
                 selectedGrade === grade
-                  ? 'bg-blue-600 text-white'
-                  : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
+                  ? 'bg-blue-600 text-white shadow-sm'
+                  : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:border-slate-300'
               }`}
             >
               Class {grade}

@@ -71,7 +71,7 @@ export function LibraryPage({
       {/* Compact Daily Quiz Strip */}
       <section
         aria-label="Daily Quiz"
-        className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4"
       >
         <div className="space-y-1 min-w-0">
           <p className="text-xs font-bold text-blue-600 flex flex-wrap items-center gap-x-2 gap-y-0.5">
@@ -143,7 +143,7 @@ export function LibraryPage({
       <AdBanner slotLabel="Library Sponsor Banner · Curriculum Workbooks & Teacher Tools" />
 
       {/* Search & Filters */}
-      <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 space-y-5">
+      <section className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 space-y-5 shadow-sm">
         <div className="flex flex-col sm:flex-row gap-3">
           <div className="relative flex-1">
             <Search
@@ -181,9 +181,9 @@ export function LibraryPage({
             <button
               type="button"
               onClick={() => setGradeFilter('all')}
-              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
                 gradeFilter === 'all'
-                  ? 'bg-slate-900 text-white'
+                  ? 'bg-slate-900 text-white shadow-sm'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
             >
@@ -194,9 +194,9 @@ export function LibraryPage({
                 key={grade}
                 type="button"
                 onClick={() => setGradeFilter(grade)}
-                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap tabular-nums ${
+                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap tabular-nums ${
                   gradeFilter === grade
-                    ? 'bg-blue-600 text-white'
+                    ? 'bg-blue-600 text-white shadow-sm'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
@@ -213,9 +213,9 @@ export function LibraryPage({
             <button
               type="button"
               onClick={() => setSubjectFilter('all')}
-              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
                 subjectFilter === 'all'
-                  ? 'bg-slate-900 text-white'
+                  ? 'bg-slate-900 text-white shadow-sm'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
             >
@@ -226,9 +226,9 @@ export function LibraryPage({
                 key={subject}
                 type="button"
                 onClick={() => setSubjectFilter(subject)}
-                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
                   subjectFilter === subject
-                    ? 'bg-blue-600 text-white'
+                    ? 'bg-blue-600 text-white shadow-sm'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
@@ -261,7 +261,7 @@ export function LibraryPage({
           ))}
         </div>
       ) : (
-        <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-3">
+        <div className="bg-white rounded-3xl border border-slate-200 p-10 text-center space-y-3 shadow-sm">
           <h2 className="font-display text-xl font-bold text-slate-900">
             No matching quizzes found
           </h2>

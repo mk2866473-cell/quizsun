@@ -339,7 +339,7 @@ export function PlayQuizView({
     <div className="min-h-screen bg-slate-50 flex flex-col">
       {/* Minimal Play Top Bar */}
       <header className="bg-white border-b border-slate-200 px-4 sm:px-6 h-16 flex items-center justify-between gap-4 no-print">
-        <div className="min-w-0">
+        <div className="flex-1 min-w-0">
           <h1
             dir={getTextDir(quiz.title)}
             className={`font-display text-base sm:text-lg font-bold text-slate-900 truncate ${

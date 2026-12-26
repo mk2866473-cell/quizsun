@@ -142,19 +142,21 @@ export function MyQuizzesPage({
             return (
               <article
                 key={quiz.id}
-                className={`bg-white rounded-2xl border p-5 sm:p-6 transition-all ${
+                className={`bg-white rounded-2xl border p-5 sm:p-6 shadow-sm hover:border-blue-200 transition-all overflow-hidden ${
                   isJustSaved
                     ? 'border-emerald-400 ring-2 ring-emerald-100'
                     : 'border-slate-200'
                 }`}
               >
-                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                  <div className="space-y-1 min-w-0 flex-1">
-                    <div className="flex items-center gap-2.5 flex-wrap">
+                <div className="flex flex-col gap-4 min-w-0">
+                  <div className="space-y-1.5 min-w-0 w-full">
+                    <div className="flex items-center gap-2.5 flex-wrap min-w-0 w-full">
                       <h2
                         dir={getTextDir(quiz.title)}
-                        className={`font-display text-xl font-bold text-slate-900 ${
-                          hasRtlText(quiz.title) ? 'text-right flex-1 min-w-0' : ''
+                        className={`font-display text-xl font-bold text-slate-900 leading-snug break-words [overflow-wrap:anywhere] max-w-full ${
+                          hasRtlText(quiz.title)
+                            ? 'text-right flex-1 min-w-0'
+                            : 'min-w-0'
                         }`}
                       >
                         {quiz.title}
@@ -166,7 +168,7 @@ export function MyQuizzesPage({
                         </span>
                       )}
                     </div>
-                    <p className="text-sm text-slate-600 tabular-nums">
+                    <p className="text-sm text-slate-600 tabular-nums break-words">
                       Class {quiz.grade} <span aria-hidden="true">·</span>{' '}
                       {quiz.subject} <span aria-hidden="true">·</span>{' '}
                       {quiz.questions.length}{' '}
@@ -183,7 +185,7 @@ export function MyQuizzesPage({
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                  <div className="flex flex-wrap items-center gap-2.5">
                     <button
                       type="button"
                       onClick={() => onPlayQuiz(quiz)}
