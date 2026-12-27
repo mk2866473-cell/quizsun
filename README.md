@@ -2,7 +2,7 @@
 
 Free quizzes for Class 1-10: Maths, English, Science & GK.
 
-- 264 ready-to-play quizzes
+- 288 ready-to-play quizzes
 - Create your own quiz and share it with a link
 - Shuffle questions and options, instant results, printable quizzes
 - No login, no ads
