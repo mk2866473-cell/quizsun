@@ -110,7 +110,7 @@ export function MyQuizzesPage({
               No saved quizzes yet
             </h2>
             <p className="text-slate-600 text-base">
-              Create your first custom quiz in under 2 minutes, or explore 480
+              Create your first custom quiz in under 2 minutes, or explore 504
               ready-to-play quizzes in the library.
             </p>
           </div>
