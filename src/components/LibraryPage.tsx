@@ -2,7 +2,6 @@ import { useMemo, useState } from 'react';
 import { Calendar, CheckCircle2, Flame, Play, RotateCcw, Search } from 'lucide-react';
 import { Grade, GRADES, Quiz, Subject, SUBJECTS } from '../types/quiz';
 import { DailyQuizStatus, formatShortDailyDate } from '../utils/dailyQuiz';
-import { AdBanner } from './AdBanner';
 import { QuizCard } from './QuizCard';
 
 interface LibraryPageProps {
@@ -138,9 +137,6 @@ export function LibraryPage({
           )}
         </button>
       </section>
-
-      {/* Ad Placeholder — Library Only */}
-      <AdBanner slotLabel="Library Sponsor Banner · Curriculum Workbooks & Teacher Tools" />
 
       {/* Search & Filters */}
       <section className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 space-y-5 shadow-sm">

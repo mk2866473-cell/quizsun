@@ -1300,7 +1300,7 @@ export const READY_QUIZZES: Quiz[] = [
     ],
   },
   {
-    id: 'c1-gk-2',
+    id: 'c1-gk-3',
     title: 'Safety & Good Community Habits',
     grade: 1,
     subject: 'General Knowledge',
@@ -1557,7 +1557,7 @@ export const READY_QUIZZES: Quiz[] = [
 
   // --- Class 6 ---
   {
-    id: 'c6-geo-2',
+    id: 'c6-geo-3',
     title: 'Rivers, Valleys & Plateaus',
     grade: 6,
     subject: 'Geography',
@@ -1713,7 +1713,7 @@ export const READY_QUIZZES: Quiz[] = [
     ],
   },
   {
-    id: 'c8-hist-2',
+    id: 'c8-hist-3',
     title: 'The Cold War & Space Age',
     grade: 8,
     subject: 'History',

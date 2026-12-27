@@ -13,7 +13,6 @@ import {
 } from 'lucide-react';
 import { Grade, GRADES, Quiz } from '../types/quiz';
 import { DailyQuizStatus, formatDailyDate } from '../utils/dailyQuiz';
-import { AdBanner } from './AdBanner';
 import { QuizCard } from './QuizCard';
 
 interface HomePageProps {
@@ -425,9 +424,6 @@ export function HomePage({
           </div>
         </div>
       </section>
-
-      {/* Ad Placeholder — Homepage Only */}
-      <AdBanner slotLabel="Homepage Sponsor Banner · Kid-Safe Classroom Supplies & Books" />
 
       {/* Ready-Quiz Library Preview Grid */}
       <section aria-labelledby="ready-library-heading" className="space-y-6">
