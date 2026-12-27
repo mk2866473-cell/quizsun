@@ -1,4 +1,4 @@
-export type Grade = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+export type Grade = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
 
 export type Subject =
   | 'Maths'
@@ -49,7 +49,7 @@ export type AppView =
   | 'play'
   | 'result';
 
-export const GRADES: Grade[] = [1, 2, 3, 4, 5, 6, 7, 8];
+export const GRADES: Grade[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
 export const SUBJECTS: Subject[] = [
   'Maths',

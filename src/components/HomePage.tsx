@@ -59,7 +59,7 @@ export function HomePage({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
           <div className="lg:col-span-7 flex flex-col justify-center">
             <p className="text-sm font-bold text-blue-600 mb-3">
-              For Teachers &amp; Students · Class 1 to 8 · 100% Free
+              For Teachers &amp; Students · Class 1 to 10 · 100% Free
             </p>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-[1.15] tracking-tight text-balance">
               FREE Quiz Maker — Create a Quiz in 2 Minutes
@@ -371,7 +371,7 @@ export function HomePage({
               <div className="space-y-1.5">
                 <p className="text-base text-slate-600 max-w-2xl">
                   10 questions picked deterministically for today from our
-                  Class 1–8 bank. Same challenge for everyone today, fresh
+                  Class 1–10 bank. Same challenge for everyone today, fresh
                   questions every day.
                 </p>
                 {dailyStatus.streak > 0 && (
@@ -495,7 +495,7 @@ export function HomePage({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {displayedQuizzes.map((quiz) => (
             <QuizCard
-              key={quiz.id}
+              key={`${quiz.id}-${quiz.title}`}
               quiz={quiz}
               onPlay={onPlayQuiz}
               onShare={onShareQuiz}

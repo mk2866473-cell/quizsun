@@ -45,6 +45,8 @@ const GRADE_ACCENT_COLORS: Record<Grade, string> = {
   6: 'text-teal-700',
   7: 'text-indigo-700',
   8: 'text-rose-700',
+  9: 'text-cyan-700',
+  10: 'text-fuchsia-700',
 };
 
 export function QuizCard({

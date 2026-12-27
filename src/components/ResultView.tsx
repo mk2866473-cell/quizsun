@@ -109,7 +109,7 @@ export function ResultView({
             <p className="text-sm font-bold text-blue-600">
               {quiz.isDaily ? (
                 <>
-                  Daily Challenge <span aria-hidden="true">·</span> Class 1–8 Mix
+                  Daily Challenge <span aria-hidden="true">·</span> Class 1–10 Mix
                 </>
               ) : (
                 <>

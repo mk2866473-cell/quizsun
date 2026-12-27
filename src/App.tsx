@@ -116,11 +116,11 @@ export default function App() {
 
   useEffect(() => {
     const defaultTitle =
-      'QuizSun — Free Quizzes for Class 1–8: Maths, English, Science & GK';
+      'QuizSun — Free Quizzes for Class 1–10: Maths, English, Science & GK';
     if (view === 'home') {
       document.title = defaultTitle;
     } else if (view === 'library') {
-      document.title = 'Ready Quiz Library (Class 1–8) — QuizSun';
+      document.title = 'Ready Quiz Library (Class 1–10) — QuizSun';
     } else if (view === 'create') {
       document.title = editingQuiz
         ? `Edit "${editingQuiz.title}" — QuizSun`
@@ -406,7 +406,7 @@ export default function App() {
         {!isPlayExperience && (
           <footer className="border-t border-slate-200 bg-white py-6 px-4 sm:px-6 text-center text-sm text-slate-500 mb-16 md:mb-0 no-print">
             <p>
-              QuizSun — Free quiz maker for Class 1 to 8 teachers &amp; students.
+              QuizSun — Free quiz maker for Class 1 to 10 teachers &amp; students.
               Quizzes save locally in your browser.
             </p>
           </footer>

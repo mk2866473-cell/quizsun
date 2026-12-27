@@ -62,7 +62,7 @@ export function LibraryPage({
           Ready Quiz Library
         </h1>
         <p className="text-base sm:text-lg text-slate-600">
-          112 ready-to-play quizzes for Class 1 to 8 across Maths, English,
+          120 ready-to-play quizzes for Class 1 to 10 across Maths, English,
           Science, General Knowledge, Geography, and History. Play online or
           print worksheets &amp; answer keys.
         </p>
@@ -106,7 +106,7 @@ export function LibraryPage({
                 </span>
               </span>
             ) : (
-              '10 Mixed Questions from Class 1 to 8'
+              '10 Mixed Questions from Class 1 to 10'
             )}
           </p>
           {dailyStatus.isCompletedToday && (
@@ -251,7 +251,7 @@ export function LibraryPage({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredQuizzes.map((quiz) => (
             <QuizCard
-              key={quiz.id}
+              key={`${quiz.id}-${quiz.title}`}
               quiz={quiz}
               onPlay={onPlayQuiz}
               onShare={onShareQuiz}
