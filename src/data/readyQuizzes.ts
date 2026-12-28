@@ -11149,7 +11149,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c1-sci-24',
     title: 'Baby Animals, Plant Leaves & Five Senses',
     grade: 1,
-    subject: 'Maths',
+    subject: 'Science',
     isBuiltIn: true,
     questions: [
       q('c1sc2401', 'What is a baby duckling called when it hatches?', ['A calf', 'A puppy', 'A duckling', 'A kitten'], 2, 15),
@@ -11168,7 +11168,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c2-math-24',
     title: 'Subtracting Tens, Coin Values & Shape Faces',
     grade: 2,
-    subject: 'Science',
+    subject: 'Maths',
     isBuiltIn: true,
     questions: [
       q('c2ma2401', 'What is 80 minus 30?', ['50', '60', '40', '70'], 0, 15),
@@ -11206,7 +11206,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c3-sci-24',
     title: 'States of Water, Insect Metamorphosis & Soil Erosion',
     grade: 3,
-    subject: 'General Knowledge',
+    subject: 'Science',
     isBuiltIn: true,
     questions: [
       q('c3sc2401', 'What is water in its solid state called?', ['Ice', 'Steam', 'Gas', 'Vapor'], 0, 15),
@@ -11358,7 +11358,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c7-eng-24',
     title: 'Active vs Passive Voice, Subjunctive Mood & Gerunds',
     grade: 7,
-    subject: 'Maths',
+    subject: 'English',
     isBuiltIn: true,
     questions: [
       q('c7en2401', 'Which sentence is written in the PASSIVE voice?', ['The delicious cake was baked by chef Maria.', 'Chef Maria baked a delicious cake.', 'The children ate all the cookies.', 'The dog chased the squirrel.'], 0, 30),
@@ -11605,7 +11605,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c1-hist-25',
     title: 'Old Storytellers, Campfires & Family Helpers',
     grade: 1,
-    subject: 'Maths',
+    subject: 'History',
     isBuiltIn: true,
     questions: [
       q('c1hi2501', 'Before books and televisions were invented long ago, how did elders share stories with children after dark?', ['Reading newspapers on phones', 'Watching tablets', 'Gathering around warm campfires to tell stories aloud', 'Listening to radios'], 2, 15),
@@ -11814,7 +11814,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c7-math-25',
     title: 'Linear Equations, Angle Bisectors & Probability Fractions',
     grade: 7,
-    subject: 'History',
+    subject: 'Maths',
     isBuiltIn: true,
     questions: [
       q('c7ma2501', 'Solve for x: 3x + 5 = 20.', ['x = 5', 'x = 6', 'x = 4', 'x = 7'], 0, 30),
@@ -11928,7 +11928,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c9-hist-21',
     title: 'The Italian Renaissance Guilds, Florence Banking & Venetian Fleets',
     grade: 9,
-    subject: 'General Knowledge',
+    subject: 'History',
     isBuiltIn: true,
     questions: [
       q('c9hi2101', 'Which wealthy banking family dominated Florentine politics and generously financed Renaissance artists and humanists?', ['The Medici family', 'The Borgia family', 'The Sforza family', 'The Hapsburg family'], 0, 15),
@@ -11985,7 +11985,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c10-gk-20',
     title: 'International Monetary Fund, Arctic Council & Quantum Computing',
     grade: 10,
-    subject: 'History',
+    subject: 'General Knowledge',
     isBuiltIn: true,
     questions: [
       q('c10gk2001', 'In which city is the headquarters of the International Monetary Fund (IMF) and the World Bank Group located?', ['New York City', 'Geneva', 'Washington, D.C.', 'London'], 2, 15),
@@ -12004,7 +12004,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c10-geo-22',
     title: 'Continental Rift Valleys, Thermohaline Circulation & Urban Heat Islands',
     grade: 10,
-    subject: 'Maths',
+    subject: 'Geography',
     isBuiltIn: true,
     questions: [
       q('c10ge2201', 'Along which major geological fault system is the African continent actively diverging and splitting into two separate tectonic plates?', ['The East African Rift System', 'The Mid-Atlantic Ridge', 'The Mariana Trench', 'The Rhine Graben'], 0, 30),
@@ -12023,7 +12023,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c10-hist-22',
     title: 'The Meiji Charter Oath, The Scramble for Africa & The Berlin Conference',
     grade: 10,
-    subject: 'General Knowledge',
+    subject: 'History',
     isBuiltIn: true,
     questions: [
       q('c10hi2201', 'What 1884–1885 diplomatic conference convened by German Chancellor Otto von Bismarck regulated European colonization and trade in Africa without African representation?', ['The Treaty of Versailles', 'The Congress of Vienna', 'The Berlin Conference', 'The Geneva Convention'], 2, 30),
@@ -12042,7 +12042,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c1-math-26',
     title: 'Addition Facts, Shapes & Missing Numbers',
     grade: 1,
-    subject: 'General Knowledge',
+    subject: 'Maths',
     isBuiltIn: true,
     questions: [
       q('c1ma2601', 'What is 5 + 4?', ['9', '8', '10', '7'], 0, 15),
@@ -12080,7 +12080,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c2-sci-26',
     title: 'Animal coverings, Plant Parts & Weather',
     grade: 2,
-    subject: 'Geography',
+    subject: 'Science',
     isBuiltIn: true,
     questions: [
       q('c2sc2601', 'What do birds have covering their bodies to help them fly?', ['Feathers', 'Fur', 'Scales', 'Shells'], 0, 15),
@@ -12498,7 +12498,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c1-math-27',
     title: 'Subtraction Facts, Number Patterns & Coins',
     grade: 1,
-    subject: 'General Knowledge',
+    subject: 'Maths',
     isBuiltIn: true,
     questions: [
       q('c1ma2701', 'What is 9 minus 4?', ['5', '4', '6', '3'], 0, 15),
@@ -12536,7 +12536,7 @@ export const READY_QUIZZES: Quiz[] = [
     id: 'c2-sci-27',
     title: 'Plant Needs, Life Cycles & Habitats',
     grade: 2,
-    subject: 'Geography',
+    subject: 'Science',
     isBuiltIn: true,
     questions: [
       q('c2sc2701', 'What three things do green plants need to grow healthy?', ['Sunlight, water, and soil nutrients', 'Candy, soda, and salt', 'Darkness, ice, and metal', 'Plastic, stones, and glass'], 0, 15),
