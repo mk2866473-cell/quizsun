@@ -1,9 +1,16 @@
-import { BookOpen, FolderHeart, Home, PlusCircle } from 'lucide-react';
+import {
+  BookOpen,
+  ClipboardCheck,
+  FolderHeart,
+  Home,
+  PlusCircle,
+} from 'lucide-react';
 import { AppView } from '../types/quiz';
 
 interface NavbarProps {
   currentView: AppView;
   myQuizCount: number;
+  teacherResultCount?: number;
   onNavigate: (view: AppView) => void;
   onOpenDailyQuiz: () => void;
 }
@@ -11,6 +18,7 @@ interface NavbarProps {
 export function Navbar({
   currentView,
   myQuizCount,
+  teacherResultCount = 0,
   onNavigate,
   onOpenDailyQuiz,
 }: NavbarProps) {
@@ -23,13 +31,13 @@ export function Navbar({
   return (
     <>
       <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 no-print">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6">
           {/* Zone 1: Brand wordmark */}
           <button
             type="button"
             onClick={() => onNavigate('home')}
             aria-label="QuizSun Home"
-            className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-lg py-1"
+            className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 rounded-lg py-1 cursor-pointer"
           >
             <span className="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-sm">
               <svg
@@ -52,15 +60,16 @@ export function Navbar({
           {/* Zone 2: Concise single-line nav links */}
           <nav
             aria-label="Main navigation"
-            className="hidden md:flex items-center gap-7 text-sm font-semibold"
+            className="hidden md:flex items-center gap-6 text-sm font-semibold"
           >
             <button
               type="button"
               onClick={() => onNavigate('home')}
-              className={`whitespace-nowrap shrink-0 py-1 border-b-2 transition-colors cursor-pointer ${
+              aria-current={currentView === 'home' ? 'page' : undefined}
+              className={`whitespace-nowrap shrink-0 py-1.5 rounded-md border-b-2 transition-colors motion-reduce:transition-none cursor-pointer ${
                 currentView === 'home'
-                  ? 'border-blue-600 text-blue-600'
-                  : 'border-transparent text-slate-600 hover:text-slate-900'
+                  ? 'border-blue-600 text-blue-700'
+                  : 'border-transparent text-slate-700 hover:text-slate-900'
               }`}
             >
               Home
@@ -68,17 +77,18 @@ export function Navbar({
             <button
               type="button"
               onClick={onOpenDailyQuiz}
-              className="whitespace-nowrap shrink-0 py-1 border-b-2 border-transparent text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+              className="whitespace-nowrap shrink-0 py-1.5 rounded-md border-b-2 border-transparent text-slate-700 hover:text-slate-900 transition-colors motion-reduce:transition-none cursor-pointer"
             >
               Daily Quiz
             </button>
             <button
               type="button"
               onClick={() => onNavigate('library')}
-              className={`whitespace-nowrap shrink-0 py-1 border-b-2 transition-colors cursor-pointer ${
+              aria-current={currentView === 'library' ? 'page' : undefined}
+              className={`whitespace-nowrap shrink-0 py-1.5 rounded-md border-b-2 transition-colors motion-reduce:transition-none cursor-pointer ${
                 currentView === 'library'
-                  ? 'border-blue-600 text-blue-600'
-                  : 'border-transparent text-slate-600 hover:text-slate-900'
+                  ? 'border-blue-600 text-blue-700'
+                  : 'border-transparent text-slate-700 hover:text-slate-900'
               }`}
             >
               Quiz Library
@@ -86,13 +96,27 @@ export function Navbar({
             <button
               type="button"
               onClick={() => onNavigate('my-quizzes')}
-              className={`whitespace-nowrap shrink-0 py-1 border-b-2 transition-colors cursor-pointer tabular-nums ${
+              aria-current={currentView === 'my-quizzes' ? 'page' : undefined}
+              className={`whitespace-nowrap shrink-0 py-1.5 rounded-md border-b-2 transition-colors motion-reduce:transition-none cursor-pointer tabular-nums ${
                 currentView === 'my-quizzes'
-                  ? 'border-blue-600 text-blue-600'
-                  : 'border-transparent text-slate-600 hover:text-slate-900'
+                  ? 'border-blue-600 text-blue-700'
+                  : 'border-transparent text-slate-700 hover:text-slate-900'
               }`}
             >
               My Quizzes{myQuizCount > 0 ? ` (${myQuizCount})` : ''}
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('teacher-results')}
+              aria-current={currentView === 'teacher-results' ? 'page' : undefined}
+              className={`whitespace-nowrap shrink-0 py-1.5 rounded-md border-b-2 transition-colors motion-reduce:transition-none cursor-pointer tabular-nums ${
+                currentView === 'teacher-results'
+                  ? 'border-blue-600 text-blue-700'
+                  : 'border-transparent text-slate-700 hover:text-slate-900'
+              }`}
+            >
+              Teacher Results
+              {teacherResultCount > 0 ? ` (${teacherResultCount})` : ''}
             </button>
           </nav>
 
@@ -101,7 +125,8 @@ export function Navbar({
             <button
               type="button"
               onClick={() => onNavigate('create')}
-              className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 active:scale-[0.98] transition-all whitespace-nowrap shrink-0 shadow-sm cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2"
+              aria-current={currentView === 'create' ? 'page' : undefined}
+              className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all whitespace-nowrap shrink-0 shadow-sm cursor-pointer"
             >
               <PlusCircle className="w-4 h-4" aria-hidden="true" />
               <span>Create Quiz</span>
@@ -115,12 +140,14 @@ export function Navbar({
         aria-label="Mobile navigation"
         className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 no-print"
       >
-        <div className="grid grid-cols-4 h-16 items-center">
+        <div className="grid grid-cols-5 h-16 items-center">
           <button
             type="button"
             onClick={() => onNavigate('home')}
-            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors ${
-              currentView === 'home' ? 'text-blue-600' : 'text-slate-600'
+            aria-current={currentView === 'home' ? 'page' : undefined}
+            aria-label="Home"
+            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors motion-reduce:transition-none focus-visible:outline-offset-[-3px] cursor-pointer ${
+              currentView === 'home' ? 'text-blue-700' : 'text-slate-700'
             }`}
           >
             <Home className="w-5 h-5 mb-0.5" aria-hidden="true" />
@@ -129,8 +156,10 @@ export function Navbar({
           <button
             type="button"
             onClick={() => onNavigate('library')}
-            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors ${
-              currentView === 'library' ? 'text-blue-600' : 'text-slate-600'
+            aria-current={currentView === 'library' ? 'page' : undefined}
+            aria-label="Quiz Library"
+            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors motion-reduce:transition-none focus-visible:outline-offset-[-3px] cursor-pointer ${
+              currentView === 'library' ? 'text-blue-700' : 'text-slate-700'
             }`}
           >
             <BookOpen className="w-5 h-5 mb-0.5" aria-hidden="true" />
@@ -139,8 +168,10 @@ export function Navbar({
           <button
             type="button"
             onClick={() => onNavigate('create')}
-            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors ${
-              currentView === 'create' ? 'text-blue-600' : 'text-slate-600'
+            aria-current={currentView === 'create' ? 'page' : undefined}
+            aria-label="Create Quiz"
+            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors motion-reduce:transition-none focus-visible:outline-offset-[-3px] cursor-pointer ${
+              currentView === 'create' ? 'text-blue-700' : 'text-slate-700'
             }`}
           >
             <PlusCircle className="w-5 h-5 mb-0.5" aria-hidden="true" />
@@ -149,12 +180,30 @@ export function Navbar({
           <button
             type="button"
             onClick={() => onNavigate('my-quizzes')}
-            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors tabular-nums ${
-              currentView === 'my-quizzes' ? 'text-blue-600' : 'text-slate-600'
+            aria-current={currentView === 'my-quizzes' ? 'page' : undefined}
+            aria-label={`Saved Quizzes${myQuizCount > 0 ? ` (${myQuizCount})` : ''}`}
+            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors motion-reduce:transition-none focus-visible:outline-offset-[-3px] tabular-nums cursor-pointer ${
+              currentView === 'my-quizzes' ? 'text-blue-700' : 'text-slate-700'
             }`}
           >
             <FolderHeart className="w-5 h-5 mb-0.5" aria-hidden="true" />
             <span>Saved{myQuizCount > 0 ? ` (${myQuizCount})` : ''}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('teacher-results')}
+            aria-current={currentView === 'teacher-results' ? 'page' : undefined}
+            aria-label={`Teacher Results${teacherResultCount > 0 ? ` (${teacherResultCount})` : ''}`}
+            className={`flex flex-col items-center justify-center h-full min-h-[44px] text-[11px] font-semibold transition-colors motion-reduce:transition-none focus-visible:outline-offset-[-3px] tabular-nums cursor-pointer ${
+              currentView === 'teacher-results'
+                ? 'text-blue-700'
+                : 'text-slate-700'
+            }`}
+          >
+            <ClipboardCheck className="w-5 h-5 mb-0.5" aria-hidden="true" />
+            <span>
+              Results{teacherResultCount > 0 ? ` (${teacherResultCount})` : ''}
+            </span>
           </button>
         </div>
       </nav>

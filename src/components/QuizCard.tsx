@@ -61,7 +61,7 @@ export function QuizCard({
   const gradeAccent = GRADE_ACCENT_COLORS[quiz.grade];
 
   return (
-    <article className="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between gap-4 shadow-sm hover:border-blue-300 hover:shadow-md hover:-translate-y-0.5 transition-all duration-150">
+    <article className="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between gap-4 shadow-sm hover:border-blue-300 hover:shadow-md hover:-translate-y-0.5 motion-reduce:hover:translate-y-0 motion-reduce:transition-none transition-all duration-150">
       <div className="flex items-start gap-3.5">
         <div
           className={`w-11 h-11 rounded-xl ${style.bg} ${style.text} flex items-center justify-center shrink-0`}
@@ -89,7 +89,7 @@ export function QuizCard({
             type="button"
             onClick={() => onPlay(quiz)}
             aria-label={`Play ${quiz.title}`}
-            className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 active:scale-[0.98] transition-all duration-150 cursor-pointer whitespace-nowrap shadow-xs"
+            className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all duration-150 cursor-pointer whitespace-nowrap shadow-xs"
           >
             <Play className="w-4 h-4 fill-current" aria-hidden="true" />
             <span>Play Quiz</span>
@@ -98,7 +98,7 @@ export function QuizCard({
             type="button"
             onClick={() => onShare(quiz)}
             aria-label={`Share ${quiz.title}`}
-            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 min-h-[44px] min-w-[44px] rounded-xl bg-slate-100 text-slate-700 text-sm font-semibold hover:bg-slate-200 active:scale-[0.98] transition-all duration-150 cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 min-h-[44px] min-w-[44px] rounded-xl bg-slate-100 text-slate-700 text-sm font-semibold hover:bg-slate-200 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all duration-150 cursor-pointer whitespace-nowrap"
           >
             <Share2 className="w-4 h-4" aria-hidden="true" />
             <span>Share</span>

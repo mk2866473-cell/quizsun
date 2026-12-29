@@ -110,7 +110,7 @@ export function MyQuizzesPage({
               No saved quizzes yet
             </h2>
             <p className="text-slate-600 text-base">
-              Create your first custom quiz in under 2 minutes, or explore 672
+              Create your first custom quiz in under 2 minutes, or explore 722
               ready-to-play quizzes in the library.
             </p>
           </div>
@@ -142,7 +142,7 @@ export function MyQuizzesPage({
             return (
               <article
                 key={quiz.id}
-                className={`bg-white rounded-2xl border p-5 sm:p-6 shadow-sm hover:border-blue-200 transition-all overflow-hidden ${
+                className={`bg-white rounded-2xl border p-5 sm:p-6 shadow-sm hover:border-blue-200 transition-all motion-reduce:transition-none overflow-hidden ${
                   isJustSaved
                     ? 'border-emerald-400 ring-2 ring-emerald-100'
                     : 'border-slate-200'
@@ -204,9 +204,9 @@ export function MyQuizzesPage({
                           ? `Copied link for ${quiz.title}`
                           : `Copy link for ${quiz.title}`
                       }
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-2.5 min-h-[44px] rounded-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+                      className={`inline-flex items-center gap-1.5 px-3.5 py-2.5 min-h-[44px] rounded-xl text-sm font-semibold transition-colors motion-reduce:transition-none cursor-pointer whitespace-nowrap ${
                         isCopied
-                          ? 'bg-emerald-600 text-white'
+                          ? 'bg-emerald-700 text-white'
                           : 'bg-slate-100 text-slate-800 hover:bg-slate-200'
                       }`}
                     >
@@ -281,6 +281,7 @@ export function MyQuizzesPage({
                             onDeleteQuiz(quiz.id);
                             setConfirmDeleteId(null);
                           }}
+                          aria-label={`Confirm delete ${quiz.title}`}
                           className="px-3.5 py-2.5 min-h-[44px] rounded-xl bg-rose-600 text-white text-sm font-bold hover:bg-rose-700 cursor-pointer whitespace-nowrap"
                         >
                           Confirm Delete
@@ -288,6 +289,7 @@ export function MyQuizzesPage({
                         <button
                           type="button"
                           onClick={() => setConfirmDeleteId(null)}
+                          aria-label={`Cancel deleting ${quiz.title}`}
                           className="px-3 py-2.5 min-h-[44px] rounded-xl bg-slate-100 text-slate-700 text-sm font-semibold hover:bg-slate-200 cursor-pointer whitespace-nowrap"
                         >
                           Cancel

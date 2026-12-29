@@ -9,8 +9,16 @@ import { PlayQuizView } from './components/PlayQuizView';
 import { PrintModal } from './components/PrintModal';
 import { DailyResultSummary, ResultView } from './components/ResultView';
 import { ShareModal } from './components/ShareModal';
+import { TeacherResultsPage } from './components/TeacherResultsPage';
 import { READY_QUIZZES } from './data/readyQuizzes';
-import { AppView, Grade, PlayAnswerRecord, Quiz } from './types/quiz';
+import {
+  AppView,
+  Grade,
+  PlayAnswerRecord,
+  PlaySessionMeta,
+  Quiz,
+  StudentResultEntry,
+} from './types/quiz';
 import {
   buildDailyQuiz,
   DailyQuizStatus,
@@ -25,10 +33,25 @@ import {
   parseQuizFromHash,
   upsertMyQuiz,
 } from './utils/quizStorage';
+import {
+  decodeSingleResultToken,
+  extractResultTokenFromHash,
+  isTeacherResultsHash,
+  loadTeacherResults,
+  mergeTeacherResults,
+  saveTeacherResults,
+} from './utils/teacherResults';
 
 function clearUrlHash() {
   if (window.location.hash) {
     window.history.replaceState(null, '', window.location.pathname);
+  }
+}
+
+function setTeacherResultsHash() {
+  const targetHash = '#/teacher-results';
+  if (window.location.hash !== targetHash) {
+    window.history.replaceState(null, '', `${window.location.pathname}${targetHash}`);
   }
 }
 
@@ -37,22 +60,94 @@ function isQuizHash(hash: string): boolean {
   return clean.startsWith('quiz=') || clean.startsWith('lib=');
 }
 
+function scrollToTop() {
+  const prefersReduced =
+    typeof window !== 'undefined' &&
+    window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
+}
+
 export default function App() {
-  const initialHash = window.location.hash;
-  const initialSharedQuiz = parseQuizFromHash(initialHash, READY_QUIZZES);
-  const initialHashError =
-    isQuizHash(initialHash) && !initialSharedQuiz
-      ? 'This shared quiz link looks incomplete or invalid. You can pick a ready quiz below or create your own!'
+  const [initialBoot] = useState(() => {
+    const initialHash = window.location.hash;
+    const sharedQuiz = parseQuizFromHash(initialHash, READY_QUIZZES);
+    const hashErr =
+      isQuizHash(initialHash) && !sharedQuiz
+        ? 'This shared quiz link looks incomplete or invalid. You can pick a ready quiz below or create your own!'
+        : null;
+
+    const storedResults = loadTeacherResults();
+    const isTeacherRoute = !sharedQuiz && isTeacherResultsHash(initialHash);
+    const resultToken = isTeacherRoute
+      ? extractResultTokenFromHash(initialHash)
       : null;
 
-  const [view, setView] = useState<AppView>(
-    initialSharedQuiz ? 'play' : 'home'
-  );
+    let bootResults = storedResults;
+    let bootNotice: { type: 'success' | 'error'; message: string } | null = null;
+
+    if (resultToken) {
+      const decoded = decodeSingleResultToken(resultToken);
+      if (decoded) {
+        const { merged, addedCount } = mergeTeacherResults(storedResults, [
+          decoded,
+        ]);
+        bootResults = merged;
+        if (addedCount > 0) {
+          saveTeacherResults(merged);
+        }
+        bootNotice = {
+          type: 'success',
+          message:
+            addedCount > 0
+              ? `Imported result for ${decoded.name} (${decoded.score}/${decoded.total}).`
+              : `${decoded.name}'s result is already in your Teacher Results table.`,
+        };
+      } else {
+        bootNotice = {
+          type: 'error',
+          message:
+            'This shared result link looks incomplete or invalid. You can paste valid result codes below.',
+        };
+      }
+    }
+
+    const initialView: AppView = sharedQuiz
+      ? 'play'
+      : isTeacherRoute
+        ? 'teacher-results'
+        : 'home';
+
+    return {
+      sharedQuiz,
+      hashErr,
+      initialView,
+      bootResults,
+      bootNotice,
+      hadResultToken: Boolean(resultToken),
+    };
+  });
+
+  const [view, setView] = useState<AppView>(initialBoot.initialView);
   const [myQuizzes, setMyQuizzes] = useState<Quiz[]>(() => loadMyQuizzes());
-  const [activeQuiz, setActiveQuiz] = useState<Quiz | null>(initialSharedQuiz);
+  const [teacherResults, setTeacherResults] = useState<StudentResultEntry[]>(
+    () => initialBoot.bootResults
+  );
+  const [teacherNotice, setTeacherNotice] = useState<{
+    type: 'success' | 'error';
+    message: string;
+  } | null>(initialBoot.bootNotice);
+  const [activeQuiz, setActiveQuiz] = useState<Quiz | null>(
+    initialBoot.sharedQuiz
+  );
+  const [isSharedPlaySession, setIsSharedPlaySession] = useState<boolean>(
+    Boolean(initialBoot.sharedQuiz)
+  );
   const [playSessionKey, setPlaySessionKey] = useState(0);
   const [createSessionKey, setCreateSessionKey] = useState(0);
   const [lastResults, setLastResults] = useState<PlayAnswerRecord[]>([]);
+  const [lastPlayMeta, setLastPlayMeta] = useState<PlaySessionMeta | null>(
+    null
+  );
   const [libraryInitialGrade, setLibraryInitialGrade] = useState<
     Grade | 'all'
   >('all');
@@ -64,13 +159,21 @@ export default function App() {
     'worksheet'
   );
   const [isMuted, setIsMuted] = useState(false);
-  const [hashError, setHashError] = useState<string | null>(initialHashError);
+  const [hashError, setHashError] = useState<string | null>(
+    initialBoot.hashErr
+  );
   const [todayKey, setTodayKey] = useState<string>(() => getLocalDateKey());
   const [dailyStatus, setDailyStatus] = useState<DailyQuizStatus>(() =>
     getDailyQuizStatus(getLocalDateKey())
   );
   const [dailyResultInfo, setDailyResultInfo] =
     useState<DailyResultSummary | null>(null);
+
+  useEffect(() => {
+    if (initialBoot.hadResultToken) {
+      setTeacherResultsHash();
+    }
+  }, [initialBoot.hadResultToken]);
 
   useEffect(() => {
     setDailyStatus(getDailyQuizStatus(todayKey));
@@ -95,19 +198,60 @@ export default function App() {
   useEffect(() => {
     const onHashChange = () => {
       const currentHash = window.location.hash;
-      if (!isQuizHash(currentHash)) return;
-      const shared = parseQuizFromHash(currentHash, READY_QUIZZES);
-      if (shared) {
+
+      if (isQuizHash(currentHash)) {
+        const shared = parseQuizFromHash(currentHash, READY_QUIZZES);
+        if (shared) {
+          setHashError(null);
+          setDailyResultInfo(null);
+          setIsSharedPlaySession(true);
+          setLastPlayMeta(null);
+          setActiveQuiz(shared);
+          setLastResults([]);
+          setPlaySessionKey((k) => k + 1);
+          setView('play');
+        } else {
+          setIsSharedPlaySession(false);
+          setHashError(
+            'This shared quiz link looks incomplete or invalid. You can pick a ready quiz below or create your own!'
+          );
+          setView('home');
+        }
+        return;
+      }
+
+      if (isTeacherResultsHash(currentHash)) {
         setHashError(null);
-        setActiveQuiz(shared);
-        setLastResults([]);
-        setPlaySessionKey((k) => k + 1);
-        setView('play');
-      } else {
-        setHashError(
-          'This shared quiz link looks incomplete or invalid. You can pick a ready quiz below or create your own!'
-        );
-        setView('home');
+        const token = extractResultTokenFromHash(currentHash);
+        if (token) {
+          const decoded = decodeSingleResultToken(token);
+          if (decoded) {
+            setTeacherResults((prev) => {
+              const { merged, addedCount } = mergeTeacherResults(prev, [
+                decoded,
+              ]);
+              if (addedCount > 0) {
+                saveTeacherResults(merged);
+              }
+              setTeacherNotice({
+                type: 'success',
+                message:
+                  addedCount > 0
+                    ? `Imported result for ${decoded.name} (${decoded.score}/${decoded.total}).`
+                    : `${decoded.name}'s result is already in your Teacher Results table.`,
+              });
+              return merged;
+            });
+          } else {
+            setTeacherNotice({
+              type: 'error',
+              message:
+                'This shared result link looks incomplete or invalid. You can paste valid result codes below.',
+            });
+          }
+          setTeacherResultsHash();
+        }
+        setView('teacher-results');
       }
     };
     window.addEventListener('hashchange', onHashChange);
@@ -127,6 +271,8 @@ export default function App() {
         : 'Create a Quiz — QuizSun';
     } else if (view === 'my-quizzes') {
       document.title = 'My Quizzes — QuizSun';
+    } else if (view === 'teacher-results') {
+      document.title = 'Teacher Results — QuizSun';
     } else if (view === 'play' && activeQuiz) {
       document.title = activeQuiz.isDaily
         ? `${activeQuiz.title} — QuizSun`
@@ -139,7 +285,11 @@ export default function App() {
   }, [view, activeQuiz, editingQuiz]);
 
   const navigateTo = (nextView: AppView) => {
-    clearUrlHash();
+    if (nextView === 'teacher-results') {
+      setTeacherResultsHash();
+    } else {
+      clearUrlHash();
+    }
     setHashError(null);
     if (nextView === 'create') {
       setEditingQuiz(null);
@@ -149,17 +299,19 @@ export default function App() {
       setLibraryInitialGrade('all');
     }
     setView(nextView);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const handlePlayQuiz = (quiz: Quiz) => {
     setHashError(null);
     setDailyResultInfo(null);
+    setIsSharedPlaySession(false);
+    setLastPlayMeta(null);
     setActiveQuiz(quiz);
     setLastResults([]);
     setPlaySessionKey((k) => k + 1);
     setView('play');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const handlePlayDailyQuiz = () => {
@@ -181,6 +333,7 @@ export default function App() {
     }
     const dailyQuiz = buildDailyQuiz(READY_QUIZZES, currentDateKey);
     setHashError(null);
+    setLastPlayMeta(null);
     setActiveQuiz({
       ...dailyQuiz,
       title: `Daily Quiz · ${formatShortDailyDate(currentDateKey)}`,
@@ -194,7 +347,7 @@ export default function App() {
       isViewingSaved: true,
     });
     setView('result');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const handlePlayDemo = () => {
@@ -208,7 +361,7 @@ export default function App() {
     setHashError(null);
     setLibraryInitialGrade(gradeFilter ?? 'all');
     setView('library');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const handleSaveQuiz = (quiz: Quiz) => {
@@ -217,14 +370,14 @@ export default function App() {
     setEditingQuiz(null);
     setJustSavedId(quiz.id);
     setView('my-quizzes');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const handleEditQuiz = (quiz: Quiz) => {
     setEditingQuiz(quiz);
     setCreateSessionKey((k) => k + 1);
     setView('create');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const handleDeleteQuiz = (quizId: string) => {
@@ -232,7 +385,34 @@ export default function App() {
     setMyQuizzes(updated);
   };
 
-  const handleFinishQuiz = (records: PlayAnswerRecord[]) => {
+  const handleImportTeacherResults = (entries: StudentResultEntry[]) => {
+    const { merged, addedCount, duplicateCount } = mergeTeacherResults(
+      teacherResults,
+      entries
+    );
+    if (addedCount > 0) {
+      setTeacherResults(merged);
+      saveTeacherResults(merged);
+    }
+    return { addedCount, duplicateCount };
+  };
+
+  const handleRemoveTeacherResult = (id: string) => {
+    const updated = teacherResults.filter((item) => item.id !== id);
+    setTeacherResults(updated);
+    saveTeacherResults(updated);
+  };
+
+  const handleClearTeacherResults = () => {
+    setTeacherResults([]);
+    saveTeacherResults([]);
+    setTeacherNotice(null);
+  };
+
+  const handleFinishQuiz = (
+    records: PlayAnswerRecord[],
+    meta: PlaySessionMeta
+  ) => {
     if (activeQuiz?.isDaily && activeQuiz.dailyDateKey) {
       const score = records.filter((r) => r.isCorrect).length;
       const outcome = recordDailyQuizCompletion(
@@ -252,9 +432,10 @@ export default function App() {
     } else {
       setDailyResultInfo(null);
     }
+    setLastPlayMeta(meta);
     setLastResults(records);
     setView('result');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const handlePlayAgain = () => {
@@ -264,10 +445,11 @@ export default function App() {
       return;
     }
     setDailyResultInfo(null);
+    setLastPlayMeta(null);
     setLastResults([]);
     setPlaySessionKey((k) => k + 1);
     setView('play');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    scrollToTop();
   };
 
   const openPrint = (quiz: Quiz, mode: 'worksheet' | 'answer-key') => {
@@ -284,14 +466,22 @@ export default function App() {
           printingQuiz ? 'no-print' : ''
         }`}
       >
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2.5 focus:rounded-xl focus:bg-blue-700 focus:text-white focus:text-sm focus:font-bold focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
+
         <Navbar
           currentView={view}
           myQuizCount={myQuizzes.length}
+          teacherResultCount={teacherResults.length}
           onNavigate={navigateTo}
           onOpenDailyQuiz={handlePlayDailyQuiz}
         />
 
-        <main className="flex-1">
+        <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
           {hashError && !isPlayExperience && (
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 no-print">
               <div
@@ -326,6 +516,7 @@ export default function App() {
               onViewDailyResults={handleViewDailyResults}
               onCreateQuiz={() => navigateTo('create')}
               onPlayDemo={handlePlayDemo}
+              onOpenTeacherResults={() => navigateTo('teacher-results')}
               onBrowseLibrary={handleBrowseLibrary}
               onPlayQuiz={handlePlayQuiz}
               onShareQuiz={(quiz) => setSharingQuiz(quiz)}
@@ -374,10 +565,22 @@ export default function App() {
             />
           )}
 
+          {view === 'teacher-results' && (
+            <TeacherResultsPage
+              results={teacherResults}
+              externalNotice={teacherNotice}
+              onDismissExternalNotice={() => setTeacherNotice(null)}
+              onImportResults={handleImportTeacherResults}
+              onRemoveResult={handleRemoveTeacherResult}
+              onClearAll={handleClearTeacherResults}
+            />
+          )}
+
           {view === 'play' && activeQuiz && (
             <PlayQuizView
               key={`${activeQuiz.id}-${playSessionKey}`}
               quiz={activeQuiz}
+              isSharedLink={isSharedPlaySession}
               dailyStatus={activeQuiz.isDaily ? dailyStatus : undefined}
               isMuted={isMuted}
               onToggleMute={() => setIsMuted((m) => !m)}
@@ -393,6 +596,7 @@ export default function App() {
             <ResultView
               quiz={activeQuiz}
               records={lastResults}
+              playMeta={lastPlayMeta}
               dailyResultInfo={activeQuiz.isDaily ? dailyResultInfo : null}
               isMuted={isMuted}
               onToggleMute={() => setIsMuted((m) => !m)}
@@ -405,9 +609,22 @@ export default function App() {
 
         {!isPlayExperience && (
           <footer className="border-t border-slate-200 bg-white py-6 px-4 sm:px-6 text-center text-sm text-slate-500 mb-16 md:mb-0 no-print">
-            <p>
-              QuizSun — Free quiz maker for Class 1 to 10 teachers &amp; students.
-              Quizzes save locally in your browser.
+            <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+              <span>
+                QuizSun — Free quiz maker for Class 1 to 10 teachers &amp;
+                students. Quizzes save locally in your browser.
+              </span>
+              <span aria-hidden="true">·</span>
+              <a
+                href="#/teacher-results"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigateTo('teacher-results');
+                }}
+                className="font-semibold text-blue-600 hover:text-blue-700 hover:underline"
+              >
+                Teacher Results
+              </a>
             </p>
           </footer>
         )}

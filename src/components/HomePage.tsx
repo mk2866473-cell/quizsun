@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Calendar,
   CheckCircle2,
+  ClipboardCheck,
   Flame,
   Play,
   PlusCircle,
@@ -23,6 +24,7 @@ interface HomePageProps {
   onViewDailyResults: () => void;
   onCreateQuiz: () => void;
   onPlayDemo: () => void;
+  onOpenTeacherResults: () => void;
   onBrowseLibrary: (gradeFilter?: Grade) => void;
   onPlayQuiz: (quiz: Quiz) => void;
   onShareQuiz: (quiz: Quiz) => void;
@@ -38,6 +40,7 @@ export function HomePage({
   onViewDailyResults,
   onCreateQuiz,
   onPlayDemo,
+  onOpenTeacherResults,
   onBrowseLibrary,
   onPlayQuiz,
   onShareQuiz,
@@ -73,7 +76,7 @@ export function HomePage({
               <button
                 type="button"
                 onClick={onCreateQuiz}
-                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] transition-all shadow-sm cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all shadow-sm cursor-pointer whitespace-nowrap"
               >
                 <PlusCircle className="w-5 h-5" aria-hidden="true" />
                 <span>Create Quiz</span>
@@ -81,11 +84,22 @@ export function HomePage({
               <button
                 type="button"
                 onClick={onPlayDemo}
-                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-2xl bg-amber-400 text-slate-950 text-base font-bold hover:bg-amber-300 active:scale-[0.98] transition-all shadow-sm cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-2xl bg-amber-400 text-slate-950 text-base font-bold hover:bg-amber-300 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all shadow-sm cursor-pointer whitespace-nowrap"
               >
                 <Play className="w-5 h-5 fill-current" aria-hidden="true" />
                 <span>Play Demo</span>
               </button>
+              <a
+                href="#/teacher-results"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onOpenTeacherResults();
+                }}
+                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-2xl bg-slate-100 text-slate-800 text-base font-bold hover:bg-slate-200 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all cursor-pointer whitespace-nowrap"
+              >
+                <ClipboardCheck className="w-5 h-5 text-blue-600" aria-hidden="true" />
+                <span>Teacher Results</span>
+              </a>
             </div>
 
             <div className="mt-8 pt-6 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm text-slate-700">
@@ -397,7 +411,7 @@ export function HomePage({
                   <button
                     type="button"
                     onClick={onViewDailyResults}
-                    className="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all cursor-pointer whitespace-nowrap"
                   >
                     <span>View Today&apos;s Results</span>
                   </button>
@@ -405,7 +419,7 @@ export function HomePage({
                 <button
                   type="button"
                   onClick={onPlayDailyQuiz}
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-slate-100 text-slate-800 text-sm font-bold hover:bg-slate-200 active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 min-h-[46px] rounded-2xl bg-slate-100 text-slate-800 text-sm font-bold hover:bg-slate-200 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all cursor-pointer whitespace-nowrap"
                 >
                   <RotateCcw className="w-4 h-4" aria-hidden="true" />
                   <span>Practice Again</span>
@@ -415,7 +429,7 @@ export function HomePage({
               <button
                 type="button"
                 onClick={onPlayDailyQuiz}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] transition-all shadow-sm cursor-pointer whitespace-nowrap"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all shadow-sm cursor-pointer whitespace-nowrap"
               >
                 <Play className="w-5 h-5 fill-current" aria-hidden="true" />
                 <span>Play Daily Quiz</span>
@@ -463,7 +477,8 @@ export function HomePage({
           <button
             type="button"
             onClick={() => setSelectedGrade('all')}
-            className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
+            aria-pressed={selectedGrade === 'all'}
+            className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-all duration-150 motion-reduce:transition-none cursor-pointer whitespace-nowrap ${
               selectedGrade === 'all'
                 ? 'bg-slate-900 text-white shadow-sm'
                 : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:border-slate-300'
@@ -476,7 +491,8 @@ export function HomePage({
               key={grade}
               type="button"
               onClick={() => setSelectedGrade(grade)}
-              className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap tabular-nums ${
+              aria-pressed={selectedGrade === grade}
+              className={`px-4 py-2 min-h-[44px] rounded-xl text-sm font-semibold transition-all duration-150 motion-reduce:transition-none cursor-pointer whitespace-nowrap tabular-nums ${
                 selectedGrade === grade
                   ? 'bg-blue-600 text-white shadow-sm'
                   : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:border-slate-300'

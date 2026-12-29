@@ -143,7 +143,7 @@ export function LibraryPage({
         <div className="flex flex-col sm:flex-row gap-3">
           <div className="relative flex-1">
             <Search
-              className="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+              className="w-5 h-5 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
               aria-hidden="true"
             />
             <input
@@ -152,7 +152,7 @@ export function LibraryPage({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search quizzes by title, topic, or subject..."
               aria-label="Search quizzes"
-              className="w-full min-h-[46px] pl-11 pr-4 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base placeholder:text-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600"
+              className="w-full min-h-[46px] pl-11 pr-4 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-slate-900 text-base placeholder:text-slate-500 focus:bg-white focus:border-blue-600"
             />
           </div>
 
@@ -162,7 +162,7 @@ export function LibraryPage({
             <button
               type="button"
               onClick={resetFilters}
-              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[46px] rounded-xl bg-slate-100 text-slate-700 text-sm font-semibold hover:bg-slate-200 cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[46px] rounded-xl bg-slate-100 text-slate-800 text-sm font-semibold hover:bg-slate-200 cursor-pointer whitespace-nowrap"
             >
               <RotateCcw className="w-4 h-4" aria-hidden="true" />
               <span>Reset Filters</span>
@@ -172,12 +172,17 @@ export function LibraryPage({
 
         {/* Grade Filter Row */}
         <div className="space-y-2">
-          <p className="text-xs font-bold text-slate-500">Filter by Grade</p>
-          <div className="flex flex-wrap gap-2">
+          <p className="text-xs font-bold text-slate-600">Filter by Grade</p>
+          <div
+            role="group"
+            aria-label="Filter by grade"
+            className="flex flex-wrap gap-2"
+          >
             <button
               type="button"
               onClick={() => setGradeFilter('all')}
-              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
+              aria-pressed={gradeFilter === 'all'}
+              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 motion-reduce:transition-none cursor-pointer whitespace-nowrap ${
                 gradeFilter === 'all'
                   ? 'bg-slate-900 text-white shadow-sm'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
@@ -190,7 +195,8 @@ export function LibraryPage({
                 key={grade}
                 type="button"
                 onClick={() => setGradeFilter(grade)}
-                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap tabular-nums ${
+                aria-pressed={gradeFilter === grade}
+                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 motion-reduce:transition-none cursor-pointer whitespace-nowrap tabular-nums ${
                   gradeFilter === grade
                     ? 'bg-blue-600 text-white shadow-sm'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
@@ -204,12 +210,17 @@ export function LibraryPage({
 
         {/* Subject Filter Row */}
         <div className="space-y-2">
-          <p className="text-xs font-bold text-slate-500">Filter by Subject</p>
-          <div className="flex flex-wrap gap-2">
+          <p className="text-xs font-bold text-slate-600">Filter by Subject</p>
+          <div
+            role="group"
+            aria-label="Filter by subject"
+            className="flex flex-wrap gap-2"
+          >
             <button
               type="button"
               onClick={() => setSubjectFilter('all')}
-              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
+              aria-pressed={subjectFilter === 'all'}
+              className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 motion-reduce:transition-none cursor-pointer whitespace-nowrap ${
                 subjectFilter === 'all'
                   ? 'bg-slate-900 text-white shadow-sm'
                   : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
@@ -222,7 +233,8 @@ export function LibraryPage({
                 key={subject}
                 type="button"
                 onClick={() => setSubjectFilter(subject)}
-                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
+                aria-pressed={subjectFilter === subject}
+                className={`px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold transition-all duration-150 motion-reduce:transition-none cursor-pointer whitespace-nowrap ${
                   subjectFilter === subject
                     ? 'bg-blue-600 text-white shadow-sm'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'

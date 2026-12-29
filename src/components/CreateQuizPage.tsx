@@ -112,9 +112,12 @@ export function CreateQuizPage({
 
   const showValidationError = (msg: string) => {
     setErrorMessage(msg);
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     window.requestAnimationFrame(() => {
       errorAlertRef.current?.scrollIntoView({
-        behavior: 'smooth',
+        behavior: prefersReduced ? 'auto' : 'smooth',
         block: 'center',
       });
     });
@@ -337,10 +340,11 @@ export function CreateQuizPage({
                           key={sec}
                           type="button"
                           onClick={() => updateTimeLimit(qIdx, sec)}
-                          className={`px-2.5 py-1.5 min-h-[34px] rounded-lg text-xs font-bold transition-colors cursor-pointer tabular-nums whitespace-nowrap ${
+                          aria-pressed={item.timeLimit === sec}
+                          className={`px-2.5 py-1.5 min-h-[34px] rounded-lg text-xs font-bold transition-colors motion-reduce:transition-none cursor-pointer tabular-nums whitespace-nowrap ${
                             item.timeLimit === sec
                               ? 'bg-blue-600 text-white shadow-sm'
-                              : 'text-slate-600 hover:text-slate-900'
+                              : 'text-slate-700 hover:text-slate-900'
                           }`}
                         >
                           {sec}s
@@ -403,9 +407,9 @@ export function CreateQuizPage({
                           onClick={() => updateCorrectIndex(qIdx, optIdx)}
                           aria-pressed={isCorrect}
                           aria-label={`Mark Option ${OPTION_LABELS[optIdx]} as correct answer`}
-                          className={`w-10 h-10 rounded-xl flex items-center justify-center text-sm font-extrabold shrink-0 transition-colors cursor-pointer ${
+                          className={`w-10 h-10 rounded-xl flex items-center justify-center text-sm font-extrabold shrink-0 transition-colors motion-reduce:transition-none cursor-pointer ${
                             isCorrect
-                              ? 'bg-emerald-600 text-white'
+                              ? 'bg-emerald-700 text-white'
                               : 'bg-white border border-slate-300 text-slate-700 hover:bg-slate-100'
                           }`}
                         >
@@ -475,7 +479,7 @@ export function CreateQuizPage({
           </button>
           <button
             type="submit"
-            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] transition-all shadow-sm cursor-pointer"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 min-h-[48px] rounded-2xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all shadow-sm cursor-pointer"
           >
             <Save className="w-5 h-5" aria-hidden="true" />
             <span>Save to My Quizzes</span>

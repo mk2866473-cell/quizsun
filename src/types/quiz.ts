@@ -46,8 +46,35 @@ export type AppView =
   | 'library'
   | 'create'
   | 'my-quizzes'
+  | 'teacher-results'
   | 'play'
   | 'result';
+
+export interface StudentProfile {
+  name: string;
+  studentClass: string;
+}
+
+export interface PlaySessionMeta {
+  timeTakenSec: number;
+  studentName: string;
+  studentClass: string;
+  skippedStudentInfo: boolean;
+}
+
+export interface StudentResultEntry {
+  id: string;
+  name: string;
+  studentClass: string;
+  quizId: string;
+  quizTitle: string;
+  score: number;
+  total: number;
+  percentage: number;
+  timeTakenSec: number;
+  date: string;
+  isSample?: boolean;
+}
 
 export const GRADES: Grade[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 

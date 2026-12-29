@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { CheckCircle2, FileText, Key, Printer, X } from 'lucide-react';
 import { Quiz } from '../types/quiz';
 import { getTextDir, hasRtlText } from '../utils/rtl';
@@ -17,6 +17,8 @@ export function PrintModal({
   onClose,
 }: PrintModalProps) {
   const [mode, setMode] = useState<'worksheet' | 'answer-key'>(initialMode);
+  const panelRef = useRef<HTMLDivElement | null>(null);
+  const closeButtonRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
     setMode(initialMode);
@@ -24,11 +26,41 @@ export function PrintModal({
 
   useEffect(() => {
     if (!quiz) return;
+    const previousFocus = document.activeElement as HTMLElement | null;
+    const rafId = window.requestAnimationFrame(() => {
+      closeButtonRef.current?.focus();
+    });
+
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        onClose();
+        return;
+      }
+      if (e.key === 'Tab' && panelRef.current) {
+        const focusable = Array.from(
+          panelRef.current.querySelectorAll<HTMLElement>(
+            'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+          )
+        ).filter((el) => el.offsetParent !== null);
+        if (focusable.length === 0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
+
     window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      window.removeEventListener('keydown', handleKeyDown);
+      previousFocus?.focus?.();
+    };
   }, [quiz, onClose]);
 
   if (!quiz) return null;
@@ -47,7 +79,10 @@ export function PrintModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-white rounded-3xl border border-slate-200 max-w-3xl w-full p-6 sm:p-8 space-y-6 shadow-2xl my-8 max-h-[90vh] flex flex-col print-modal-panel">
+      <div
+        ref={panelRef}
+        className="bg-white rounded-3xl border border-slate-200 max-w-3xl w-full p-6 sm:p-8 space-y-6 shadow-2xl my-8 max-h-[90vh] flex flex-col print-modal-panel"
+      >
         {/* Modal Header (No Print) */}
         <div className="flex items-center justify-between gap-4 no-print shrink-0 pb-4 border-b border-slate-200">
           <div>
@@ -66,10 +101,11 @@ export function PrintModal({
             </p>
           </div>
           <button
+            ref={closeButtonRef}
             type="button"
             onClick={onClose}
             aria-label="Close print dialog"
-            className="w-10 h-10 rounded-xl flex items-center justify-center text-slate-500 hover:bg-slate-100 hover:text-slate-900 cursor-pointer shrink-0"
+            className="w-10 h-10 rounded-xl flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-slate-900 cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" aria-hidden="true" />
           </button>
@@ -84,10 +120,11 @@ export function PrintModal({
           <button
             type="button"
             onClick={() => setMode('worksheet')}
-            className={`flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-colors cursor-pointer ${
+            aria-pressed={mode === 'worksheet'}
+            className={`flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-colors motion-reduce:transition-none cursor-pointer ${
               mode === 'worksheet'
                 ? 'bg-white text-blue-700 shadow-sm'
-                : 'text-slate-600 hover:text-slate-900'
+                : 'text-slate-700 hover:text-slate-900'
             }`}
           >
             <FileText className="w-4 h-4" aria-hidden="true" />
@@ -96,10 +133,11 @@ export function PrintModal({
           <button
             type="button"
             onClick={() => setMode('answer-key')}
-            className={`flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-colors cursor-pointer ${
+            aria-pressed={mode === 'answer-key'}
+            className={`flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-bold transition-colors motion-reduce:transition-none cursor-pointer ${
               mode === 'answer-key'
                 ? 'bg-white text-emerald-700 shadow-sm'
-                : 'text-slate-600 hover:text-slate-900'
+                : 'text-slate-700 hover:text-slate-900'
             }`}
           >
             <Key className="w-4 h-4" aria-hidden="true" />
@@ -212,7 +250,7 @@ export function PrintModal({
                             </span>
                             {isAnswerKey && isCorrect && (
                               <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 shrink-0">
-                                <CheckCircle2 className="w-4 h-4" />
+                                <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                                 Correct
                               </span>
                             )}
@@ -247,7 +285,7 @@ export function PrintModal({
           <button
             type="button"
             onClick={handlePrint}
-            className="inline-flex items-center gap-2 px-6 py-3 min-h-[46px] rounded-xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] transition-all cursor-pointer shadow-sm"
+            className="inline-flex items-center gap-2 px-6 py-3 min-h-[46px] rounded-xl bg-blue-600 text-white text-base font-bold hover:bg-blue-700 active:scale-[0.98] motion-reduce:active:scale-100 motion-reduce:transition-none transition-all cursor-pointer shadow-sm"
           >
             <Printer className="w-5 h-5" aria-hidden="true" />
             <span>Print {mode === 'worksheet' ? 'Student Worksheet' : 'Answer Key'} Now</span>
