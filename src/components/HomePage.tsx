@@ -61,7 +61,7 @@ export function HomePage({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
           <div className="lg:col-span-7 flex flex-col justify-center">
             <p className="text-sm font-bold text-blue-600 mb-3">
-              For Teachers &amp; Students · Class 1 to 10 · 100% Free
+              For Teachers &amp; Students · Class 1 to 12 · 100% Free
             </p>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-[1.15] tracking-tight text-balance">
               FREE Quiz Maker — Create a Quiz in 2 Minutes
@@ -384,7 +384,7 @@ export function HomePage({
               <div className="space-y-1.5">
                 <p className="text-base text-slate-600 max-w-2xl">
                   10 questions picked deterministically for today from our
-                  Class 1–10 bank. Same challenge for everyone today, fresh
+                  Class 1–12 bank. Same challenge for everyone today, fresh
                   questions every day.
                 </p>
                 {dailyStatus.streak > 0 && (
@@ -504,18 +504,48 @@ export function HomePage({
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {displayedQuizzes.map((quiz) => (
-            <QuizCard
-              key={`${quiz.id}-${quiz.title}`}
-              quiz={quiz}
-              onPlay={onPlayQuiz}
-              onShare={onShareQuiz}
-              onPrintWorksheet={onPrintWorksheet}
-              onPrintKey={onPrintKey}
-            />
-          ))}
-        </div>
+        {displayedQuizzes.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {displayedQuizzes.map((quiz) => (
+              <QuizCard
+                key={`${quiz.id}-${quiz.title}`}
+                quiz={quiz}
+                onPlay={onPlayQuiz}
+                onShare={onShareQuiz}
+                onPrintWorksheet={onPrintWorksheet}
+                onPrintKey={onPrintKey}
+              />
+            ))}
+          </div>
+        ) : (
+          <div className="bg-white rounded-3xl border border-slate-200 p-10 text-center space-y-4 shadow-sm">
+            <h3 className="font-display text-xl font-bold text-slate-900">
+              No Class {selectedGrade} ready quizzes yet
+            </h3>
+            <p className="text-slate-600 max-w-md mx-auto">
+              Ready-to-play Class {selectedGrade} quizzes are coming soon. You
+              can create your own Class {selectedGrade} quiz in 2 minutes or
+              explore the full library.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={onCreateQuiz}
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 min-h-[44px] rounded-xl bg-blue-600 text-white text-sm font-bold hover:bg-blue-700 cursor-pointer"
+              >
+                <PlusCircle className="w-4 h-4" aria-hidden="true" />
+                <span>Create Class {selectedGrade} Quiz</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setSelectedGrade('all')}
+                className="inline-flex items-center justify-center px-5 py-2.5 min-h-[44px] rounded-xl bg-slate-100 text-slate-800 text-sm font-bold hover:bg-slate-200 cursor-pointer"
+              >
+                Show Featured Mix
+              </button>
+            </div>
+          </div>
+        )}
       </section>
     </div>
   );

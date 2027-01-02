@@ -96,7 +96,7 @@ export function PrintModal({
               <bdi dir={getTextDir(quiz.title)}>{quiz.title}</bdi>{' '}
               <span aria-hidden="true">·</span>{' '}
               {quiz.isDaily
-                ? 'Class 1–10 Mix'
+                ? 'Class 1–12 Mix'
                 : `Class ${quiz.grade} · ${quiz.subject}`}
             </p>
           </div>
@@ -155,7 +155,7 @@ export function PrintModal({
                 <span>·</span>
                 <span>
                   {quiz.isDaily
-                    ? 'Daily Challenge · Class 1–10 Mix'
+                    ? 'Daily Challenge · Class 1–12 Mix'
                     : `Class ${quiz.grade} ${quiz.subject}`}
                 </span>
               </div>

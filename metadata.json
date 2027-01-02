@@ -1,6 +1,6 @@
 {
   "name": "QuizSun",
-  "description": "Free quiz maker and ready-to-play quiz library for Class 1 to 10 teachers and students.",
+  "description": "Free quiz maker and ready-to-play quiz library for Class 1 to 12 teachers and students.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -362,7 +362,7 @@ export function PlayQuizView({
               <p className="text-sm font-bold text-blue-600 tabular-nums">
                 {quiz.isDaily ? (
                   <>
-                    Daily Challenge <span aria-hidden="true">·</span> Class 1–10 Mix
+                    Daily Challenge <span aria-hidden="true">·</span> Class 1–12 Mix
                   </>
                 ) : (
                   <>
