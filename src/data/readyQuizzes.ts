@@ -65191,4 +65191,2554 @@ const SENIOR_QUIZZES_9: Quiz[] = [
   },
 ];
 
-export const READY_QUIZZES: Quiz[] = [...BASE_QUIZZES, ...SENIOR_QUIZZES, ...SENIOR_QUIZZES_2, ...SENIOR_QUIZZES_3, ...SENIOR_QUIZZES_4, ...SENIOR_QUIZZES_5, ...SENIOR_QUIZZES_6, ...SENIOR_QUIZZES_7, ...SENIOR_QUIZZES_8, ...SENIOR_QUIZZES_9];
+const SENIOR_QUIZZES_10: Quiz[] = [
+  // ==========================================
+  // CLASS 11: QUIZZES (20)
+  // ==========================================
+
+  // 1. Maths 19
+  {
+    id: 'c11-math-19',
+    title: 'Coordinate Geometry: Ellipses, Major-Minor Axes & Eccentricity',
+    grade: 11,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c11ma1901', 'For the standard horizontal ellipse x²/a² + y²/b² = 1 (where a > b > 0), what is the relation between a, b, and eccentricity e?', ['b² = a²(1 - e²)', 'b² = a²(e² - 1)', 'a² = b²(1 - e²)', 'e² = a² + b²'], 0, 30),
+      q('c11ma1902', 'What are the coordinates of the two foci of the horizontal ellipse x²/a² + y²/b² = 1?', ['(±ae, 0)', '(0, ±ae)', '(±a/e, 0)', '(±a, 0)'], 0, 30),
+      q('c11ma1903', 'What is the constant sum of distances from any point P on an ellipse to its two foci F₁ and F₂ (focal property)?', ['2a (the length of the major axis)', '2b', 'a + b', '4a'], 0, 30),
+      q('c11ma1904', 'What is the length of the latus rectum of the ellipse x²/a² + y²/b² = 1 (a > b)?', ['2b²/a', '2a²/b', 'b²/a', '4b²/a'], 0, 30),
+      q('c11ma1905', 'What is the range of eccentricity e for every ellipse?', ['0 < e < 1', 'e = 1', 'e > 1', 'e = 0 strictly for non-circles'], 0, 30),
+      q('c11ma1906', 'What are the equations of the directrices of the ellipse x²/a² + y²/b² = 1?', ['x = ±a/e', 'x = ±ae', 'y = ±b/e', 'x = ±a'], 0, 30),
+      q('c11ma1907', 'What are the parametric coordinates of any point on the ellipse x²/a² + y²/b² = 1 in terms of eccentric angle θ?', ['(a cos θ, b sin θ)', '(a sec θ, b tan θ)', '(a tan θ, b sec θ)', '(a sin θ, b cos θ)'], 0, 30),
+      q('c11ma1908', 'What is the condition for the straight line y = mx + c to be a tangent to the ellipse x²/a² + y²/b² = 1?', ['c² = a²m² + b²', 'c² = a²m² - b²', 'c = a/m', 'c² = a² - b²m²'], 0, 30),
+      q('c11ma1909', 'What is the locus of the point of intersection of two mutually perpendicular tangents to an ellipse?', ['Director circle (x² + y² = a² + b²)', 'Auxiliary circle (x² + y² = a²)', 'Major axis', 'Directrix line'], 0, 30),
+      q('c11ma1910', 'If a = b in the equation x²/a² + y²/b² = 1, what geometric figure does the ellipse become?', ['A circle with radius a and eccentricity e = 0', 'A parabola', 'A rectangular hyperbola', 'A single point'], 0, 30),
+    ],
+  },
+
+  // 2. Maths 20
+  {
+    id: 'c11-math-20',
+    title: 'Coordinate Geometry: Hyperbolas, Asymptotes & Conjugate Axis',
+    grade: 11,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c11ma2001', 'For the standard hyperbola x²/a² - y²/b² = 1, what is the relation connecting a, b, and eccentricity e?', ['b² = a²(e² - 1)', 'b² = a²(1 - e²)', 'a² = b²(e² - 1)', 'e² = 1 - b²/a²'], 0, 30),
+      q('c11ma2002', 'What is the eccentricity e of every hyperbola?', ['e > 1', 'e < 1', 'e = 1', '0 < e ≤ 1'], 0, 30),
+      q('c11ma2003', 'What are the equations of the asymptotes of the standard hyperbola x²/a² - y²/b² = 1?', ['y = ±(b/a)x', 'y = ±(a/b)x', 'y = ±x', 'y = ±(b²/a²)x'], 0, 30),
+      q('c11ma2004', 'What is the constant absolute difference of distances from any point P on a hyperbola to its two foci F₁ and F₂?', ['|PF₁ - PF₂| = 2a (length of transverse axis)', '2b', 'a + b', '2ae'], 0, 30),
+      q('c11ma2005', 'What are the coordinates of the foci of the standard hyperbola x²/a² - y²/b² = 1?', ['(±ae, 0)', '(0, ±ae)', '(±a/e, 0)', '(±a, 0)'], 0, 30),
+      q('c11ma2006', 'What is the length of the latus rectum of the standard hyperbola x²/a² - y²/b² = 1?', ['2b²/a', '2a²/b', 'b²/a', '4b²/a'], 0, 30),
+      q('c11ma2007', 'When the transverse and conjugate axes are equal in length (a = b), what is the hyperbola called?', ['Rectangular (or equilateral) hyperbola', 'Conjugate ellipse', 'Parabolic hyperbola', 'Degenerate hyperbola'], 0, 30),
+      q('c11ma2008', 'What is the eccentricity of any rectangular hyperbola (where a = b)?', ['√2', '2', '√3', '1'], 0, 30),
+      q('c11ma2009', 'What are the parametric coordinates of any point on the hyperbola x²/a² - y²/b² = 1?', ['(a sec θ, b tan θ)', '(a cos θ, b sin θ)', '(a tan θ, b sec θ)', '(a cosec θ, b cot θ)'], 0, 30),
+      q('c11ma2010', 'What is the equation of the director circle for the hyperbola x²/a² - y²/b² = 1 (when a > b)?', ['x² + y² = a² - b²', 'x² + y² = a² + b²', 'x² + y² = a²', 'x² - y² = a² + b²'], 0, 30),
+    ],
+  },
+
+  // 3. Physics 19
+  {
+    id: 'c11-phys-19',
+    title: 'Gravitational Potential, Escape Velocity & Kepler’s Laws of Planetary Motion',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ph1901', 'What is the escape velocity (v_esc) formula from the surface of a spherical planet of mass M and radius R?', ['v_esc = √(2GM / R)', 'v_esc = √(GM / R)', 'v_esc = 2GM / R²', 'v_esc = √(GM / 2R)'], 0, 30),
+      q('c11ph1902', 'What is the approximate numerical value of the escape velocity from the surface of Earth?', ['11.2 km/s', '7.9 km/s', '9.8 km/s', '25.4 km/s'], 0, 30),
+      q('c11ph1903', 'According to Kepler’s First Law (Law of Orbits), what is the geometric shape of planetary orbits around the Sun?', ['An ellipse with the Sun situated at one of its two foci', 'A perfect circle with Sun at center', 'A parabolic path', 'A hyperbola with Sun at focus'], 0, 30),
+      q('c11ph1904', 'Kepler’s Second Law (Law of Equal Areas) states that a line segment joining a planet and the Sun sweeps out equal areas during equal intervals of time. This is a direct consequence of what conservation principle?', ['Conservation of angular momentum', 'Conservation of linear momentum', 'Conservation of mechanical energy', 'Conservation of mass'], 0, 30),
+      q('c11ph1905', 'According to Kepler’s Third Law (Harmonic Law), what is the relationship between the orbital period T and semi-major axis a of a planet?', ['T² ∝ a³', 'T³ ∝ a²', 'T ∝ a²', 'T² ∝ a'], 0, 30),
+      q('c11ph1906', 'What is the gravitational potential V at a radial distance r (r ≥ R) from the center of a mass M?', ['V = -GM / r', 'V = GM / r²', 'V = -GM / r²', 'V = (1/2) GM / r'], 0, 30),
+      q('c11ph1907', 'What is the orbital speed (v_orb) of a satellite in a circular orbit close to Earth’s surface (radius ≈ R)?', ['v_orb = √(GM / R) ≈ 7.9 km/s', 'v_orb = √(2GM / R) ≈ 11.2 km/s', 'v_orb = GM / R²', 'v_orb = 2πR / g'], 0, 30),
+      q('c11ph1908', 'What is the orbital period of a geostationary satellite orbiting directly above Earth’s equator?', ['24 hours (matches Earth’s sidereal rotational period)', '12 hours', '90 minutes', '365 days'], 0, 30),
+      q('c11ph1909', 'What is the total mechanical energy of an object of mass m in a bound circular orbit of radius r around mass M?', ['E = -GMm / (2r)', 'E = +GMm / (2r)', 'E = -GMm / r', 'E = 0'], 0, 30),
+      q('c11ph1910', 'Why do astronauts inside the International Space Station (ISS) experience weightlessness?', ['They are in continuous free-fall toward Earth alongside the spacecraft', 'Gravity is completely zero in low Earth orbit', 'The spacecraft shields them from gravity', 'Centrifugal force cancels Earth’s mass'], 0, 30),
+    ],
+  },
+
+  // 4. Physics 20
+  {
+    id: 'c11-phys-20',
+    title: 'Fluid Statics: Pascal’s Law, Archimedes’ Principle & Buoyant Force',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ph2001', 'According to Pascal’s Law, how is external pressure applied to an enclosed, incompressible fluid transmitted?', ['Transmitted undiminished in all directions to every portion of the fluid and vessel walls', 'Transmitted only downwards due to gravity', 'Decreases exponentially with depth', 'Absorbed completely by fluid friction'], 0, 30),
+      q('c11ph2002', 'In a hydraulic press with piston areas A₁ and A₂, what is the output force F₂ produced by an input force F₁?', ['F₂ = F₁ · (A₂ / A₁)', 'F₂ = F₁ · (A₁ / A₂)', 'F₂ = F₁ · √(A₂ / A₁)', 'F₂ = F₁ · (A₂ - A₁)'], 0, 30),
+      q('c11ph2003', 'According to Archimedes’ Principle, what is the magnitude of the buoyant force acting on a submerged object?', ['Equal to the weight of the fluid displaced by the object', 'Equal to the total weight of the object', 'Equal to atmospheric pressure times area', 'Equal to the volume of the object times gravity'], 0, 30),
+      q('c11ph2004', 'What is the hydrostatic gauge pressure P at depth h below the free surface of a static liquid of density ρ?', ['P = ρ g h', 'P = ρ g / h', 'P = (1/2) ρ g h²', 'P = ρ h / g'], 0, 30),
+      q('c11ph2005', 'Why does a solid steel needle float gently on the calm surface of water despite steel being much denser than water?', ['Surface tension of water creates an elastic-like membrane supporting the needle', 'Archimedes buoyant force exceeds steel weight', 'Viscosity repels the metal upward', 'Water molecules repel electrons in steel'], 0, 30),
+      q('c11ph2006', 'What condition must be met for a body of average density ρ_body to float partially submerged in a liquid of density ρ_liquid?', ['ρ_body < ρ_liquid', 'ρ_body > ρ_liquid', 'ρ_body = 2 ρ_liquid', 'ρ_liquid = 0'], 0, 30),
+      q('c11ph2007', 'What is the reading on a spring scale supporting an object of weight W submerged in water with buoyant force F_b?', ['Apparent weight = W - F_b', 'Apparent weight = W + F_b', 'Apparent weight = F_b - W', 'Apparent weight = W · F_b'], 0, 30),
+      q('c11ph2008', 'What is atmospheric pressure at standard sea level in Pascals (N/m²)?', ['1.013 × 10⁵ Pa (101.3 kPa)', '1.013 × 10³ Pa', '9.8 × 10⁴ Pa', '760 × 10⁵ Pa'], 0, 30),
+      q('c11ph2009', 'In a mercury barometer, what is the standard height of the mercury column supported by one atmosphere at sea level?', ['760 mm (76 cm)', '1000 mm', '500 mm', '10.3 mm'], 0, 30),
+      q('c11ph2010', 'Why is a ship able to carry heavy cargo without sinking while a solid iron block of the same weight sinks immediately?', ['The hollow hull displaces a volume of water whose weight equals the total combined weight of ship and cargo', 'The ocean has higher surface tension than rivers', 'Air inside the hull repels gravity', 'Iron becomes less dense when painted'], 0, 30),
+    ],
+  },
+
+  // 5. Chemistry 19
+  {
+    id: 'c11-chem-19',
+    title: 'Gaseous State: Dalton’s Partial Pressures & Graham’s Law of Diffusion',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ch1901', 'According to Dalton’s Law of Partial Pressures, what is the total pressure of a non-reacting mixture of ideal gases in a container?', ['The sum of the partial pressures of all individual constituent gases (P_total = P₁ + P₂ + ...)', 'The product of all partial pressures', 'The average partial pressure divided by volume', 'The partial pressure of the heaviest gas only'], 0, 30),
+      q('c11ch1902', 'How is the partial pressure P_A of gas A related to its mole fraction X_A and total pressure P_total?', ['P_A = X_A · P_total', 'P_A = P_total / X_A', 'P_A = (1 - X_A) · P_total', 'P_A = X_A² · P_total'], 0, 30),
+      q('c11ch1903', 'According to Graham’s Law of Effusion, how does the rate of effusion (r) of a gas relate to its molar mass (M) at constant temperature and pressure?', ['r ∝ 1 / √(M)', 'r ∝ √(M)', 'r ∝ 1 / M', 'r ∝ M²'], 0, 30),
+      q('c11ch1904', 'If gas A has a molar mass of 16 g/mol (CH₄) and gas B has a molar mass of 64 g/mol (SO₂), how much faster does gas A effuse than gas B?', ['2 times faster (√(64/16) = √4 = 2)', '4 times faster', '16 times faster', 'Half as fast'], 0, 30),
+      q('c11ch1905', 'In the van der Waals equation for real gases [P + a(n/V)²][V - nb] = nRT, what does constant "a" account for?', ['Intermolecular attractive forces between gas molecules', 'The finite excluded volume of gas molecules', 'The kinetic energy of molecules', 'The ionization potential of the gas'], 0, 30),
+      q('c11ch1906', 'In the van der Waals equation, what does constant "b" physically correct for?', ['The effective co-volume (finite volume occupied by the gas molecules themselves)', 'Intermolecular dipole attraction', 'Molecular dissociation into atoms', 'Wall collision elasticity'], 0, 30),
+      q('c11ch1907', 'What is the compressibility factor Z defined as for a real gas?', ['Z = PV / (nRT)', 'Z = nRT / (PV)', 'Z = P / (V RT)', 'Z = V / (n P)'], 0, 30),
+      q('c11ch1908', 'Under what temperature and pressure conditions do real gases behave most like an ideal gas?', ['High temperature and low pressure', 'Low temperature and high pressure', 'Low temperature and low pressure', 'High temperature and high pressure'], 0, 30),
+      q('c11ch1909', 'What is the Boyle temperature (T_B) of a gas?', ['The temperature at which a real gas obeys the ideal gas law over an appreciable range of pressure (Z ≈ 1)', 'The temperature at which a gas turns into a solid', 'Absolute zero (0 K)', 'The critical boiling point at 1 atm'], 0, 30),
+      q('c11ch1910', 'What is the root-mean-square speed (v_rms) of ideal gas molecules of molar mass M at temperature T?', ['v_rms = √(3RT / M)', 'v_rms = √(8RT / πM)', 'v_rms = √(2RT / M)', 'v_rms = 3RT / M'], 0, 30),
+    ],
+  },
+
+  // 6. Chemistry 20
+  {
+    id: 'c11-chem-20',
+    title: 'Chemical Periodicity: Electronegativity (Pauling Scale) & Electron Affinity',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ch2001', 'What is electronegativity defined as in chemical bonding theory?', ['The relative tendency of an atom in a molecule to attract shared bonding electrons toward itself', 'The energy released when an isolated atom gains an electron', 'The energy needed to remove an electron from a gaseous atom', 'The radius of a neutral atom in a crystal'], 0, 30),
+      q('c11ch2002', 'Which element has the highest electronegativity on the Pauling scale, arbitrarily assigned a value of approximately 4.0?', ['Fluorine (F)', 'Oxygen (O)', 'Chlorine (Cl)', 'Nitrogen (N)'], 0, 30),
+      q('c11ch2003', 'How does electronegativity generally trend across a period (from left to right) in the periodic table, and why?', ['Increases across the period due to increasing effective nuclear charge and decreasing atomic radius', 'Decreases because atomic mass increases', 'Remains constant within any period', 'Increases then suddenly drops to zero at nitrogen'], 0, 30),
+      q('c11ch2004', 'What is "electron gain enthalpy" (or electron affinity)?', ['The enthalpy change that occurs when an electron is added to an isolated neutral gaseous atom', 'The energy required to excite an electron to a higher shell', 'The kinetic energy of conduction electrons in metals', 'The energy needed to break a covalent single bond'], 0, 30),
+      q('c11ch2005', 'Why does Chlorine (Cl) have a more negative electron gain enthalpy (higher electron affinity) than Fluorine (F)?', ['Fluorine’s compact 2p subshell suffers strong inter-electronic repulsion, hindering incoming electrons', 'Fluorine has fewer protons than chlorine', 'Chlorine is a liquid at room temperature', 'Chlorine has higher electronegativity than fluorine'], 0, 30),
+      q('c11ch2006', 'Why are noble gases (Group 18) observed to have large positive electron gain enthalpies?', ['Incoming electrons must enter a higher, unoccupied principal energy shell due to stable octet configurations', 'Noble gases have zero nuclear charge', 'Noble gases lack valence p-orbitals', 'Noble gas electrons move at the speed of light'], 0, 30),
+      q('c11ch2007', 'According to Mulliken’s definition, how is electronegativity calculated for an element?', ['Average of its first ionization energy and electron affinity: (IE + EA) / 2', 'Square root of bond dissociation energy', 'Atomic number divided by valence electrons', 'Difference between boiling and melting points'], 0, 30),
+      q('c11ch2008', 'What is effective nuclear charge (Z_eff) experienced by valence electrons?', ['The actual nuclear charge Z minus the screening/shielding effect S of core inner electrons (Z_eff = Z - S)', 'The total number of neutrons in the nucleus', 'The ratio of protons to neutrons', 'The electric charge of the electron cloud'], 0, 30),
+      q('c11ch2009', 'How does first ionization enthalpy trend down a group (e.g., alkali metals) in the periodic table?', ['Decreases down the group due to increased shielding and larger atomic radius', 'Increases down the group because nuclear charge grows', 'Remains completely constant', 'Oscillates randomly from element to element'], 0, 30),
+      q('c11ch2010', 'Why is the first ionization enthalpy of Nitrogen ([He] 2s² 2p³) slightly higher than that of Oxygen ([He] 2s² 2p⁴)?', ['Nitrogen has an extra-stable half-filled 2p subshell (2p_x¹ 2p_y¹ 2p_z¹)', 'Nitrogen has a higher atomic number than oxygen', 'Oxygen has lower electronegativity than carbon', 'Nitrogen atoms are larger than oxygen atoms'], 0, 30),
+    ],
+  },
+
+  // 7. Biology 19
+  {
+    id: 'c11-bio-19',
+    title: 'Plant Tissue Systems: Meristems, Parenchyma, Collenchyma & Sclerenchyma',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11bi1901', 'What type of plant tissue consists of undifferentiated, actively dividing cells responsible for continuous plant growth?', ['Meristematic tissue', 'Sclerenchyma', 'Collenchyma', 'Phellem (cork)'], 0, 30),
+      q('c11bi1902', 'Which meristem located at the tips of roots and shoots is responsible for primary elongation growth in plants?', ['Apical meristem', 'Lateral meristem', 'Intercalary meristem', 'Vascular cambium'], 0, 30),
+      q('c11bi1903', 'Which lateral meristem is responsible for secondary thickening (increase in girth/diameter) in woody dicot stems?', ['Vascular cambium (and cork cambium)', 'Shoot apical meristem', 'Intercalary meristem', 'Protoderm'], 0, 30),
+      q('c11bi1904', 'What is the most abundant simple permanent plant tissue, characterized by thin primary cellulose cell walls, living cytoplasm, and intercellular spaces?', ['Parenchyma', 'Sclerenchyma', 'Xylem vessels', 'Collenchyma'], 0, 30),
+      q('c11bi1905', 'Which simple plant tissue provides flexible mechanical support to growing young stems and petioles with localized pectin and cellulose thickenings at cell corners?', ['Collenchyma', 'Sclerenchyma', 'Aerenchyma', 'Sieve tubes'], 0, 30),
+      q('c11bi1906', 'What chemical substance heavily impregnates and thickens the secondary cell walls of mature, dead sclerenchyma fibers and sclereids?', ['Lignin', 'Cutin', 'Suberin', 'Chitin'], 0, 30),
+      q('c11bi1907', 'What specialized type of parenchyma containing air-filled cavities provides buoyancy to aquatic plants (hydrophytes)?', ['Aerenchyma', 'Chlorenchyma', 'Collenchyma', 'Storage parenchyma'], 0, 30),
+      q('c11bi1908', 'What are "sclereids" (or stone cells) in plant anatomy?', ['Short, highly lignified sclerenchyma cells that give grittiness to pears and hardness to nutshells', 'Elongated photosynthetic cells in leaves', 'Water-conducting xylem tracheids', 'Sugar-transporting companion cells'], 0, 30),
+      q('c11bi1909', 'Which meristem found at the base of internodes in grasses allows regrowth after grazing or mowing?', ['Intercalary meristem', 'Cork cambium', 'Procambium', 'Root apical meristem'], 0, 30),
+      q('c11bi1910', 'What is the outermost protective cell layer of the plant primary body, often coated with a waxy cuticle?', ['Epidermis', 'Periderm', 'Endodermis', 'Cortex'], 0, 30),
+    ],
+  },
+
+  // 8. Biology 20
+  {
+    id: 'c11-bio-20',
+    title: 'Animal Tissue Architecture: Epithelial, Connective, Muscular & Nervous Tissues',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11bi2001', 'What type of epithelium consists of a single layer of flattened, scale-like cells specialized for diffusion (e.g., in lung alveoli and blood capillaries)?', ['Simple squamous epithelium', 'Stratified cuboidal epithelium', 'Pseudostratified columnar epithelium', 'Transitional epithelium'], 0, 30),
+      q('c11bi2002', 'Which tissue covers internal and external body surfaces, lines hollow organs, and rests on a basal lamina (basement membrane)?', ['Epithelial tissue', 'Connective tissue', 'Adipose tissue', 'Nervous tissue'], 0, 30),
+      q('c11bi2003', 'What is the primary protein fiber providing high tensile strength to dense regular connective tissues like tendons and ligaments?', ['Collagen', 'Elastin', 'Keratin', 'Myosin'], 0, 30),
+      q('c11bi2004', 'What type of connective tissue joins skeletal muscle firmly to bone?', ['Tendon', 'Ligament', 'Cartilage', 'Fascia'], 0, 30),
+      q('c11bi2005', 'What are the mature living cells of cartilage embedded within fluid-filled lacunae called?', ['Chondrocytes', 'Osteocytes', 'Fibroblasts', 'Mast cells'], 0, 30),
+      q('c11bi2006', 'What type of muscle tissue is striated, branched, involuntary, and connected by intercalated discs with gap junctions?', ['Cardiac muscle', 'Skeletal muscle', 'Smooth (visceral) muscle', 'Multi-unit smooth muscle'], 0, 30),
+      q('c11bi2007', 'Which muscle tissue consists of non-striated, spindle-shaped (fusiform), uninucleate cells found in stomach walls and blood vessels?', ['Smooth muscle', 'Skeletal muscle', 'Cardiac muscle', 'Voluntary muscle'], 0, 30),
+      q('c11bi2008', 'What is the primary structural and functional excitable signaling unit of the nervous system?', ['Neuron', 'Glial cell', 'Myelin sheath', 'Schwann cell'], 0, 30),
+      q('c11bi2009', 'What is the function of neuroglial (glial) cells in nervous tissue?', ['Support, nourish, insulate, and protect neurons', 'Generate muscular contractile force', 'Secrete digestive digestive enzymes', 'Store mineral calcium salts'], 0, 30),
+      q('c11bi2010', 'Which specialized connective tissue cells store triglycerides and insulate the body against heat loss?', ['Adipocytes (adipose tissue)', 'Erythrocytes', 'Plasma cells', 'Histiocytes'], 0, 30),
+    ],
+  },
+
+  // 9. English 19
+  {
+    id: 'c11-eng-19',
+    title: 'Etymology & Morphology: Greek and Latin Roots, Prefixes & Suffixes',
+    grade: 11,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c11en1901', 'What is the meaning of the Greek root "chron" found in words like *chronological*, *chronic*, and *synchronize*?', ['Time', 'Color', 'Sound', 'Earth'], 0, 30),
+      q('c11en1902', 'What does the Latin root "bene" mean in words such as *benefactor*, *benevolent*, and *benediction*?', ['Good or well', 'Evil or bad', 'Old or ancient', 'Fast or swift'], 0, 30),
+      q('c11en1903', 'What is a "morpheme" in linguistic analysis?', ['The smallest meaningful grammatical unit in a language that cannot be divided further', 'A speech sound that distinguishes words', 'A sentence with multiple clauses', 'A punctuation mark'], 0, 30),
+      q('c11en1904', 'What is the difference between a free morpheme and a bound morpheme?', ['A free morpheme can stand alone as an independent word (e.g., "play"); a bound morpheme cannot (e.g., "-ful")', 'Free morphemes are verbs only; bound are nouns', 'Free morphemes come from Latin; bound from Greek', 'Free morphemes are silent when pronounced'], 0, 30),
+      q('c11en1905', 'What does the Greek prefix "hyper-" signify in words like *hyperactive*, *hyperbole*, and *hypersensitive*?', ['Over, excessive, or beyond', 'Under, below, or deficient', 'Equal or identical', 'Opposite or against'], 0, 30),
+      q('c11en1906', 'What does the Greek prefix "hypo-" denote in medical and scientific terms like *hypodermic* and *hypothermia*?', ['Under, beneath, or deficient', 'Above, excessive', 'Around or surrounding', 'Between or among'], 0, 30),
+      q('c11en1907', 'What is a "derivational suffix" in English morphology?', ['A suffix that creates a new word or changes its grammatical category (e.g., "teach" + "-er" → "teacher")', 'A suffix indicating plural "-s"', 'A suffix indicating past tense "-ed"', 'A suffix indicating progressive "-ing"'], 0, 30),
+      q('c11en1908', 'What is the meaning of the Latin root "loqu / locut" in words like *eloquent*, *loquacious*, and *interlocutor*?', ['To speak or talk', 'To write or engrave', 'To run or flee', 'To see or observe'], 0, 30),
+      q('c11en1909', 'What does the root "path / pass" mean in words like *empathy*, *apathy*, and *compassion*?', ['Feeling, suffering, or emotion', 'Measurement or length', 'Building or structure', 'Hearing or listening'], 0, 30),
+      q('c11en1910', 'Which linguistic term describes a word formed by blending the sounds and meanings of two distinct words (e.g., *smoke* + *fog* = *smog*)?', ['Portmanteau (or blend)', 'Acronym', 'Calque', 'Eponym'], 0, 30),
+    ],
+  },
+
+  // 10. English 20
+  {
+    id: 'c11-eng-20',
+    title: 'Précis Writing: Condensation, Salient Points & Objective Paraphrasing',
+    grade: 11,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c11en2001', 'What is the standard target length of a formal academic précis relative to the original source passage?', ['Approximately one-third (1/3) of the original word count', 'Exactly one-half (1/2)', 'One-tenth (1/10)', 'Equal length but with synonyms'], 0, 30),
+      q('c11en2002', 'Which narrative grammatical person and voice should strictly be maintained in writing a précis?', ['Third person and objective tone, written in the writer’s own words in indirect speech', 'First person ("I believe...") with personal commentary', 'Second person imperative ("You must understand...")', 'Direct quotation of the original sentences'], 0, 30),
+      q('c11en2003', 'What elements of the original text should generally be omitted when condensing a passage into a précis?', ['Illustrations, repetitive examples, anecdotes, rhetorical figures, and digressions', 'The main thesis statement', 'Key topic arguments', 'Concluding findings'], 0, 30),
+      q('c11en2004', 'Is the writer of a précis permitted to include their own external opinions, critiques, or personal commentary?', ['No; a précis must remain strictly objective and faithful solely to the source author’s ideas', 'Yes, personal opinions are mandatory in the conclusion', 'Yes, if the author made a factual error', 'Only if the original author was a poet'], 0, 30),
+      q('c11en2005', 'Why is copying verbatim phrases and long sentences from the original passage considered a major flaw in précis writing?', ['A précis evaluates the student’s ability to comprehend the text and rephrase core ideas concisely in their own words', 'Précis writing requires poetic verse', 'Word count would become negative', 'It violates library copyright laws'], 0, 30),
+      q('c11en2006', 'What should always be provided at the very top of a formal précis submission?', ['A brief, accurate, and suitable title capturing the central theme', 'The student’s complete biography', 'A list of all words with their phonetic symbols', 'A decorative border illustration'], 0, 30),
+      q('c11en2007', 'When the original passage contains dialogue in direct speech, how should it be rendered in a précis?', ['Converted into concise indirect (reported) speech', 'Quoted with quotation marks', 'Expanded into dramatic script format', 'Completely deleted including the ideas'], 0, 30),
+      q('c11en2008', 'What is the primary structural requirement for the organization of a good précis?', ['A coherent, continuous paragraph with smooth transitional connectors linking the central arguments', 'A series of disjointed bullet points', 'A question-and-answer dialogue', 'A table of statistical percentages'], 0, 30),
+      q('c11en2009', 'What should be recorded at the very end of a completed précis paper?', ['The exact word count of the précis alongside the original word count', 'A list of reference websites', 'The author’s birth date', 'The printer model used'], 0, 30),
+      q('c11en2010', 'How does a précis differ from a loose summary or paraphrase?', ['A précis maintains the original logical progression and strict proportional emphasis of the source in a disciplined, concise form', 'A précis is always fictional', 'A summary is always written in verse', 'A précis translates text into another language'], 0, 30),
+    ],
+  },
+
+  // 11. Computer Science 19
+  {
+    id: 'c11-cs-19',
+    title: 'Data Structures: Stacks (LIFO), Queues (FIFO) & Circular Buffers',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11cs1901', 'What foundational operating principle governs the behavior of a Stack data structure?', ['LIFO (Last-In, First-Out)', 'FIFO (First-In, First-Out)', 'Random access', 'Priority order'], 0, 30),
+      q('c11cs1902', 'What principle governs the behavior of a standard Queue data structure?', ['FIFO (First-In, First-Out)', 'LIFO (Last-In, First-Out)', 'LILO only', 'FILO only'], 0, 30),
+      q('c11cs1903', 'What runtime error condition occurs when attempting to push an element onto a stack that has reached its maximum allocated capacity?', ['Stack Overflow', 'Stack Underflow', 'Segmentation Fault', 'Null Pointer Dereference'], 0, 30),
+      q('c11cs1904', 'What error condition occurs when attempting to pop an element from an already empty stack?', ['Stack Underflow', 'Stack Overflow', 'Array Bounds Error', 'Memory Leak'], 0, 30),
+      q('c11cs1905', 'Which data structure is standardly used by compilers and CPU runtimes to manage function call frames, local variables, and return addresses?', ['Call Stack', 'Circular Queue', 'Hash Table', 'B-Tree'], 0, 30),
+      q('c11cs1906', 'Which classic data structure is used to evaluate Postfix (Reverse Polish) mathematical expressions like "5 3 + 2 *"?', ['Stack', 'Queue', 'Binary Heap', 'Linked List'], 0, 30),
+      q('c11cs1907', 'In an array-based implementation of a Circular Queue of size N, how are the front and rear indices updated upon insertion/deletion?', ['Using modulo arithmetic: index = (index + 1) % N', 'Using bitwise negation: index = ~index', 'By shifting all elements one position left', 'By reallocating double memory on every operation'], 0, 30),
+      q('c11cs1908', 'What is a "Deque" (Double-Ended Queue)?', ['A linear collection that permits insertion and deletion at both the front and rear ends', 'A queue with two separate CPU threads', 'A queue that only accepts decimal numbers', 'A stack with no pop operation'], 0, 30),
+      q('c11cs1909', 'What is the time complexity of Push and Pop operations in an optimal Stack implementation?', ['O(1) constant time', 'O(n) linear time', 'O(log n)', 'O(n log n)'], 0, 30),
+      q('c11cs1910', 'In real-time operating systems, why are Circular Buffers widely used for streaming audio, keyboard buffers, and networking?', ['Fixed memory footprint where new data overwrites oldest data without costly element shifting or heap reallocations', 'They compress text files automatically', 'They eliminate CPU interrupts', 'They sort packets alphabetically'], 0, 30),
+    ],
+  },
+
+  // 12. Computer Science 20
+  {
+    id: 'c11-cs-20',
+    title: 'Computer Arithmetic: Octal, Hexadecimal & Bitwise Logic Operations (AND, OR, XOR, NOT)',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11cs2001', 'What are the base (radix) values of Octal and Hexadecimal numbering systems, respectively?', ['Base 8 and Base 16', 'Base 8 and Base 10', 'Base 2 and Base 16', 'Base 16 and Base 32'], 0, 30),
+      q('c11cs2002', 'How many binary bits are represented by a single hexadecimal digit?', ['4 bits (a nibble)', '3 bits', '8 bits (a byte)', '2 bits'], 0, 30),
+      q('c11cs2003', 'What is the decimal equivalent of the hexadecimal number 1A?', ['26 (1×16 + 10×1 = 26)', '16', '20', '32'], 0, 30),
+      q('c11cs2004', 'What is the result of the bitwise operation 1010 AND 1100 in binary?', ['1000', '1110', '0110', '0010'], 0, 30),
+      q('c11cs2005', 'What is the result of the bitwise operation 1010 OR 0101 in binary?', ['1111', '0000', '1010', '0101'], 0, 30),
+      q('c11cs2006', 'What is the defining rule of the bitwise XOR (Exclusive OR) operation?', ['The output bit is 1 if and only if the input bits are different; otherwise 0', 'The output bit is 1 only when both input bits are 1', 'The output bit is 1 when both input bits are 0', 'The output bit inverts the first bit only'], 0, 30),
+      q('c11cs2007', 'What is the mathematical effect of performing a logical left bit-shift (x << 1) on an unsigned integer x?', ['Multiplies x by 2', 'Divides x by 2', 'Adds 1 to x', 'Squares x'], 0, 30),
+      q('c11cs2008', 'What is the mathematical effect of performing a logical right bit-shift (x >> 1) on a positive integer x?', ['Integer division of x by 2 (floor)', 'Multiplication of x by 2', 'Subtracts 1 from x', 'Inverts all bits of x'], 0, 30),
+      q('c11cs2009', 'How is the two’s complement of an 8-bit binary number calculated to represent negative values?', ['Invert all bits (one’s complement) and add 1', 'Invert the first and last bits only', 'Add 128 to the decimal value', 'Shift all bits left by one position'], 0, 30),
+      q('c11cs2010', 'In systems programming, what bitwise operation is standardly used to isolate or clear specific bits using a mask?', ['Bitwise AND (e.g., flags & MASK)', 'Bitwise NOT', 'Bitwise Addition', 'Bitwise Exponentiation'], 0, 30),
+    ],
+  },
+
+  // 13. Economics 19
+  {
+    id: 'c11-econ-19',
+    title: 'Market Equilibrium: Price Determination, Shortages & Excess Supply',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11ec1901', 'At what market price does competitive market equilibrium occur?', ['Where quantity demanded equals quantity supplied (Qd = Qs)', 'Where production cost equals zero', 'Where supply is strictly zero', 'Where consumer income equals seller revenue'], 0, 30),
+      q('c11ec1902', 'What market condition emerges when the prevailing market price is below the equilibrium price?', ['Shortage (excess demand, Qd > Qs)', 'Surplus (excess supply)', 'Market saturation', 'Deflationary gap'], 0, 30),
+      q('c11ec1903', 'What happens in a free market when there is a surplus (excess supply, Qs > Qd)?', ['Sellers lower prices to clear excess inventory, pushing price down toward equilibrium', 'Government forces consumers to buy surplus', 'Suppliers immediately destroy all factories', 'Prices automatically double'], 0, 30),
+      q('c11ec1904', 'If consumer tastes shift strongly in favor of electric vehicles, what happens to the equilibrium price and quantity of electric vehicles (ceteris paribus)?', ['Both equilibrium price and equilibrium quantity increase', 'Price falls and quantity falls', 'Price rises and quantity falls', 'Price falls and quantity rises'], 0, 30),
+      q('c11ec1905', 'If a severe drought destroys half the global wheat crop, how does the wheat market adjust?', ['Supply curve shifts left, leading to higher equilibrium price and lower equilibrium quantity', 'Supply curve shifts right', 'Demand curve shifts left', 'Price falls to zero'], 0, 30),
+      q('c11ec1906', 'What is a government-mandated "price ceiling" set below the market equilibrium price designed to accomplish, and what unintended consequence often results?', ['Keep essential goods affordable for consumers, but often causes persistent shortages and black markets', 'Increase corporate profits', 'Create massive unsold surpluses', 'Encourage foreign exports'], 0, 30),
+      q('c11ec1907', 'What is an effective government-imposed "price floor" (such as agricultural minimum support prices or minimum wage)?', ['A minimum legal price set above the market equilibrium price', 'A maximum legal ceiling set below equilibrium', 'A voluntary guideline ignored by courts', 'A flat sales tax on imports'], 0, 30),
+      q('c11ec1908', 'What is the distinction between a "change in quantity demanded" and a "change in demand"?', ['Change in quantity demanded is a movement along the demand curve caused by price change; change in demand is a shift of the entire curve', 'There is zero economic difference', 'Quantity demanded refers to sellers; demand refers to buyers', 'Change in demand is caused only by technology'], 0, 30),
+      q('c11ec1909', 'What is "consumer surplus" in an equilibrium market diagram?', ['The area below the demand curve and above the equilibrium price line', 'The total monetary profit of producers', 'The tax revenue collected by the state', 'The unsold inventory in stores'], 0, 30),
+      q('c11ec1910', 'How does Adam Smith’s "invisible hand" concept describe market equilibrium in *The Wealth of Nations*?', ['Self-interested actions of buyers and sellers in competitive markets guide resources efficiently to meet society’s wants without central planning', 'Government bureaucrats set all prices secretly', 'Monopolies maximize public welfare', 'Barter trade eliminates currency'], 0, 30),
+    ],
+  },
+
+  // 14. Economics 20
+  {
+    id: 'c11-econ-20',
+    title: 'Theory of Distribution: Marginal Productivity Theory of Factor Pricing',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11ec2001', 'According to the Marginal Productivity Theory of Distribution, what determines the wage rate of labor in a competitive market?', ['The Value of the Marginal Product of Labor (VMP_L = P × MP_L)', 'The total cost of living index alone', 'Arbitrary decrees by factory owners', 'The average total revenue of the economy'], 0, 30),
+      q('c11ec2002', 'Why is the demand for a factor of production (e.g., labor or capital) termed a "derived demand"?', ['Demand for the factor is derived directly from the consumer demand for the final goods it helps produce', 'It is derived from government spending plans', 'It is derived from bank interest rates only', 'It comes from foreign export markets exclusively'], 0, 30),
+      q('c11ec2003', 'How is Marginal Revenue Product (MRP) of an input defined in economics?', ['MRP = Marginal Physical Product (MPP) × Marginal Revenue (MR)', 'MRP = Total Revenue / Total Labor', 'MRP = Price × Average Product', 'MRP = Wage / Output'], 0, 30),
+      q('c11ec2004', 'Under what condition will a profit-maximizing firm hire additional units of labor in the short run?', ['As long as MRP_L exceeds or equals the Marginal Factor Cost of labor (MRP_L ≥ W)', 'When total revenue is zero', 'When marginal cost exceeds marginal revenue', 'When labor cost equals 100% of product price'], 0, 30),
+      q('c11ec2005', 'What is "economic rent" as formulated by David Ricardo?', ['Payment made to a factor of production (originally land) in excess of its transfer earnings / opportunity cost', 'The monthly fee paid to rent an apartment', 'The interest earned on bank deposits', 'The depreciation of factory machinery'], 0, 30),
+      q('c11ec2006', 'What are "transfer earnings" of a factor of production?', ['The minimum payment necessary to keep a factor of production in its current employment rather than moving to its next best alternative', 'Gifts sent by family abroad', 'Pensions paid to retirees', 'Government unemployment subsidies'], 0, 30),
+      q('c11ec2007', 'What is "quasi-rent" according to Alfred Marshall?', ['Short-run earnings of man-made capital equipment (e.g., machinery) in excess of cost of operation, arising from temporary inelasticity of supply', 'Permanent rent paid on fertile agricultural soil', 'Monopoly profit on patent medicines', 'Subsidies granted to public utilities'], 0, 30),
+      q('c11ec2008', 'In liquidity preference theory of interest proposed by J.M. Keynes, what are the three motives for holding cash money?', ['Transactions motive, Precautionary motive, and Speculative motive', 'Investment, Depreciation, and Savings motives', 'Export, Import, and Tariffs motives', 'Consumer, Producer, and Government motives'], 0, 30),
+      q('c11ec2009', 'According to Joseph Schumpeter, what is the primary source of entrepreneurial economic profit?', ['Innovation and the introduction of new products, processes, or markets ("creative destruction")', 'Exploitation of manual labor', 'Monopoly pricing under royal charters', 'Passive holding of land tracts'], 0, 30),
+      q('c11ec2010', 'According to Frank Knight’s risk theory, true economic profit is the reward for bearing what kind of risk?', ['Non-insurable uncertainty (unforeseeable business events)', 'Insurable fire and theft risks', 'Routine day-to-day managerial supervision', 'Bank transfer transaction fees'], 0, 30),
+    ],
+  },
+
+  // 15. History 19
+  {
+    id: 'c11-hist-19',
+    title: 'The Safavid & Mughal Empires: Art, Administration & Gunpowder States',
+    grade: 11,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c11hi1901', 'Which founder established the Safavid Dynasty of Iran in 1501, establishing Twelver Shi’ism as the official state religion?', ['Shah Ismail I', 'Shah Abbas I', 'Shah Tahmasp I', 'Nader Shah'], 0, 30),
+      q('c11hi1902', 'Under which Safavid ruler did the empire achieve its cultural and architectural golden age, making Isfahan the imperial capital ("Half the World")?', ['Shah Abbas I (The Great)', 'Shah Ismail I', 'Shah Safi', 'Sultan Husayn'], 0, 30),
+      q('c11hi1903', 'Which Central Asian prince founded the Mughal Empire in 1526 after defeating Ibrahim Lodi at the First Battle of Panipat?', ['Zahir al-Din Muhammad Babur', 'Humayun', 'Akbar the Great', 'Sher Shah Suri'], 0, 30),
+      q('c11hi1904', 'What was the "Mansabdari system" instituted by Mughal Emperor Akbar to organize administration and military ranking?', ['A centralized grading system assigning civil and military officials numerical ranks (Zat and Sawar) governing pay and cavalry obligations', 'A land hereditary feudal barony', 'A religious court for scholars', 'A naval merchant guild'], 0, 30),
+      q('c11hi1905', 'What was Akbar’s policy of "Sulh-i Kul" that characterized his reign and promoted harmony among India’s diverse populations?', ['Universal peace, religious tolerance, and civil coexistence among all faiths', 'Forced religious conversions across the empire', 'Exile of non-Muslim merchants', 'Mandatory military service for farmers'], 0, 30),
+      q('c11hi1906', 'Who was Akbar’s brilliant finance minister who revolutionized revenue collection through the "Zabt" land measurement and tax assessment system?', ['Raja Todar Mal', 'Birbal', 'Abul Fazl', 'Bairam Khan'], 0, 30),
+      q('c11hi1907', 'Which Mughal emperor built the Taj Mahal in Agra as a mausoleum for his beloved wife Mumtaz Mahal?', ['Shah Jahan', 'Jahangir', 'Aurangzeb', 'Babur'], 0, 30),
+      q('c11hi1908', 'What comprehensive Persian court chronicle recording Akbar’s administration, army, and cultural geography was written by Abul Fazl?', ['Ain-i-Akbari (part of Akbarnama)', 'Baburnama', 'Tuzk-e-Jahangiri', 'Tarikh-i-Firishta'], 0, 30),
+      q('c11hi1909', 'Why were the Ottoman, Safavid, and Mughal empires collectively termed the "Gunpowder Empires" by historians Marshall Hodgson and William McNeill?', ['Their dramatic military expansions and centralized bureaucratic power relied upon advanced artillery, firearms, and siege warfare', 'They traded gunpowder exclusively with Europe', 'They banned all traditional cavalry', 'They mined all global sulfur deposits'], 0, 30),
+      q('c11hi1910', 'Under which 17th-century Mughal emperor did the empire reach its maximum geographical expanse across the Indian subcontinent?', ['Aurangzeb Alamgir', 'Akbar', 'Shah Jahan', 'Humayun'], 0, 30),
+    ],
+  },
+
+  // 16. History 20
+  {
+    id: 'c11-hist-20',
+    title: 'The League of Nations: Origins, Mandates System & Structural Weaknesses',
+    grade: 11,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c11hi2001', 'Which US President championed the creation of the League of Nations as the 14th point in his Fourteen Points address of 1918?', ['Woodrow Wilson', 'Theodore Roosevelt', 'Franklin D. Roosevelt', 'Herbert Hoover'], 0, 30),
+      q('c11hi2002', 'In which international peace treaty of 1919 was the Covenant of the League of Nations officially incorporated?', ['Treaty of Versailles', 'Treaty of Brest-Litovsk', 'Treaty of Utrecht', 'Treaty of Ghent'], 0, 30),
+      q('c11hi2003', 'Where was the permanent administrative headquarters of the League of Nations established in 1920?', ['Geneva, Switzerland (Palais des Nations)', 'The Hague, Netherlands', 'Paris, France', 'London, UK'], 0, 30),
+      q('c11hi2004', 'Why did the United States never join the League of Nations despite its President having conceptualized it?', ['The US Senate rejected ratification of the Treaty of Versailles and voted against joining to maintain isolationism', 'The League barred English-speaking countries', 'The US was bankrupt after World War I', 'The League required all members to adopt monarchy'], 0, 30),
+      q('c11hi2005', 'What voting rule in both the League Assembly and Council severely paralyzed timely collective decision-making during international crises?', ['Unanimity rule (every decision required unanimous agreement among member states)', 'Simple majority vote', 'Two-thirds majority rule', 'Veto power reserved only for Asian states'], 0, 30),
+      q('c11hi2006', 'What was the League of Nations "Mandates System"?', ['Former German colonies and Ottoman territories were placed under the tutelage of Allied powers (e.g., Britain, France) until deemed ready for self-rule', 'A global mandatory military draft', 'An international gold currency system', 'A food rationing program for refugees'], 0, 30),
+      q('c11hi2007', 'What Japanese military aggression in 1931 exposed the League’s inability to stop major power aggression, leading to Japan’s withdrawal?', ['Invasion and annexation of Manchuria (Mukden Incident)', 'Invasion of the Philippines', 'Bombing of Darwin', 'Annexation of Hawaii'], 0, 30),
+      q('c11hi2008', 'Which African nation’s invasion by Fascist Italy in 1935 exposed the utter failure of League of Nations economic sanctions?', ['Abyssinia (Ethiopia)', 'Egypt', 'Libya', 'Morocco'], 0, 30),
+      q('c11hi2009', 'Which major European power was initially barred from joining the League until 1926 (admitted under the Locarno Treaties) and left under Hitler in 1933?', ['Germany', 'Soviet Union', 'Austria', 'Italy'], 0, 30),
+      q('c11hi2010', 'What autonomous judicial body associated with the League was established at The Hague to settle legal disputes?', ['Permanent Court of International Justice (PCIJ)', 'International Maritime Court', 'Nuremberg Tribunal', 'European Court of Human Rights'], 0, 30),
+    ],
+  },
+
+  // 17. Geography 19
+  {
+    id: 'c11-geo-19',
+    title: 'Mass Wasting: Landslides, Mudflows, Soil Creep & Solifluction',
+    grade: 11,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c11ge1901', 'What is "mass wasting" (mass movement) in physical geomorphology?', ['The downslope movement of rock, regolith, and soil under the direct influence of gravity without an transporting medium like flowing river water', 'Wind erosion in coastal sand dunes', 'Glacial carving of U-shaped valleys', 'Chemical dissolution of limestone caves'], 0, 30),
+      q('c11ge1902', 'What is the "angle of repose" of loose sediment?', ['The steepest slope angle at which loose, granular material remains stable without sliding downslope', 'The angle of solar radiation on a cliff', 'The dip angle of folded bedrock strata', 'The inclination of a fault plane'], 0, 30),
+      q('c11ge1903', 'What is "soil creep"?', ['An extremely slow, imperceptible downhill movement of soil and regolith, visible over time through tilted fence posts, bent tree trunks, and displaced walls', 'A catastrophic rapid rock avalanche', 'A volcanic mudflow', 'Underground sinkhole collapse'], 0, 30),
+      q('c11ge1904', 'What is "solifluction"?', ['Slow downslope flow of water-saturated soil over an impermeable permafrost layer in periglacial/subpolar regions', 'Windblown sand accumulation in desert dunes', 'Wave erosion along marine cliffs', 'Rapid mudflows triggered by tropical storms'], 0, 30),
+      q('c11ge1905', 'What is a "slump" (rotational slide)?', ['A mass movement where a cohesive block of rock or soil moves downward and outward along a curved, concave slip surface', 'A vertical drop of free-falling rock fragments', 'A dry dust storm across plains', 'A gradual settling of volcanic ash'], 0, 30),
+      q('c11ge1906', 'What is a "lahar"?', ['A destructive volcanic mudflow or debris flow composed of wet pyroclastic material and water rushing down a volcano slope', 'A coastal sand spit', 'A glacial moraine ridge', 'An underground limestone cavern'], 0, 30),
+      q('c11ge1907', 'What role does heavy rainfall water saturation play in triggering catastrophic landslides?', ['Adds heavy weight to slope material and increases pore water pressure, drastically reducing internal shear strength', 'Cools the bedrock to freezing temperatures', 'Dissolves all granite rocks within seconds', 'Generates upward magnetic repulsion'], 0, 30),
+      q('c11ge1908', 'What is a "talus" (or scree) slope?', ['An apron of loose, angular rock fragments accumulated at the base of a cliff or steep mountain wall from rockfalls', 'A flat river delta deposit', 'A windblown loess plateau', 'A coastal barrier sand bar'], 0, 30),
+      q('c11ge1909', 'Why does deforestation and clear-cutting on steep mountain slopes dramatically accelerate mass wasting?', ['Tree root networks that mechanically anchor soil are lost, and vegetative water absorption ceases', 'Trees produce gravity that stabilizes hillsides', 'Bare soil attracts earthquakes', 'Sunlight increases slope rock weight'], 0, 30),
+      q('c11ge1910', 'Which civil engineering technique helps stabilize steep highway rock cuts to prevent rockfalls?', ['Installing rock bolts, wire mesh netting, retaining walls, and weep-hole drainage pipes', 'Paving the slope with smooth plastic sheets', 'Soaking the hillside with water hoses', 'Removing all vegetation and soil'], 0, 30),
+    ],
+  },
+
+  // 18. Geography 20
+  {
+    id: 'c11-geo-20',
+    title: 'Human Settlements: Rural Settlement Patterns (Nucleated, Dispersed, Linear)',
+    grade: 11,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c11ge2001', 'What is a "nucleated" (clustered) rural settlement pattern?', ['Houses and farm buildings are closely grouped together around a central feature like a village green, water source, or place of worship', 'Farms are spaced miles apart across plains', 'Dwellings follow a single line along a highway', 'Settlements move seasonally with herds'], 0, 30),
+      q('c11ge2002', 'What is a "dispersed" rural settlement pattern?', ['Individual farmsteads are scattered widely across the landscape, isolated from neighboring farmhouses (common in North American agricultural belts)', 'Houses sharing common courtyard walls in dense rows', 'Circular villages surrounding a central fort', 'High-rise apartment clusters'], 0, 30),
+      q('c11ge2003', 'What is a "linear" rural settlement pattern?', ['Buildings and farmsteads arranged in a narrow line along a natural or man-made feature like a river, canal, road, or valley floor', 'Houses arranged in concentric rings around a hill', 'Houses scattered randomly in alpine forests', 'Dwellings clustered around a dry well'], 0, 30),
+      q('c11ge2004', 'In settlement geography, what is the distinction between "site" and "situation"?', ['Site refers to the physical characteristics of the precise plot of land (e.g., elevation, soil, water); situation refers to its location relative to surrounding regions and transport routes', 'Site refers to future size; situation refers to historical age', 'Site is urban; situation is rural', 'Site refers to climate; situation refers to soil type'], 0, 30),
+      q('c11ge2005', 'What is a "wet-point site" in historical settlement geography?', ['A settlement deliberately located near a reliable water supply (spring, river, oasis) in an otherwise arid or dry landscape', 'A settlement built on a flooded marshland', 'A coastal lighthouse on a submerged reef', 'A floating boat village in a lake'], 0, 30),
+      q('c11ge2006', 'What is a "dry-point site"?', ['A settlement deliberately founded on higher, elevated ground to escape seasonal flooding in marshy lowlands or river floodplains', 'A town built in a desert with no water', 'An underground mining community', 'A seaport with no freshwater wells'], 0, 30),
+      q('c11ge2007', 'What historical factors favored the development of nucleated villages in medieval Europe and Asia?', ['Need for communal defense against invaders, collective field farming systems, and shared deep water wells', 'Abundant automobile ownership', 'Individual private ranching of thousands of acres', 'Government prohibition against community living'], 0, 30),
+      q('c11ge2008', 'What is a "circular" or round village pattern (e.g., Rundling settlements in central Europe)?', ['Dwellings arranged in a ring surrounding a central open green or corral for protecting livestock at night', 'A village built on a circular volcanic crater rim', 'A town built around an airport runway', 'A linear street village along a riverbank'], 0, 30),
+      q('c11ge2009', 'What settlement morphology developed along the St. Lawrence River in Quebec where narrow farm plots extend back from the riverbank?', ['Long-lot (seigneurial) linear settlement system giving each farmer water access', 'Dispersed homestead grid pattern', 'Nucleated hillfort cluster', 'Concentric circular ranch'], 0, 30),
+      q('c11ge2010', 'How does the introduction of modern piped water and rural electrical grids affect settlement geography?', ['Reduces dependence on local wet-point sites, allowing more flexible and dispersed residential development', 'Forces all villagers to move into caves', 'Eliminates all agricultural farming', 'Bans linear roadside construction'], 0, 30),
+    ],
+  },
+
+  // 19. Islamic Studies 19
+  {
+    id: 'c11-isl-19',
+    title: 'The Compilation of the Quran: Abu Bakr’s Commission & Uthman’s Master Codex',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11is1901', 'What critical historical event prompted Umar ibn al-Khattab to urge Caliph Abu Bakr to compile the written Quran into a single volume?', ['The martyrdom of many Quran memorizers (*Huffaz*) at the Battle of Yamama against Musaylimah (12 AH)', 'The conquest of Jerusalem', 'The Great Fire of Alexandria', 'The migration of Muslims to Abyssinia'], 0, 30),
+      q('c11is1902', 'Which companion was commissioned by Abu Bakr to head the committee that compiled the first complete official manuscript (*Suhuf*) of the Quran?', ['Zayd ibn Thabit (RA)', 'Ali ibn Abi Talib (RA)', 'Abdullah ibn Mas’ud (RA)', 'Ubayy ibn Ka’b (RA)'], 0, 30),
+      q('c11is1903', 'Why was Zayd ibn Thabit uniquely qualified for this momentous task?', ['He was a young, sharp, trustworthy primary scribe of revelation and had memorized the entire Quran in the Prophet’s presence', 'He was the oldest man in Makkah', 'He owned a papyrus mill in Egypt', 'He was the governor of Yemen'], 0, 30),
+      q('c11is1904', 'What rigorous dual-verification standard did Zayd ibn Thabit demand for every verse before recording it in the first compiled manuscript?', ['Required personal memorization corroboration plus two reliable witnesses testifying that it was written down directly before the Prophet', 'Accepted any single verbal recitation heard on the street', 'Relied only on Persian translated copies', 'Drew lots between differing poetic accounts'], 0, 30),
+      q('c11is1905', 'With whom was the original master manuscript (*Suhuf*) deposited after the passing of Abu Bakr and Umar?', ['Hafsah bint Umar (RA), wife of the Prophet', 'Aisha bint Abi Bakr (RA)', 'Uthman ibn Affan (RA)', 'Fatimah al-Zahra (RA)'], 0, 30),
+      q('c11is1906', 'What crisis during the reign of the third Caliph, Uthman ibn Affan (RA), prompted the second phase of Quranic standardization?', ['Disputes and confusion among Muslim soldiers from Syria and Iraq over differing regional dialect recitations during the Armenia-Azerbaijan campaign', 'Loss of the original Arabic grammar books', 'Shortage of parchment in Madinah', 'A revolt by Bedouin tribes demanding shorter chapters'], 0, 30),
+      q('c11is1907', 'Which companion brought this recitation controversy to Caliph Uthman’s urgent attention saying "Save this Ummah before they differ about the Book"?', ['Hudhayfah ibn al-Yaman (RA)', 'Amr ibn al-Aas (RA)', 'Khalid ibn al-Walid (RA)', 'Salman al-Farsi (RA)'], 0, 30),
+      q('c11is1908', 'What guideline did Caliph Uthman give to the editorial committee if they differed with Zayd ibn Thabit over spelling or grammar?', ['Write it in the dialect of Quraysh, for in their tongue the Quran was revealed', 'Write it in the Himyarite script', 'Translate it into Syriac', 'Omit the disputed verse entirely'], 0, 30),
+      q('c11is1909', 'What was the standardized master written codex prepared under Caliph Uthman called?', ['Mushaf al-Imam (or the Uthmanic Codex)', 'Al-Muwatta', 'Sahih al-Jami', 'Al-Risalah'], 0, 30),
+      q('c11is1910', 'What did Caliph Uthman do once authoritative copies were prepared from the master codex?', ['Dispatched copies to major provincial capitals (Makkah, Kufa, Basra, Damascus) with certified reciters to ensure uniform textual preservation', 'Sold them at international auctions', 'Hid them in secret desert vaults', 'Restricted access only to royal family members'], 0, 30),
+    ],
+  },
+
+  // 20. Islamic Studies 20
+  {
+    id: 'c11-isl-20',
+    title: 'Islamic Ethics of Environmental Cleanliness, Water Conservation & Public Health',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11is2001', 'What celebrated Hadith in Sahih Muslim emphasizes the profound spiritual rank of personal hygiene and purity?', ['"Cleanliness/Purity (*Al-Tahoor*) is half of faith (*Nisf al-Iman*)"', '"Wealth is half of faith"', '"Eloquence is half of faith"', '"Silence is half of faith"'], 0, 30),
+      q('c11is2002', 'What public civic duty did Prophet Muhammad (PBUH) identify as a recognized branch of faith (*Iman*) in a famous Hadith?', ['"Removing a harmful obstacle (e.g., thorn, stone, waste) from the public road/path"', '"Building high boundary walls"', '"Trading in precious metals"', '"Speaking loudly in markets"'], 0, 30),
+      q('c11is2003', 'What three public spaces did the Prophet explicitly forbid polluting or defecating in, warning of incurred curses (*Al-Mala’in al-Thalath*)?', ['Water resources/springs, public pathways, and shady resting spots used by travelers', 'Private agricultural barns', 'Barren rocky mountain peaks', 'Empty desert valleys far from travelers'], 0, 30),
+      q('c11is2004', 'What foundational public health quarantine rule did Prophet Muhammad mandate regarding contagious epidemic plagues in Sahih Bukhari?', ['"If you hear of a plague in a land, do not enter it; and if it breaks out in a land while you are in it, do not depart from it"', '"Flee immediately into crowded cities"', '"Visit the sick without washing"', '"Ignore infectious symptoms completely"'], 0, 30),
+      q('c11is2005', 'What dental and oral hygiene practice did the Prophet maintain and passionately recommend before every prayer?', ['Using the Siwak (Miswak chewing stick)', 'Rinsing mouth with vinegar', 'Chewing raw mint leaves only', 'Washing teeth only once a year'], 0, 30),
+      q('c11is2006', 'What did the Prophet forbid doing into stagnant, non-flowing water in Sahih Muslim to safeguard public hygiene?', ['Urinating or washing in stagnant water, which breeds disease pathogens', 'Drawing water for horses', 'Looking at one’s reflection', 'Throwing clean pebbles into water'], 0, 30),
+      q('c11is2007', 'What did the Prophet teach about covering food and beverage vessels overnight in households?', ['"Cover the vessels and tie the water-skins, for there is a night in the year when pestilence descends and settles in uncovered vessels"', '"Leave all food open to sunlight"', '"Keep kitchen doors unlocked"', '"Never wash storage bowls"'], 0, 30),
+      q('c11is2008', 'What is the Islamic legal classification of an action that causes environmental harm, air pollution, or contamination to a community?', ['Haram (forbidden), based on the legal maxim "La darar wa la dirar" (There shall be no inflicting harm nor reciprocating harm)', 'Mubah (freely permissible)', 'Mustahabb (highly recommended)', 'Mandatory civic duty'], 0, 30),
+      q('c11is2009', 'Why does Islam mandate ritual bathing (*Ghusl*) before the weekly congregational Friday prayer (Jum’ah)?', ['To ensure every congregant attends the mass gathering clean, odorless, refreshed, and respectful of fellow worshipers', 'To demonstrate social status', 'To wash away agricultural debt', 'Because prayer is invalid without perfume'], 0, 30),
+      q('c11is2010', 'What is the broader philosophical view of the human relationship to the Earth and natural environment in Islam?', ['Humans are entrusted stewards (*Khulafa’*) accountable before Allah for preserving cosmic balance (*Mizan*) and practicing moderation', 'Humans are absolute owners entitled to exploit nature recklessly', 'Nature is evil and must be conquered', 'Earth’s resources are infinite and waste has no consequence'], 0, 30),
+    ],
+  },
+
+  // ==========================================
+  // CLASS 12: QUIZZES (20)
+  // ==========================================
+
+  // 21. Maths 19
+  {
+    id: 'c12-math-19',
+    title: 'Differential Calculus: Mean Value Theorems (Rolle’s & Lagrange’s) & Concavity',
+    grade: 12,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c12ma1901', 'What are the three essential hypotheses of Rolle’s Theorem for a function f(x) on [a, b]?', ['Continuous on [a, b], differentiable on (a, b), and f(a) = f(b)', 'Continuous on (a, b) and f(a) > f(b)', 'Differentiable at every integer', 'Monotonically increasing on [a, b]'], 0, 30),
+      q('c12ma1902', 'If f(x) satisfies Rolle’s Theorem on [a, b], what conclusion is guaranteed to exist for at least one point c ∈ (a, b)?', ['f\'(c) = 0 (horizontal tangent)', 'f\'(c) = 1', 'f(c) = 0', 'f\'\'(c) > 0'], 0, 30),
+      q('c12ma1903', 'According to Lagrange’s Mean Value Theorem, if f is continuous on [a, b] and differentiable on (a, b), what does f\'(c) equal for some c ∈ (a, b)?', ['f\'(c) = [f(b) - f(a)] / (b - a)', 'f\'(c) = 0', 'f\'(c) = [f(b) + f(a)] / 2', 'f\'(c) = (b - a) / [f(b) - f(a)]'], 0, 30),
+      q('c12ma1904', 'What is the geometric meaning of Lagrange’s Mean Value Theorem?', ['There is at least one point on the curve where the tangent line is parallel to the secant line joining endpoints (a, f(a)) and (b, f(b))', 'The curve must cross the x-axis', 'The tangent line is perpendicular to the x-axis', 'The area under the curve equals a rectangle'], 0, 30),
+      q('c12ma1905', 'According to Cauchy’s Mean Value Theorem for functions f and g, what does [f(b) - f(a)] / [g(b) - g(a)] equal for some c ∈ (a, b)?', ['f\'(c) / g\'(c)', 'f(c) / g(c)', 'f\'(c) · g\'(c)', '[f\'(c) + g\'(c)] / 2'], 0, 30),
+      q('c12ma1906', 'If f\'\'(x) > 0 for all x in an interval I, what is the shape and concavity of the curve y = f(x) on I?', ['Concave upward (convex downward)', 'Concave downward', 'Inflectional line', 'Asymptotic curve'], 0, 30),
+      q('c12ma1907', 'What is a "point of inflection" on the graph of a differentiable function f(x)?', ['A point where the concavity changes from upward to downward (or vice versa), and f\'\'(x) = 0 or does not exist', 'A point where f(x) = 0', 'The absolute maximum point of f', 'The y-intercept of the curve'], 0, 30),
+      q('c12ma1908', 'If f\'(c) = 0 and f\'\'(c) < 0 for a twice-differentiable function f, what does the Second Derivative Test conclude about x = c?', ['f has a local maximum at x = c', 'f has a local minimum at x = c', 'f has a point of inflection at x = c', 'The test is inconclusive'], 0, 30),
+      q('c12ma1909', 'What does the Second Derivative Test conclude if f\'(c) = 0 and f\'\'(c) = 0?', ['The test is inconclusive; higher-order derivatives or first derivative sign testing must be used', 'x = c is definitely an inflection point', 'x = c is definitely a local minimum', 'x = c is definitely a local maximum'], 0, 30),
+      q('c12ma1910', 'If f\'(x) > 0 for every x in (a, b), what property does f possess on that interval?', ['f is strictly increasing on (a, b)', 'f is strictly decreasing on (a, b)', 'f is constant throughout (a, b)', 'f has an asymptote at midpoint'], 0, 30),
+    ],
+  },
+
+  // 22. Maths 20
+  {
+    id: 'c12-math-20',
+    title: 'Vector Algebra: Scalar Triple Product, Vector Triple Product & Coplanarity',
+    grade: 12,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c12ma2001', 'How is the scalar triple product (box product) of three vectors a, b, and c defined and denoted?', ['[a b c] = a · (b × c)', '[a b c] = a × (b · c)', '[a b c] = (a · b) · c', '[a b c] = a × b × c'], 0, 30),
+      q('c12ma2002', 'What geometric quantity is represented by the absolute value of the scalar triple product |a · (b × c)|?', ['The volume of the parallelepiped formed by vectors a, b, and c as adjacent edges', 'The area of the triangle formed by a and b', 'The length of the body diagonal', 'The surface area of a tetrahedron'], 0, 30),
+      q('c12ma2003', 'What is the necessary and sufficient condition for three non-zero vectors a, b, and c to be coplanar?', ['[a b c] = 0 (scalar triple product is zero)', 'a · b = 0', 'a × b = c', '|a| + |b| = |c|'], 0, 30),
+      q('c12ma2004', 'What is the volume of a tetrahedron whose three coterminous edges are given by vectors a, b, and c?', ['(1/6) |[a b c]|', '(1/3) |[a b c]|', '(1/2) |[a b c]|', '2 |[a b c]|'], 0, 30),
+      q('c12ma2005', 'How does the sign of the scalar triple product change if any two vectors in [a b c] are interchanged (e.g., [b a c])?', ['Changes sign: [b a c] = -[a b c]', 'Remains unchanged', 'Becomes zero', 'Multiplies by 2'], 0, 30),
+      q('c12ma2006', 'What is the vector triple product expansion for a × (b × c) (known as the BAC-CAB rule)?', ['(a · c) b - (a · b) c', '(a · b) c - (a · c) b', '(b · c) a - (a · b) c', '(a × b) · c'], 0, 30),
+      q('c12ma2007', 'Is the vector cross product associative (does a × (b × c) always equal (a × b) × c)?', ['No, vector cross product is generally non-associative', 'Yes, always associative for any vectors', 'Only if all three vectors are parallel', 'Only if the vectors are unit vectors'], 0, 30),
+      q('c12ma2008', 'What is the value of the scalar triple product if any two of the three vectors are identical (e.g., [a a b])?', ['0 (since a × a = 0)', '|a|² |b|', '1', '-1'], 0, 30),
+      q('c12ma2009', 'What is the scalar triple product [i j k] of the standard Cartesian unit vectors?', ['1', '0', '-1', '3'], 0, 30),
+      q('c12ma2010', 'How is the scalar triple product [a b c] computed in Cartesian components (a₁, a₂, a₃), (b₁, b₂, b₃), (c₁, c₂, c₃)?', ['As the 3×3 determinant of the matrix whose rows are the components of a, b, and c', 'As the sum of all components', 'As the product of the three vector magnitudes', 'As the trace of the 3×3 matrix'], 0, 30),
+    ],
+  },
+
+  // 23. Physics 19
+  {
+    id: 'c12-phys-19',
+    title: 'Electromagnetic Spectrum: Radio, Infrared, Ultraviolet, X-Rays & Gamma Rays',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ph1901', 'In which order are electromagnetic waves arranged from lowest frequency (longest wavelength) to highest frequency (shortest wavelength)?', ['Radio waves < Microwaves < Infrared < Visible < Ultraviolet < X-rays < Gamma rays', 'Gamma rays < X-rays < Ultraviolet < Visible < Infrared < Microwaves < Radio', 'Radio waves < Ultraviolet < Infrared < Visible < X-rays < Gamma rays', 'Visible < Radio < Microwaves < Infrared < X-rays < Gamma rays'], 0, 30),
+      q('c12ph1902', 'What physical mechanism produces radio waves in telecommunication antenna systems?', ['Accelerated movement of electric charges (electrons oscillating in an antenna wire)', 'Radioactive nuclear decay', 'Transitions of inner atomic shell electrons', 'Thermal vibrations of chemical bonds'], 0, 30),
+      q('c12ph1903', 'Why are infrared (IR) waves commonly referred to as "heat waves"?', ['Water and other molecules readily absorb IR radiation, increasing their thermal vibrational energy', 'They are emitted only by glowing molten lava', 'They travel faster than the speed of light', 'They possess the highest photon energy'], 0, 30),
+      q('c12ph1904', 'Which specific range of the electromagnetic spectrum is detected by the human eye’s photoreceptors?', ['Visible light (wavelengths approximately 380 nm to 750 nm)', 'Infrared (1 mm to 750 nm)', 'Ultraviolet (10 nm to 400 nm)', 'Microwaves (1 mm to 1 m)'], 0, 30),
+      q('c12ph1905', 'Which atmospheric gas layer in the stratosphere absorbs harmful solar ultraviolet (UV-B and UV-C) radiation to protect terrestrial life?', ['Ozone layer (O₃)', 'Carbon dioxide layer', 'Nitrogen gas mantle', 'Methane band'], 0, 30),
+      q('c12ph1906', 'How are medical diagnostic X-rays typically generated in an X-ray tube?', ['Bombarding a heavy metal target (such as tungsten) with high-speed electrons (Bremsstrahlung and characteristic transitions)', 'Passing radio waves through crystal prisms', 'Heating graphite filaments to 500 K', 'Radioactive beta decay of carbon-14'], 0, 30),
+      q('c12ph1907', 'What is the physical origin of Gamma (γ) rays in modern physics?', ['Nuclear de-excitation and radioactive decay of unstable atomic nuclei', 'Oscillation of conduction electrons in cell phone towers', 'Molecular rotation in microwave ovens', 'Surface reflection of solar rays'], 0, 30),
+      q('c12ph1908', 'What is the speed of all electromagnetic waves in a vacuum?', ['c ≈ 3.00 × 10⁸ m/s (1 / √(μ₀ ε₀))', '3.00 × 10⁶ m/s', '343 m/s (speed of sound)', 'Varies with wave frequency'], 0, 30),
+      q('c12ph1909', 'Why are microwaves utilized in radar navigation and microwave ovens (~2.45 GHz)?', ['Short wavelengths penetrate clouds and mist for radar, and match resonant dielectric heating absorption of liquid water molecules in food', 'Microwaves carry infinite quantum energy', 'Microwaves ionize air molecules completely', 'Microwaves do not reflect from metal'], 0, 30),
+      q('c12ph1910', 'What is the energy of a single photon of frequency ν related to Planck’s constant h?', ['E = h ν = h c / λ', 'E = h / ν', 'E = (1/2) h ν²', 'E = h λ / c'], 0, 30),
+    ],
+  },
+
+  // 24. Physics 20
+  {
+    id: 'c12-phys-20',
+    title: 'Solid State Electronics: Zener Diodes, Photodiodes & Solar Cell Voltage',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ph2001', 'What is the primary operational application of a heavily doped p-n junction Zener diode?', ['DC voltage regulation (maintains constant output voltage under reverse breakdown)', 'AC audio amplification', 'Radio wave tuning', 'Digital memory storage'], 0, 30),
+      q('c12ph2002', 'In which bias condition is a Zener diode operated when used as a voltage regulator?', ['Reverse breakdown bias region', 'Forward conduction bias', 'Zero bias', 'Unbiased alternating mode'], 0, 30),
+      q('c12ph2003', 'What is "Zener breakdown" physically caused by in heavily doped p-n junctions with very narrow depletion layers?', ['Strong electric field across the narrow junction directly pulling valence electrons into the conduction band (internal field emission)', 'Thermal runaway destroying the silicon lattice', 'Collision ionization by minority carriers at high voltage', 'Mechanical vibration of copper pins'], 0, 30),
+      q('c12ph2004', 'How does "Avalanche breakdown" differ from Zener breakdown in moderately or lightly doped diodes?', ['Minority carriers accelerated by high reverse voltage collide with lattice atoms, generating secondary electron-hole pairs via impact ionization', 'It occurs at much lower voltage than Zener breakdown', 'It requires forward bias to trigger', 'It involves zero current flow'], 0, 30),
+      q('c12ph2005', 'In which biasing mode is a semiconductor photodiode operated to detect optical signals?', ['Reverse bias', 'Forward bias', 'Zero bias only', 'Saturated AC bias'], 0, 30),
+      q('c12ph2006', 'Why is a photodiode operated in reverse bias rather than forward bias for light detection?', ['Fractional change in minority carrier reverse current upon illumination is far easier to measure than tiny percentage changes in large forward current', 'Forward bias melts the photodiode chip', 'Reverse bias produces colored laser beams', 'Reverse bias eliminates semiconductor bandgaps'], 0, 30),
+      q('c12ph2007', 'How does a photovoltaic solar cell generate electrical energy from incident sunlight?', ['Photons with energy hν > E_g generate electron-hole pairs near the junction, which are separated by the internal junction electric field', 'Heat boils water inside the silicon chip', 'Sunlight charges piezoelectric crystals', 'Magnetic fields spin miniature generators'], 0, 30),
+      q('c12ph2008', 'What does the "open-circuit voltage" (V_oc) of a solar cell represent?', ['The maximum voltage available from a solar cell when the net external circuit current is zero (I = 0)', 'The voltage when the cell is short-circuited', 'The breakdown voltage under darkness', 'The line voltage of the utility grid'], 0, 30),
+      q('c12ph2009', 'What semiconductor material is most widely used for manufacturing commercial photovoltaic solar panels due to optimal bandgap (~1.1 eV)?', ['Silicon (Si)', 'Lead (Pb)', 'Diamond', 'Copper (Cu)'], 0, 30),
+      q('c12ph2010', 'What is the typical forward turn-on threshold voltage for a standard silicon p-n junction diode at room temperature?', ['≈ 0.7 V', '≈ 0.3 V', '≈ 5.0 V', '≈ 0.05 V'], 0, 30),
+    ],
+  },
+
+  // 25. Chemistry 19
+  {
+    id: 'c12-chem-19',
+    title: 'Organic Nitrogen Compounds: Nitroalkanes, Nitriles & Isocyanides',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ch1901', 'What major product is formed when nitrobenzene (C₆H₅NO₂) is reduced with tin and concentrated hydrochloric acid (Sn / HCl)?', ['Aniline (C₆H₅NH₂)', 'Benzaldehyde', 'Benzoic acid', 'Phenol'], 0, 30),
+      q('c12ch1902', 'Why is the nitro group (-NO₂) on a benzene ring classified as strongly deactivating and meta-directing in electrophilic substitution?', ['Strong -I (inductive) and -M (resonance electron-withdrawing) effects withdraw electron density from ortho/para positions', 'It donates lone pairs into the ring', 'It is an electron-rich Lewis base', 'It lowers the boiling point of benzene'], 0, 30),
+      q('c12ch1903', 'What product is obtained by the complete acidic hydrolysis of an alkyl nitrile (R-C≡N)?', ['Carboxylic acid (R-COOH) and ammonium ion', 'Primary alcohol and amine', 'Ketone and hydrogen gas', 'Aldehyde and nitrogen gas'], 0, 30),
+      q('c12ch1904', 'What chemical test produces an intensely foul-smelling alkyl isocyanide (carbylamine) when a primary amine is heated with chloroform and alcoholic KOH?', ['Carbylamine test (Hofmann’s isocyanide test)', 'Fehling’s test', 'Lucas test', 'Tollens’ test'], 0, 30),
+      q('c12ch1905', 'Can secondary or tertiary amines give a positive carbylamine test?', ['No, only aliphatic and aromatic primary amines give a positive carbylamine test', 'Yes, all amines give positive tests', 'Only tertiary amines give it', 'Only secondary aromatic amines give it'], 0, 30),
+      q('c12ch1906', 'What reduction reaction uses sodium and ethanol (or LiAlH₄) to convert alkyl nitriles into primary amines?', ['Mendius reaction', 'Clemmensen reduction', 'Rosenmund reduction', 'Wolf-Kishner reduction'], 0, 30),
+      q('c12ch1907', 'When an alkyl halide (R-X) reacts with potassium cyanide (KCN), what is the major organic product formed?', ['Alkyl cyanide / nitrile (R-CN)', 'Alkyl isocyanide (R-NC)', 'Nitroalkane', 'Primary amine'], 0, 30),
+      q('c12ch1908', 'When an alkyl halide (R-X) reacts with silver cyanide (AgCN), what is the major product formed due to the covalent nature of AgCN?', ['Alkyl isocyanide (R-NC / carbylamine)', 'Alkyl cyanide (R-CN)', 'Carboxylic acid', 'Ether'], 0, 30),
+      q('c12ch1909', 'What is the characteristic functional group structure of an isocyanide (isonitrile)?', ['-N≡C (nitrogen linked to alkyl group, carrying a coordinate bond to carbon: -N⁺≡C⁻)', '-C≡N', '-NO₂', '-NH-CO-'], 0, 30),
+      q('c12ch1910', 'What is obtained upon the mild catalytic reduction of an alkyl isocyanide (R-NC) with hydrogen over nickel?', ['Secondary amine (R-NH-CH₃)', 'Primary amine (R-CH₂-NH₂)', 'Tertiary amine', 'Amide'], 0, 30),
+    ],
+  },
+
+  // 26. Chemistry 20
+  {
+    id: 'c12-chem-20',
+    title: 'Biochemical Energetics: Carbohydrate Metabolism, Glycolysis & Fermentation',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ch2001', 'In which cellular compartment does the glycolytic pathway (Embden-Meyerhof-Parnas pathway) take place in both prokaryotes and eukaryotes?', ['Cytoplasm (cytosol)', 'Mitochondrial matrix', 'Inner mitochondrial membrane', 'Nucleolus'], 0, 30),
+      q('c12ch2002', 'What is the net yield of ATP and NADH produced per molecule of glucose oxidized through glycolysis?', ['2 ATP and 2 NADH (net)', '4 ATP and 4 NADH', '36 ATP and 2 FADH₂', '0 ATP and 10 NADH'], 0, 30),
+      q('c12ch2003', 'Which enzyme catalyzes the committed, heavily regulated step of glycolysis converting fructose-6-phosphate to fructose-1,6-bisphosphate?', ['Phosphofructokinase-1 (PFK-1)', 'Hexokinase', 'Pyruvate kinase', 'Aldolase'], 0, 30),
+      q('c12ch2004', 'What end-product three-carbon compound is formed at the completion of glycolysis from one six-carbon glucose molecule?', ['2 molecules of Pyruvate (pyruvic acid)', '2 molecules of Acetyl-CoA', '1 molecule of Citrate', '3 molecules of Ethanol'], 0, 30),
+      q('c12ch2005', 'Under anaerobic conditions in vigorously exercising human skeletal muscle, what is pyruvate reduced to, and by which enzyme?', ['Lactate (lactic acid) by lactate dehydrogenase', 'Ethanol and CO₂', 'Malate by malate dehydrogenase', 'Oxaloacetate'], 0, 30),
+      q('c12ch2006', 'What is the vital physiological purpose of fermenting pyruvate to lactate or ethanol under anaerobic conditions?', ['Regenerates oxidized NAD⁺ from NADH so glycolysis can continue generating ATP', 'Produces oxygen for cellular respiration', 'Converts toxins into glycogen', 'Increases blood pH'], 0, 30),
+      q('c12ch2007', 'What two products are formed during alcoholic fermentation of pyruvate in yeast cells (*Saccharomyces cerevisiae*)?', ['Ethanol (CH₃CH₂OH) and Carbon Dioxide (CO₂)', 'Lactic acid and oxygen', 'Methanol and methane', 'Acetic acid and hydrogen peroxide'], 0, 30),
+      q('c12ch2008', 'Which high-energy chemical bond in ATP (adenosine triphosphate) releases approximately -30.5 kJ/mol (-7.3 kcal/mol) upon standard hydrolysis?', ['Phosphoanhydride bond between terminal phosphate groups', 'Glycosidic bond linking ribose and adenine', 'Peptide bond in adenine', 'Phosphodiester ester bond to ribose'], 0, 30),
+      q('c12ch2009', 'What is "substrate-level phosphorylation" during glycolysis?', ['Direct transfer of a high-energy phosphate group from a phosphorylated metabolic intermediate (e.g., PEP) onto ADP to form ATP', 'ATP synthesis powered by the mitochondrial proton gradient', 'Photosynthetic photophosphorylation', 'Phosphorylation of glucose by hexokinase consuming ATP'], 0, 30),
+      q('c12ch2010', 'In the presence of oxygen, into what compound is pyruvate converted by pyruvate dehydrogenase inside the mitochondrial matrix?', ['Acetyl-CoA (releasing CO₂ and NADH)', 'Lactic acid', 'Glucose-6-phosphate', 'Oxaloacetate directly'], 0, 30),
+    ],
+  },
+
+  // 27. Biology 19
+  {
+    id: 'c12-bio-19',
+    title: 'Immune System Disorders: Allergies, Autoimmunity & Immunodeficiency (HIV/AIDS)',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12bi1901', 'Which antibody class binds to Fc receptors on tissue mast cells and basophils to mediate immediate Type I allergic hypersensitivity reactions?', ['IgE (Immunoglobulin E)', 'IgG', 'IgA', 'IgM'], 0, 30),
+      q('c12bi1902', 'What potent chemical mediator released by degranulating mast cells causes vasodilation, bronchial constriction, and allergic inflammation?', ['Histamine', 'Insulin', 'Thyroxine', 'Melanin'], 0, 30),
+      q('c12bi1903', 'What is an "autoimmune disease"?', ['A pathological condition where the adaptive immune system loses self-tolerance and attacks the body’s own healthy tissues', 'An infection caused by parasitic worms', 'A genetic lack of blood platelets', 'A cancer originating in red blood cells'], 0, 30),
+      q('c12bi1904', 'Which chronic autoimmune disorder causes inflammation and progressive destruction of synovial joint membranes?', ['Rheumatoid arthritis', 'Osteoarthritis', 'Gouty arthritis', 'Rickets'], 0, 30),
+      q('c12bi1905', 'What specific cell surface receptor does the Human Immunodeficiency Virus (HIV) envelope glycoprotein (gp120) target to infect human immune cells?', ['CD4 receptor on helper T-lymphocytes (along with co-receptors CCR5 or CXCR4)', 'CD8 receptor on cytotoxic T-cells', 'ABO blood antigens on erythrocytes', 'Insulin receptors on hepatocytes'], 0, 30),
+      q('c12bi1906', 'Which unique retroviral enzyme converts single-stranded viral RNA into double-stranded viral DNA inside the host cell cytoplasm?', ['Reverse transcriptase', 'DNA polymerase I', 'RNA replicase', 'Peptidyl transferase'], 0, 30),
+      q('c12bi1907', 'When is an HIV-positive patient clinically diagnosed with Acquired Immunodeficiency Syndrome (AIDS)?', ['When CD4+ T-cell count falls below 200 cells/μL or opportunistic indicator infections (e.g., Pneumocystis pneumonia) appear', 'Immediately upon exposure to the virus', 'When white blood cell count exceeds 50,000 cells/μL', 'When blood pressure drops below 90/60'], 0, 30),
+      q('c12bi1908', 'What autoimmune disorder involves autoantibodies attacking acetylcholine receptors at neuromuscular junctions, causing extreme muscle weakness?', ['Myasthenia gravis', 'Multiple sclerosis', 'Parkinson’s disease', 'Alzheimer’s disease'], 0, 30),
+      q('c12bi1909', 'What is "Severe Combined Immunodeficiency" (SCID), often caused by adenosine deaminase (ADA) enzyme deficiency?', ['A congenital primary immunodeficiency disorder resulting in the absence of functional B-cells and T-cells', 'A mild seasonal pollen allergy', 'An autoimmune destruction of thyroid follicles', 'A vitamin D nutritional deficiency'], 0, 30),
+      q('c12bi1910', 'What is "anaphylactic shock"?', ['A severe, life-threatening systemic hypersensitivity allergic reaction causing widespread vasodilation, precipitous blood pressure collapse, and airway obstruction', 'A mild localized skin rash', 'A bacterial infection of the ear', 'A temporary muscle spasm after running'], 0, 30),
+    ],
+  },
+
+  // 28. Biology 20
+  {
+    id: 'c12-bio-20',
+    title: 'Ecosystem Energy Flow: Trophic Levels, Food Webs & Lindeman’s 10% Law',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12bi2001', 'What does Raymond Lindeman’s 10% Law of Ecological Efficiency state regarding trophic energy transfer?', ['Only approximately 10% of the organic energy from one trophic level is transferred and stored in the biomass of the next higher trophic level', 'Exactly 90% of solar radiation is captured by plants', '10% of animals are carnivores in every ecosystem', 'Predators must eat 10 times their body weight daily'], 0, 30),
+      q('c12bi2002', 'Why is ecological energy transfer between trophic levels limited to roughly 10% efficiency?', ['Most ingested energy is lost as metabolic heat through respiration, excretion, feces, and unconsumed parts (Second Law of Thermodynamics)', 'Energy turns into cosmic rays', 'Plants destroy energy at night', 'Carnivores store 90% in fossil deposits'], 0, 30),
+      q('c12bi2003', 'Why are terrestrial ecological food chains rarely longer than 4 to 5 trophic levels?', ['Energy dissipation leaves insufficient energy to support a viable population of apex predators at higher trophic levels', 'Top predators run out of physical space', 'Oxygen runs out at the top of food webs', 'Sunlight penetrates only 4 layers of leaves'], 0, 30),
+      q('c12bi2004', 'What is the distinction between Gross Primary Productivity (GPP) and Net Primary Productivity (NPP)?', ['GPP is total photosynthetic biomass energy produced; NPP is GPP minus energy lost through plant cellular respiration (NPP = GPP - R)', 'NPP is total energy; GPP is remaining energy', 'GPP applies to oceans; NPP applies to land', 'NPP includes carnivore respiration'], 0, 30),
+      q('c12bi2005', 'Why is the pyramid of biomass inverted (broad at top, narrow at bottom) in many open ocean marine ecosystems?', ['Phytoplankton primary producers have tiny standing biomass but extremely rapid turnover and reproduction rates to support larger zooplankton and fish biomass', 'Fish eat sunlight directly', 'Marine ecosystems contain zero producers', 'Whales weigh less than single-cell algae'], 0, 30),
+      q('c12bi2006', 'Can a pyramid of energy in an ecosystem ever be inverted or upside-down?', ['No; a pyramid of energy is always strictly upright because energy is progressively lost as metabolic heat at every successive trophic step', 'Yes, during cold winter months', 'Yes, in deep sea hydrothermal vent communities', 'Yes, in agricultural corn fields'], 0, 30),
+      q('c12bi2007', 'What is a "detritus food chain" (DFC) in ecosystem ecology?', ['A food chain that begins with dead organic matter (detritus), decomposed by microorganisms, and consumed by detritivores', 'A food chain initiated by herbivorous deer', 'A food chain consisting exclusively of marine sharks', 'A chain fueled by artificial fertilizers'], 0, 30),
+      q('c12bi2008', 'What is "biological magnification" (biomagnification) across a food chain?', ['Progressive increase in the concentration of persistent, non-biodegradable toxic substances (e.g., DDT, mercury) in organisms at higher trophic levels', 'The increase in animal size over evolutionary time', 'The magnification of microscopic cells in lab studies', 'The growth of plant leaves under greenhouse lamps'], 0, 30),
+      q('c12bi2009', 'What is the trophic status of primary consumers in an ecological community?', ['Herbivores feeding directly on autotrophic primary producers (Trophic Level 2)', 'Autotrophs synthesizing food via sunlight', 'Secondary carnivores', 'Decomposers breaking down bones'], 0, 30),
+      q('c12bi2010', 'What is an ecological "standing crop"?', ['The total mass of living organic matter (biomass) present in an ecosystem at a specific point in time', 'Crops harvested by mechanical combines', 'The annual rainfall of a biome', 'The dormant seed bank in winter soil'], 0, 30),
+    ],
+  },
+
+  // 29. English 19
+  {
+    id: 'c12-eng-19',
+    title: 'Colonial & Post-Colonial Drama: Mimicry, Hybridity & Theatrical Allegory',
+    grade: 12,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c12en1901', 'Which Nigerian dramatist won the 1986 Nobel Prize in Literature and explored Yoruba ritual, colonial clash, and tragedy in *Death and the King’s Horseman*?', ['Wole Soyinka', 'Chinua Achebe', 'Ngũgĩ wa Thiong’o', 'Ben Okri'], 0, 30),
+      q('c12en1902', 'In post-colonial literary theory, what does Homi K. Bhabha mean by "colonial mimicry"?', ['The colonial desire for a reformed, recognizable Other that is "almost the same, but not quite," creating ambivalence and subversion', 'Actors wearing European stage costumes', 'Parodying classical Greek tragedies', 'Speaking Shakespearean English in courtrooms'], 0, 30),
+      q('c12en1903', 'What is Bhabha’s concept of the "Third Space" of enunciation?', ['A contradictory, ambivalent cultural zone where identities are negotiated, rejecting essentialist colonial hierarchies and producing hybridity', 'The backstage area of a theater', 'The physical boundary between two nations', 'A classroom where only foreign languages are spoken'], 0, 30),
+      q('c12en1904', 'Which St. Lucian playwright and poet wrote *Dream on Monkey Mountain*, exploring Caribbean identity, psychic decolonization, and racial allegories?', ['Derek Walcott', 'Aimé Césaire', 'Frantz Fanon', 'Edward Kamau Brathwaite'], 0, 30),
+      q('c12en1905', 'Which South African anti-apartheid playwright co-wrote and staged *The Island* and *Sizwe Bansi Is Dead*, critiquing pass laws and racial segregation?', ['Athol Fugard', 'J.M. Coetzee', 'Nadine Gordimer', 'Alan Paton'], 0, 30),
+      q('c12en1906', 'In Aimé Césaire’s postcolonial theatrical adaptation *Une Tempête* (A Tempest), how is Shakespeare’s Caliban re-imagined?', ['As a rebellious Black enslaved freedom fighter resisting the colonial oppression of Prospero', 'As an obedient European servant', 'As a wealthy Italian duke', 'As a silent mythical creature'], 0, 30),
+      q('c12en1907', 'Why did Kenyan playwright and author Ngũgĩ wa Thiong’o famously choose to abandon writing in English and write his plays in Gikuyu?', ['To decolonize African literature and connect directly with African working-class audiences in their mother tongue', 'English was banned by the Kenyan constitution', 'He forgot how to write in English', 'Publishers refused to accept English books'], 0, 30),
+      q('c12en1908', 'What is the dramatic conflict in Wole Soyinka’s *Death and the King’s Horseman*?', ['The British colonial district officer Simon Pilkings intervenes to stop the sacred ritual suicide of Elesin Oba, disrupting cosmic and communal balance', 'A dispute over diamond mine ownership', 'A war between rival African empires', 'A courtroom duel over maritime taxes'], 0, 30),
+      q('c12en1909', 'What theatrical technique developed by Augusto Boal in Latin America turns audience members into "spect-actors" to rehearse social and political liberation?', ['Theatre of the Oppressed', 'Epic Theatre', 'Theatre of the Absurd', 'Naturalist Drama'], 0, 30),
+      q('c12en1910', 'In post-colonial literary studies, what does "subaltern" signify (derived from Antonio Gramsci and developed by Gayatri Spivak)?', ['Populations marginalized, oppressed, and systematically denied political voice or agency by dominant colonial and neo-colonial power structures', 'Commissioned military officers', 'Foreign imperial ambassadors', 'Aristocratic landowners'], 0, 30),
+    ],
+  },
+
+  // 30. English 20
+  {
+    id: 'c12-eng-20',
+    title: 'Corpus Linguistics, Lexicography & Etymological Drift',
+    grade: 12,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c12en2001', 'What is a "corpus" in modern empirical linguistics?', ['A large, principled, electronically stored collection of naturally occurring authentic written and spoken texts used for linguistic analysis', 'A specialized medical glossary of anatomy', 'A rhyming dictionary of classical poetry', 'A printed grammar manual for schools'], 0, 30),
+      q('c12en2002', 'What is a "KWIC" (Key Word in Context) concordance in corpus analysis?', ['A display showing occurrences of a target search word centered horizontally with surrounding words to analyze collocations and syntax', 'An alphabetized bibliography of books', 'A pronunciation key for foreign words', 'A summary of paragraph topic sentences'], 0, 30),
+      q('c12en2003', 'What is the linguistic process of "semantic pejoration"?', ['The shift in a word’s meaning over time from positive or neutral to negative or derogatory (e.g., "silly" originally meant "blessed/innocent")', 'A word changing its spelling to Latin', 'A word becoming more polite and elevated', 'A word disappearing completely from use'], 0, 30),
+      q('c12en2004', 'What is "semantic amelioration" (elevation)?', ['The historical process whereby a word with negative or humble associations acquires an elevated, favorable meaning (e.g., "knight" originally meant "servant/boy")', 'A word shifting from a noun to a verb', 'A word adopting a harsh sound', 'A word restricted only to scientific labs'], 0, 30),
+      q('c12en2005', 'What historical semantic process occurred when the Old English word "mete" (which originally meant any solid food) shifted to refer exclusively to animal flesh ("meat")?', ['Semantic narrowing (specialization)', 'Semantic broadening (generalization)', 'Metaphorical extension', 'Folk etymology'], 0, 30),
+      q('c12en2006', 'What semantic shift occurred with the word "holiday" (originally "holy day", now referring to any vacation or leisure break)?', ['Semantic broadening (generalization)', 'Semantic narrowing', 'Pejoration', 'Compounding'], 0, 30),
+      q('c12en2007', 'What is the distinction between a "descriptive" dictionary and a "prescriptive" dictionary in lexicography?', ['Descriptive dictionaries record how language is actually used by speakers; prescriptive dictionaries dictate rules on how language should be used', 'Descriptive dictionaries have pictures; prescriptive have none', 'Descriptive dictionaries are for children; prescriptive for scholars', 'Descriptive dictionaries are written in Latin only'], 0, 30),
+      q('c12en2008', 'What is "collocation" in corpus linguistics?', ['The habitual, statistically significant co-occurrence of particular words together (e.g., "make a decision", "heavy rain")', 'The translation of words across languages', 'The phonetic transcription of syllables', 'The alphabetical indexing of chapters'], 0, 30),
+      q('c12en2009', 'Who was the chief editor who led the monumental compilation of the *Oxford English Dictionary* (OED) based on historical principles and volunteer quotation slips?', ['Sir James Murray', 'Samuel Johnson', 'Noah Webster', 'Noam Chomsky'], 0, 30),
+      q('c12en2010', 'What is "etymological fallacy"?', ['The mistaken belief that the original or historical meaning of a word is its only true, correct, and permanent meaning today', 'Misspelling a foreign borrowing', 'Using an irregular plural noun', 'Inventing new slang words'], 0, 30),
+    ],
+  },
+
+  // 31. Computer Science 19
+  {
+    id: 'c12-cs-19',
+    title: 'Algorithm Design: Divide-and-Conquer, Merge Sort & Quick Sort Partitioning',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12cs1901', 'What are the three fundamental algorithmic phases of the Divide-and-Conquer paradigm?', ['Divide the problem into subproblems, Conquer subproblems recursively, and Combine subproblem solutions', 'Sort data, Hash keys, and Search indexes', 'Allocate RAM, Compile bytecode, and Garbage collect', 'Fork process, Thread execution, and Terminate socket'], 0, 30),
+      q('c12cs1902', 'What is the guaranteed worst-case and average-case time complexity of Merge Sort on an array of n elements?', ['O(n log n)', 'O(n²)', 'O(n)', 'O(log n)'], 0, 30),
+      q('c12cs1903', 'What is the primary auxiliary space complexity requirement of standard array Merge Sort?', ['O(n) auxiliary space for temporary merging arrays', 'O(1) in-place auxiliary space', 'O(n²)', 'O(log n) auxiliary space'], 0, 30),
+      q('c12cs1904', 'What is the worst-case time complexity of standard Quick Sort when a poorly chosen pivot (e.g., always the smallest or largest element) is used on an already sorted array?', ['O(n²)', 'O(n log n)', 'O(n)', 'O(log n)'], 0, 30),
+      q('c12cs1905', 'What is the average-case time complexity of Quick Sort with random pivot selection?', ['O(n log n)', 'O(n²)', 'O(n)', 'O(1)'], 0, 30),
+      q('c12cs1906', 'What is the primary operational objective of the Partition step in Quick Sort around a chosen pivot element P?', ['Rearranges elements so all items smaller than P are to its left, and all items greater than P are to its right, placing P in its final sorted position', 'Divides array into two equal-length halves regardless of values', 'Merges two sorted sub-arrays into one', 'Inverts the array backwards'], 0, 30),
+      q('c12cs1907', 'How do the Lomuto partition scheme and Hoare partition scheme differ in Quick Sort?', ['Hoare partition uses two converging pointers from both ends and does fewer swaps on average than Lomuto partition', 'Lomuto uses three pointers and runs in O(1)', 'Hoare partition requires O(n) extra memory', 'Lomuto partition is strictly non-recursive'], 0, 30),
+      q('c12cs1908', 'What does it mean for a sorting algorithm to be "stable"?', ['Maintains the relative input order of records that have equal sort keys', 'Never crashes due to memory overflow', 'Sorts in-place with O(1) space', 'Runs in identical time on all computer architectures'], 0, 30),
+      q('c12cs1909', 'Is standard Merge Sort stable, and is standard Quick Sort stable?', ['Merge Sort is stable; standard Quick Sort is not stable', 'Both are strictly stable', 'Neither is stable', 'Quick Sort is stable; Merge Sort is not'], 0, 30),
+      q('c12cs1910', 'According to the Master Theorem for divide-and-conquer recurrences T(n) = a T(n/b) + f(n), what does Merge Sort’s recurrence T(n) = 2T(n/2) + O(n) evaluate to?', ['T(n) = Θ(n log n)', 'T(n) = Θ(n²)', 'T(n) = Θ(n)', 'T(n) = Θ(log n)'], 0, 30),
+    ],
+  },
+
+  // 32. Computer Science 20
+  {
+    id: 'c12-cs-20',
+    title: 'Distributed Systems: CAP Theorem, Eventual Consistency & Consensus Protocols',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12cs2001', 'According to Eric Brewer’s CAP Theorem, which three properties cannot all be simultaneously guaranteed in an asynchronous distributed data store with network partitioning?', ['Consistency, Availability, and Partition Tolerance', 'Concurrency, Atomicity, and Performance', 'Cryptography, Authentication, and Privacy', 'Capacity, Agility, and Portability'], 0, 30),
+      q('c12cs2002', 'In the context of the CAP Theorem, what does "Partition Tolerance" guarantee?', ['The system continues to function despite arbitrary message loss or network communication failure between distributed nodes', 'All database tables are partitioned into small shards', 'Data is stored on separate disk partitions', 'User accounts are partitioned by geographic region'], 0, 30),
+      q('c12cs2003', 'When an inevitable network partition occurs between server nodes, what fundamental architectural trade-off must a distributed system make according to CAP?', ['Choose between Consistency (refusing requests to avoid stale data) or Availability (serving requests immediately with potentially stale data)', 'Choose between encryption or compression', 'Choose between SQL or NoSQL', 'Choose between IPv4 or IPv6'], 0, 30),
+      q('c12cs2004', 'What is "Eventual Consistency" in distributed database models like DynamoDB or Cassandra?', ['If no new updates are made, all replicas will eventually converge and return the same consistent value over time', 'Transactions are ACID compliant at every millisecond', 'Data is consistent only on Leap Years', 'Updates are never replicated to other servers'], 0, 30),
+      q('c12cs2005', 'What is the "Split-Brain" problem in distributed cluster architecture?', ['Network disconnection causes cluster nodes to divide into isolated partitions, each wrongly assuming the other is dead and electing its own leader', 'A CPU overheating and splitting execution cores', 'A hard drive developing bad sectors', 'Two users entering identical passwords simultaneously'], 0, 30),
+      q('c12cs2006', 'Which consensus algorithm developed by Diego Ongaro and John Ousterhout was designed as a more understandable and manageable alternative to Paxos?', ['Raft consensus algorithm', 'Diffie-Hellman protocol', 'Bellman-Ford algorithm', 'Dijkstra routing protocol'], 0, 30),
+      q('c12cs2007', 'In the Raft consensus algorithm, what are the three distinct states that an individual server node can occupy?', ['Leader, Follower, or Candidate', 'Master, Slave, or Witness', 'Producer, Consumer, or Broker', 'Client, Server, or Proxy'], 0, 30),
+      q('c12cs2008', 'What is a "Quorum" in distributed consensus systems?', ['The minimum number of participating member nodes (typically a simple majority: > N/2) that must agree to validate an operation or elect a leader', 'A cryptographic private key signature', 'A periodic database backup file', 'A dedicated physical fiber-optic connection'], 0, 30),
+      q('c12cs2009', 'What is the "Byzantine Generals Problem" in distributed computing theory?', ['Reaching consensus among networked nodes when some components may fail arbitrarily, act maliciously, or transmit conflicting forged information', 'Finding the shortest route between military garrisons', 'Encrypting email messages across hostile borders', 'Balancing power grids during peak hours'], 0, 30),
+      q('c12cs2010', 'Which consensus mechanism was introduced by Satoshi Nakamoto in Bitcoin to solve the Byzantine fault tolerance problem in a decentralized, permissionless network?', ['Proof-of-Work (PoW) combined with longest-chain rule', 'Two-Phase Commit (2PC)', 'Paxos state machine', 'Round-robin token ring'], 0, 30),
+    ],
+  },
+
+  // 33. Economics 19
+  {
+    id: 'c12-econ-19',
+    title: 'Macroeconomic Multipliers: Investment Multiplier, MPC & Accelerator Principle',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12ec1901', 'In Keynesian macroeconomic theory, what is the formula for the Investment Multiplier (k) in terms of the Marginal Propensity to Consume (MPC)?', ['k = 1 / (1 - MPC) = 1 / MPS', 'k = MPC / (1 - MPC)', 'k = 1 - MPC', 'k = MPC × MPS'], 0, 30),
+      q('c12ec1902', 'If the Marginal Propensity to Consume (MPC) in an economy is 0.8, what is the numerical value of the Investment Multiplier (k)?', ['k = 5 (1 / (1 - 0.8) = 1 / 0.2 = 5)', 'k = 1.25', 'k = 4', 'k = 0.8'], 0, 30),
+      q('c12ec1903', 'What is the "Marginal Propensity to Save" (MPS)?', ['The fraction of an additional unit of disposable income that households save rather than spend on consumption (MPS = ΔS / ΔY)', 'Total savings divided by national debt', 'The interest rate paid by commercial banks', 'The ratio of tax cuts to investment'], 0, 30),
+      q('c12ec1904', 'What is the fundamental mathematical relationship between MPC and MPS in a closed economy without government transfers?', ['MPC + MPS = 1', 'MPC - MPS = 1', 'MPC × MPS = 1', 'MPC / MPS = 1'], 0, 30),
+      q('c12ec1905', 'What is the "Balanced Budget Multiplier" in basic Keynesian analysis when government purchases and lump-sum taxes increase by identical amounts (ΔG = ΔT)?', ['Equal to 1 (income increases by exactly the amount of increased spending)', 'Equal to 0 (no effect on income)', 'Equal to 5', 'Negative 1'], 0, 30),
+      q('c12ec1906', 'What economic mechanism is described by the "Accelerator Principle"?', ['An increase in the rate of growth of consumer goods output induces a magnified percentage increase in net capital investment expenditures', 'Rising inflation accelerates interest rates', 'Money printing accelerates currency devaluation', 'Tax cuts accelerate stock market bubbles'], 0, 30),
+      q('c12ec1907', 'What is the "Capital-Output Ratio" in accelerator theory?', ['The amount of capital goods required to produce one unit of economic output per year', 'The ratio of bank loans to gold reserves', 'The percentage of workers in factories', 'The stock market capitalization relative to GDP'], 0, 30),
+      q('c12ec1908', 'What is the "Super-Multiplier" model developed by J.R. Hicks and Paul Samuelson?', ['The dynamic combined interaction of the multiplier and the accelerator that drives business cycle fluctuations in national income', 'A multiplier that eliminates all unemployment', 'An infinite currency creation loop by central banks', 'A foreign trade export boom'], 0, 30),
+      q('c12ec1909', 'What is the "Paradox of Thrift" formulated by John Maynard Keynes?', ['If all households collectively attempt to save more during a recession, aggregate demand falls, depressing total output and resulting in lower or unchanged total savings', 'Saving money always causes runaway hyperinflation', 'Borrowers become richer than lenders', 'Banks stop accepting cash deposits during booms'], 0, 30),
+      q('c12ec1910', 'How do "automatic stabilizers" (e.g., progressive income taxes and unemployment benefits) mitigate severe macroeconomic swings?', ['Automatically reduce tax burdens and increase government transfer payments during recessions without needing new legislative acts', 'Force central banks to fix interest rates at zero', 'Mandate across-the-board wage freezes', 'Prohibit companies from laying off workers'], 0, 30),
+    ],
+  },
+
+  // 34. Economics 20
+  {
+    id: 'c12-econ-20',
+    title: 'Public Debt: Internal vs External Debt, Debt Sustainability & Crowding In/Out',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12ec2001', 'What is the primary distinction between internal public debt and external public debt?', ['Internal debt is owed to domestic citizens and financial institutions in local currency; external debt is owed to foreign lenders, often in foreign currency', 'Internal debt never requires interest payments', 'External debt is forgiven after 5 years', 'Internal debt is held exclusively by the central bank'], 0, 30),
+      q('c12ec2002', 'Why does high external sovereign debt denominated in foreign currency (e.g., US dollars) pose extreme economic risks during currency depreciations?', ['Depreciation of domestic currency dramatically increases the real domestic revenue burden required to service and repay foreign-denominated interest and principal', 'Foreign lenders can confiscate domestic territory', 'It forces the government to close all banks', 'It prevents all domestic tax collection'], 0, 30),
+      q('c12ec2003', 'What is the economic phenomenon of "Crowding Out" caused by large government fiscal deficits financed by bond borrowing?', ['Government borrowing pushes up domestic market interest rates, reducing private sector capital investment and consumer borrowing', 'Private firms are nationalized by decree', 'Foreign products are banned from stores', 'Commercial banks are forced to shut down branches'], 0, 30),
+      q('c12ec2004', 'Under what conditions does government infrastructure borrowing result in "Crowding In" instead of crowding out?', ['During deep recessions with idle capacity, public infrastructure investment improves business productivity and encourages complementary private investment', 'When taxes are increased to 90%', 'When interest rates are arbitrarily tripled', 'When the government outlaws corporate bonds'], 0, 30),
+      q('c12ec2005', 'What is the "Primary Deficit" of a government’s fiscal budget?', ['Fiscal Deficit minus net interest payments on past accumulated debt (Primary Deficit = Fiscal Deficit - Interest Payments)', 'Total government expenditures minus tax revenues', 'The trade deficit of merchandise goods', 'The municipal city council deficit'], 0, 30),
+      q('c12ec2006', 'According to public finance theory, what critical condition ensures long-term public debt sustainability (the debt-to-GDP ratio stabilizes or falls)?', ['The real economic growth rate (g) exceeds the real interest rate on public debt (r) (i.e., g > r)', 'The inflation rate exceeds 50%', 'The central bank ceases all bond trading', 'Tax revenue equals 100% of GDP'], 0, 30),
+      q('c12ec2007', 'What is the "Ricardian Equivalence Proposition" advanced by economist Robert Barro?', ['Forward-looking consumers anticipate future taxes needed to repay current debt-financed tax cuts, saving their tax rebates rather than increasing consumption', 'Government debt has no impact on future generations', 'Deficits always cause immediate hyperinflation', 'Borrowing from abroad is identical to domestic taxation'], 0, 30),
+      q('c12ec2008', 'What is "debt monetization" (often colloquially termed printing money to fund deficits)?', ['The central bank purchases newly issued government bonds directly or via secondary markets by expanding the monetary base', 'Selling state-owned airports to pay debt', 'Swapping corporate bonds for gold bullion', 'Declaring bankruptcy in international courts'], 0, 30),
+      q('c12ec2009', 'What is a "Sovereign Debt Default"?', ['The failure or refusal of a national government to pay its debt obligations or interest payments on time to bondholders', 'A municipal property tax hike', 'The resignation of a central bank governor', 'The revaluation of a currency peg'], 0, 30),
+      q('c12ec2010', 'Which international forum of official bilateral bilateral sovereign creditors negotiates debt restructuring and relief for struggling debtor nations?', ['Paris Club', 'London Stock Exchange', 'World Economic Forum', 'Bank for International Settlements'], 0, 30),
+    ],
+  },
+
+  // 35. History 19
+  {
+    id: 'c12-hist-19',
+    title: 'The Cold War in Asia: Korean War, Vietnam War & Sino-Soviet Split',
+    grade: 12,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c12hi1901', 'Along which geographic boundary was the Korean peninsula divided into Soviet and American zones of influence in 1945?', ['38th Parallel', '17th Parallel', 'Yalu River', '49th Parallel'], 0, 30),
+      q('c12hi1902', 'Which 1950–1953 conflict ended with an armistice establishing the Korean Demilitarized Zone (DMZ) near the 38th parallel without a formal peace treaty?', ['Korean War', 'First Indochina War', 'Malayan Emergency', 'Sino-Indian War'], 0, 30),
+      q('c12hi1903', 'Which historic battle in 1954 saw the Viet Minh under General Vo Nguyen Giap decisively defeat French colonial forces, leading to French withdrawal from Indochina?', ['Battle of Dien Bien Phu', 'Battle of Hue', 'Battle of Incheon', 'Tet Offensive'], 0, 30),
+      q('c12hi1904', 'Along which parallel was Vietnam temporarily partitioned into communist North Vietnam and pro-Western South Vietnam by the 1954 Geneva Accords?', ['17th Parallel', '38th Parallel', '20th Parallel', 'Mekong River'], 0, 30),
+      q('c12hi1905', 'What Cold War geopolitical theory posited that if one nation in Southeast Asia fell to communism, neighboring states would inevitably collapse in sequence?', ['Domino Theory', 'Containment Doctrine', 'Brezhnev Doctrine', 'Truman Doctrine'], 0, 30),
+      q('c12hi1906', 'What 1964 congressional resolution granted US President Lyndon B. Johnson broad authority to deploy conventional military forces to Southeast Asia without formal declaration of war?', ['Gulf of Tonkin Resolution', 'War Powers Act', 'Marshall Plan', 'SEATO Treaty'], 0, 30),
+      q('c12hi1907', 'What massive 1968 military campaign by North Vietnamese and Viet Cong forces struck over 100 South Vietnamese cities, shattering US public confidence in the war?', ['Tet Offensive', 'Easter Offensive', 'Operation Rolling Thunder', 'Fall of Saigon'], 0, 30),
+      q('c12hi1908', 'What ideological and geopolitical rift developed between Mao Zedong and Nikita Khrushchev in the late 1950s and 1960s, splitting the communist bloc?', ['Sino-Soviet Split', 'Warsaw Pact Rebellion', 'Non-Aligned Schism', 'Potsdam Rift'], 0, 30),
+      q('c12hi1909', 'What diplomatic breakthrough in 1972 engineered by Richard Nixon and Henry Kissinger capitalized on the Sino-Soviet split to normalize US relations with Beijing?', ['Nixon’s visit to China (Ping-Pong diplomacy)', 'The Camp David Accords', 'The Yalta Conference', 'The Helsinki Accords'], 0, 30),
+      q('c12hi1910', 'In what year did the Fall of Saigon occur, concluding the Vietnam War and resulting in the reunification of Vietnam under communist rule?', ['1975', '1968', '1973', '1980'], 0, 30),
+    ],
+  },
+
+  // 36. History 20
+  {
+    id: 'c12-hist-20',
+    title: 'The Nuremberg Trials & Development of Modern International Criminal Law',
+    grade: 12,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c12hi2001', 'Where were the landmark 1945–1946 International Military Tribunal trials held to prosecute surviving top leaders of Nazi Germany?', ['Nuremberg, Germany (Palace of Justice)', 'Berlin, Germany', 'Geneva, Switzerland', 'Vienna, Austria'], 0, 30),
+      q('c12hi2002', 'Which four Allied powers jointly established the International Military Tribunal (IMT) at Nuremberg?', ['United States, Great Britain, Soviet Union, and France', 'United States, Canada, Australia, and New Zealand', 'Britain, China, India, and South Africa', 'United States, Germany, Japan, and Italy'], 0, 30),
+      q('c12hi2003', 'What three major categories of international crimes were defined under the Nuremberg Charter (London Charter of 1945)?', ['Crimes against peace (waging aggressive war), War crimes, and Crimes against humanity', 'Treason, Sedition, and Embezzlement', 'Tax fraud, Piracy, and Smuggling', 'Espionage, Contraband, and Defamation'], 0, 30),
+      q('c12hi2004', 'What foundational legal precedent was established at Nuremberg regarding the defense of "superior orders" ("Befehlsnotstand")?', ['Following orders from a superior or head of state does not absolve a perpetrator of individual criminal responsibility under international law', 'Subordinates are completely immune from prosecution', 'Only the supreme head of state can be prosecuted', 'Military soldiers cannot be tried in civil courts'], 0, 30),
+      q('c12hi2005', 'Who served as the chief US prosecutor at the Nuremberg International Military Tribunal, delivering renowned opening and closing addresses?', ['Robert H. Jackson', 'Earl Warren', 'Thurgood Marshall', 'Oliver Wendell Holmes'], 0, 30),
+      q('c12hi2006', 'What was the equivalent international criminal tribunal established in Tokyo in 1946 to try Japanese political and military leaders?', ['International Military Tribunal for the Far East (Tokyo Trials)', 'Pacific War Claims Commission', 'Manila War Crimes Court', 'Kyoto Peace Tribunal'], 0, 30),
+      q('c12hi2007', 'What Polish-Jewish legal scholar coined the word "genocide" in 1944 and campaigned successfully for the 1948 UN Genocide Convention?', ['Raphael Lemkin', 'Hersch Lauterpacht', 'Hans Kelsen', 'Hannah Arendt'], 0, 30),
+      q('c12hi2008', 'What medical ethics code containing ten principles—including voluntary informed consent of human subjects—resulted from the Nuremberg Doctors’ Trial (1947)?', ['Nuremberg Code', 'Hippocratic Oath Revision', 'Helsinki Declaration', 'Geneva Medical Protocol'], 0, 30),
+      q('c12hi2009', 'What set of guidelines formulated by the UN International Law Commission in 1950 codified the principles recognized in the Nuremberg Charter and judgments?', ['Nuremberg Principles', 'Westphalian Accord', 'Atlantic Charter', 'Vienna Convention on Treaties'], 0, 30),
+      q('c12hi2010', 'How did the Nuremberg Trials pave the way for the creation of modern international criminal tribunals (e.g., ICTY, ICTR, and permanent ICC)?', ['Demonstrated that state sovereignty does not shield government officials from international accountability for mass atrocities against human beings', 'Abolished all national sovereign militaries', 'Created a single global police force', 'Banned international diplomacy treaties'], 0, 30),
+    ],
+  },
+
+  // 37. Geography 19
+  {
+    id: 'c12-geo-19',
+    title: 'Coastal Geomorphology: Wave Refraction, Spits, Tombolos & Barrier Islands',
+    grade: 12,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c12ge1901', 'What is "wave refraction" in coastal geomorphology?', ['The bending of wave crests as they approach an irregular shoreline, concentrating wave energy on headlands and dispersing it in bays', 'The bouncing of waves off sea walls', 'The evaporation of ocean water during sunny tides', 'The vertical rising of tidal waves'], 0, 30),
+      q('c12ge1902', 'What coastal transport mechanism moves sand grains in a zigzag pattern along the beach face driven by swash and backwash?', ['Longshore drift (beach drift)', 'Thermohaline conveyor', 'Aeolian deflation', 'Tectonic subsidence'], 0, 30),
+      q('c12ge1903', 'What depositional coastal landform is an elongated ridge of sand or shingle extending from the mainland out into open water or across an estuary bay?', ['Sand spit', 'Fjord', 'Wave-cut platform', 'Sea arch'], 0, 30),
+      q('c12ge1904', 'What is a "tombolo"?', ['A depositional sand bar or spit that connects an offshore island directly to the mainland or another island', 'A collapsed sea cave roof forming a blowhole', 'A submerged coral reef atoll', 'A steep granite sea cliff'], 0, 30),
+      q('c12ge1905', 'What is the sequential erosional evolution of a rocky coastal headland under relentless wave action?', ['Crack → Cave → Arch → Stack → Stump', 'Stump → Stack → Arch → Cave', 'Spit → Tombolo → Barrier Island', 'Wave-cut notch → Coral atoll → Fjord'], 0, 30),
+      q('c12ge1906', 'What are "barrier islands"?', ['Long, narrow, low-lying sandy islands parallel to the mainland coast, separated from the shore by shallow lagoons or marshes (common along the US Atlantic coast)', 'Coral atolls in the deep Pacific ocean', 'Rocky islands formed by volcanic eruptions', 'Glacial moraines in polar seas'], 0, 30),
+      q('c12ge1907', 'What is a "wave-cut platform" (abrasion platform)?', ['A relatively flat, gently sloping rock bench left at the foot of an eroding sea cliff as the cliff retreats landward', 'A floating wooden pier for fishing boats', 'A sandy dune ridge above high tide mark', 'A coral barrier reef'], 0, 30),
+      q('c12ge1908', 'What is the distinction between "swash" and "backwash" in coastal wave dynamics?', ['Swash is the turbulent surge of water washing up the beach face; backwash is the water draining back down the slope under gravity', 'Swash is deep water; backwash is shallow water', 'Swash occurs in winter; backwash occurs in summer', 'Swash is wind-driven; backwash is caused by earth rotation'], 0, 30),
+      q('c12ge1909', 'What coastal engineering structure is built perpendicular to the coastline to interrupt longshore drift and trap moving beach sand?', ['Groyne (or groin)', 'Breakwater', 'Sea wall', 'Revetment'], 0, 30),
+      q('c12ge1910', 'What is an "estuary" in coastal physical geography?', ['A semi-enclosed coastal body of water where freshwater from rivers mixes freely with salty seawater from the ocean', 'A freshwater mountain lake', 'A dry desert wadi bed', 'A hypersaline closed inland sea'], 0, 30),
+    ],
+  },
+
+  // 38. Geography 20
+  {
+    id: 'c12-geo-20',
+    title: 'Agricultural Geography: Von Thünen’s Isolated State Model & Intensive vs Extensive Farming',
+    grade: 12,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c12ge2001', 'Who proposed the classic "Isolated State" spatial model of agricultural land use around a central market town in 1826?', ['Johann Heinrich von Thünen', 'Walter Christaller', 'Alfred Weber', 'Halford Mackinder'], 0, 30),
+      q('c12ge2002', 'In Von Thünen’s model, what critical economic factor primarily determines which crop or agricultural activity is located closest to the central market?', ['Economic rent (bid-rent) influenced by transportation costs and commodity perishability', 'Government subsidies exclusively', 'Language spoken by farmers', 'Color of the soil'], 0, 30),
+      q('c12ge2003', 'In Von Thünen’s concentric rings, what agricultural enterprise is situated in the innermost ring (Ring 1) directly adjacent to the city?', ['Intensive market gardening, horticulture, and fluid dairy farming (highly perishable and high transport cost)', 'Extensive cattle ranching', 'Forestry and firewood production', 'Grains and wheat farming'], 0, 30),
+      q('c12ge2004', 'Why was forestry (timber and firewood) located in the second ring close to the city in Von Thünen’s 19th-century model?', ['Firewood and building timber were extremely heavy and bulky to haul by horse cart, incurring very high transport costs per ton', 'Trees could not grow in outer soils', 'Forests were sacred religious shrines', 'City laws banned farming outside ring 2'], 0, 30),
+      q('c12ge2005', 'What agricultural activity occupies the outermost ring in Von Thünen’s model before wilderness?', ['Extensive livestock ranching and grazing (animals can self-transport to market)', 'Fluid dairy milk farms', 'Delicate strawberry orchards', 'Greenhouse tomato cultivation'], 0, 30),
+      q('c12ge2006', 'What is "intensive agriculture"?', ['High input of labor, capital, fertilizers, and technology applied per unit area of land to achieve maximum crop yields (e.g., wet rice paddy farming)', 'Farming across thousands of hectares with minimal labor', 'Nomadic herding across tundra', 'Leaving land fallow for decades'], 0, 30),
+      q('c12ge2007', 'What is "extensive agriculture"?', ['Farming characterized by low inputs of labor and capital relative to large expanses of land, resulting in lower yield per hectare (e.g., wheat farming in the Great Plains)', 'Greenhouse horticulture in urban zones', 'Rooftop hydroponic farming', 'High-density poultry barns'], 0, 30),
+      q('c12ge2008', 'What is "shifting cultivation" (slash-and-burn / swidden agriculture)?', ['Clearing forest patches with fire, cultivating crops for a few years until soil fertility declines, then abandoning the plot to natural regeneration', 'Plowing permanent irrigated terraces', 'Hydroponic nutrient-film farming', 'Rotating crops in high-tech glass greenhouses'], 0, 30),
+      q('c12ge2009', 'How have modern refrigeration, refrigerated trucks/ships, and highway networks altered Von Thünen’s spatial rings?', ['Dramatically lowered perishability and transport friction, dispersing dairy and fresh produce far from urban markets across global supply chains', 'Forced all farms to relocate inside city limits', 'Eliminated the global trade in grain', 'Made all agriculture extensive ranching'], 0, 30),
+      q('c12ge2010', 'What is "monoculture" farming, and what is its major ecological risk?', ['Continuous commercial cultivation of a single crop species over large acreage, which increases vulnerability to specialized pests and soil nutrient depletion', 'Growing multiple companion crops simultaneously', 'Raising fish in rice paddies', 'Rotating legumes with cereals'], 0, 30),
+    ],
+  },
+
+  // 39. Islamic Studies 19
+  {
+    id: 'c12-isl-19',
+    title: 'Islamic Epistemology: Revelation (Wahy), Intellect (Aql) & Empirical Observation',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12is1901', 'What are the three interconnected channels of knowledge (*Asbab al-Ilm*) recognized in classical Islamic epistemology (e.g., in *Al-Aqa’id al-Nasafiyyah*)?', ['The sound senses (*Al-Hawass al-Salimah*), truthful report/revelation (*Al-Khabar al-Sadiq*), and sound intellect (*Al-Aql al-Salim*)', 'Astrology, Divination, and Superstition', 'Royal edicts, Magic, and Folklore', 'Public polls, Speculation, and Custom alone'], 0, 30),
+      q('c12is1902', 'How does the Quran repeatedly urge believers to engage with the natural cosmos (e.g., Quran 3:190–191: "Indeed, in the creation of the heavens and earth...")?', ['Through deep contemplation, rational reflection (*Tafakkur*), and empirical observation of natural signs (*Ayat*)', 'By ignoring the physical world entirely', 'By treating nature as a supernatural illusion', 'By forbidding scientific inquiry into nature'], 0, 30),
+      q('c12is1903', 'What is the role of *Aql* (the intellect / reason) in relation to *Wahy* (divine revelation) in mainstream Islamic orthodoxy?', ['The intellect is an indispensable faculty bestowed by Allah to understand, interpret, and confirm the wisdom of divine revelation, working in harmony with it', 'The intellect must be rejected as an instrument of doubt', 'The intellect overrides and abolishes all revelation', 'Revelation applies only to animals'], 0, 30),
+      q('c12is1904', 'In his famous philosophical treatise *Fasl al-Maqal* (The Decisive Treatise), what did Andalusian philosopher and jurist Ibn Rushd (Averroes) argue regarding philosophy and religion?', ['True philosophy and divine revelation cannot contradict one another because truth does not oppose truth; instead they corroborate each other', 'Philosophy is an act of heresy punishable by exile', 'Religion is only for illiterate people', 'Greek philosophy must replace the Quran'], 0, 30),
+      q('c12is1905', 'What celebrated critique did Imam Abu Hamid al-Ghazali author in *Tahafut al-Falasifah* (Incoherence of the Philosophers)?', ['Critiqued certain metaphysical assertions of Hellenistic Neoplatonic philosophers that exceeded the limits of demonstrable reason while defending logic and mathematics', 'Condemned all study of arithmetic and medicine', 'Banned the translation of Arabic books into Latin', 'Urged the closing of all universities'], 0, 30),
+      q('c12is1906', 'What pioneered modern empirical scientific methodology and experimental physics in the Golden Age work *Kitab al-Manazir* (Book of Optics)?', ['Ibn al-Haytham (Alhazen), through rigorous controlled experimentation, optics testing, and verifiable mathematical deduction', 'Al-Kindi', 'Al-Farabi', 'Jabir ibn Hayyan'], 0, 30),
+      q('c12is1907', 'What did the Prophet Muhammad (PBUH) teach regarding the acquisition of knowledge in a well-known Hadith in Sunan Ibn Majah?', ['"Seeking knowledge is an obligation upon every Muslim (*Talab al-ilmi faridatun ala kulli Muslim*)"', '"Knowledge is reserved only for tribal chiefs"', '"Seeking knowledge of the world is forbidden"', '"Only memorize poetry"'], 0, 30),
+      q('c12is1908', 'What is the distinction between *Ilm al-Yaqeen* (knowledge of certainty) and *Ayn al-Yaqeen* (certainty of seeing/witnessing) in Quranic epistemology (Surah At-Takathur 102:5–7)?', ['*Ilm al-Yaqeen* is certainty attained through sound conceptual proof; *Ayn al-Yaqeen* is certainty through direct perceptual observation', '*Ilm al-Yaqeen* is guesswork; *Ayn al-Yaqeen* is factual', '*Ilm al-Yaqeen* applies to science; *Ayn al-Yaqeen* to poetry', 'There is zero semantic difference'], 0, 30),
+      q('c12is1909', 'What did the Prophet Muhammad (PBUH) teach regarding the cross-pollination of date palms in Madinah ("You know best the affairs of your worldly life")?', ['Affirmed human empirical expertise, trial, and practical observation in agricultural, technical, and worldly crafts', 'Mandated that farmers consult religious scholars before harvesting crops', 'Prohibited agricultural farming experiments', 'Commanded farmers to discard date seeds'], 0, 30),
+      q('c12is1910', 'How did Islamic scholars categorize knowledge into *Fard Ayn* and *Fard Kifayah*?', ['*Fard Ayn* is essential personal religious/moral knowledge binding on each individual; *Fard Kifayah* encompasses communal sciences (e.g., medicine, engineering, agriculture) required for societal welfare', '*Fard Ayn* is for teachers; *Fard Kifayah* for students', '*Fard Ayn* is scientific; *Fard Kifayah* is political', 'Both categories require state licensing'], 0, 30),
+    ],
+  },
+
+  // 40. Islamic Studies 20
+  {
+    id: 'c12-isl-20',
+    title: 'Islamic Ethics of Peace-Building, Sulh (Reconciliation) & Humanitarian Treaties',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12is2001', 'What foundational commandment regarding reconciliation and peace-making does the Quran proclaim in Surah Al-Hujurat (49:9–10)?', ['"And if two factions among the believers fall to fighting, make peace (*Sulh*) between them... Indeed, the believers are brothers, so reconcile between your brothers"', '"Let the stronger party crush the weaker party"', '"Stand aside and watch in silence"', '"Demand heavy tributes from both sides"'], 0, 30),
+      q('c12is2002', 'What legal and ethical principle is established in Surah Al-Anfal (Quran 8:61): "And if they incline to peace, then incline to it also..."?', ['Muslims must embrace authentic peace overtures from adversaries and place trust in Allah', 'Peace offers should be rejected as cowardice', 'Peace treaties must never last more than one week', 'Only unconditional surrender may be accepted'], 0, 30),
+      q('c12is2003', 'What historic diplomatic treaty signed in 6 AH (628 CE) demonstrated Prophet Muhammad’s profound commitment to peace and conflict prevention despite difficult terms?', ['Treaty of Hudaybiyyah', 'Charter of Madinah', 'Treaty of Najran', 'Pact of Umar'], 0, 30),
+      q('c12is2004', 'What sacred ethical rule does the Quran emphasize in Surah Al-Ma’idah (5:1) and Surah Al-Isra (17:34) regarding agreements and contracts?', ['"Fulfill all contracts and covenants; indeed, every covenant will be questioned (*Awfu bil-uqood*)"', '"Treaties may be broken whenever advantageous"', '"Covenants with rivals carry no moral weight"', '"Only verbal oaths without writing are valid"'], 0, 30),
+      q('c12is2005', 'What is the institution of *Aman* (safe-conduct / asylum) in Islamic humanitarian law?', ['A guarantee of personal safety and immunity granted to non-Muslim visitors, diplomats, traders, or refugees entering Muslim territory', 'An order of exile from the country', 'A mandatory military service contract', 'A commercial real estate lease'], 0, 30),
+      q('c12is2006', 'What revolutionary humanitarian rule of engagement did Caliph Abu Bakr (RA) give to the military expedition dispatched to the Levant?', ['Do not kill women, children, the elderly, or monks in cloisters; do not cut down fruit trees, slaughter livestock except for food, or burn dwellings', 'Destroy all agricultural farms and orchards', 'Confiscate religious monasteries', 'Poison all municipal water wells'], 0, 30),
+      q('c12is2007', 'What did the Prophet Muhammad (PBUH) declare in Sahih Bukhari regarding someone who unjustly murders a *Mu’ahid* (a non-Muslim citizen living under a peace treaty)?', ['"Whoever kills a person under a covenant (*Mu’ahid*) will not smell the fragrance of Paradise, though its fragrance is detected from a distance of forty years"', '"They will be given an award by the ruler"', '"They face zero moral accountability"', '"Their family pays a token copper coin"'], 0, 30),
+      q('c12is2008', 'What is the role of *Tahkim* (arbitration) in Islamic conflict resolution?', ['Appointing impartial, respected arbiters agreed upon by disputing parties to settle grievances peacefully and justly without violence', 'Declaring unilateral martial law', 'Casting lots to determine property rights', 'Forcing both sides to pay heavy fines to kings'], 0, 30),
+      q('c12is2009', 'What did the Prophet teach about the virtue of *Islah Dhat al-Bayn* (reconciling disputes and mending relations between people)?', ['"Shall I not inform you of something higher in degree than fasting, prayer, and charity? It is reconciling disputes between people (*Islah dhat al-bayn*)"', '"Reconciliation is a waste of time"', '"Winning arguments is superior to making peace"', '"Leave angry people to fight it out"'], 0, 30),
+      q('c12is2010', 'How did Prophet Muhammad (PBUH) demonstrate supreme magnanimity and peace-building upon the peaceful Conquest of Makkah in 8 AH (630 CE)?', ['Granted a general amnesty and unconditional forgiveness to his former persecutors, quoting Prophet Yusuf: "No blame will there be upon you today. May Allah forgive you; go, for you are free"', 'Ordered mass public executions of tribal leaders', 'Demolished all private homes in Makkah', 'Imposed punitive taxes on the entire population'], 0, 30),
+    ],
+  },
+];
+
+const SENIOR_QUIZZES_11: Quiz[] = [
+  // ==========================================
+  // CLASS 11: QUIZZES (20)
+  // ==========================================
+
+  // 1. Maths 21
+  {
+    id: 'c11-math-21',
+    title: 'Conic Sections: General Quadratic Equations & Discriminant Classification',
+    grade: 11,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c11ma2101', 'What general second-degree equation in x and y represents any conic section in the Cartesian plane?', ['Ax² + Bxy + Cy² + Dx + Ey + F = 0', 'Ax + By + C = 0', 'Ax³ + By³ = C', 'y = mx² + c'], 0, 30),
+      q('c11ma2102', 'For the general conic equation Ax² + Bxy + Cy² + Dx + Ey + F = 0, what discriminant condition classifies the conic as an ellipse (or circle/point)?', ['B² - 4AC < 0', 'B² - 4AC = 0', 'B² - 4AC > 0', 'A = C and B = 0'], 0, 30),
+      q('c11ma2103', 'What discriminant condition classifies the general conic equation as a parabola?', ['B² - 4AC = 0', 'B² - 4AC < 0', 'B² - 4AC > 0', 'A + C = 0'], 0, 30),
+      q('c11ma2104', 'What discriminant condition classifies the general conic equation as a hyperbola?', ['B² - 4AC > 0', 'B² - 4AC = 0', 'B² - 4AC < 0', 'A = -C'], 0, 30),
+      q('c11ma2105', 'What is the purpose of rotating the coordinate axes by an angle θ when analyzing the general conic equation?', ['To eliminate the cross-product term Bxy (where B ≠ 0)', 'To shift the origin to infinity', 'To change ellipses into straight lines', 'To convert degrees into radians'], 0, 30),
+      q('c11ma2106', 'What is the rotation angle formula to eliminate the Bxy term in Ax² + Bxy + Cy² + ... = 0 when A ≠ C?', ['cot(2θ) = (A - C) / B', 'tan(θ) = B / (A - C)', 'sin(θ) = A / B', 'cos(θ) = C / A'], 0, 30),
+      q('c11ma2107', 'If B = 0 and A = C ≠ 0 in Ax² + By² + Dx + Ey + F = 0, what conic section is represented?', ['A circle', 'A parabola', 'A hyperbola', 'A pair of intersecting lines'], 0, 30),
+      q('c11ma2108', 'What does a degenerate conic represent when the discriminant condition equals zero or yields intersecting/parallel lines?', ['A point, a single line, or a pair of intersecting/parallel lines rather than a smooth conic curve', 'A three-dimensional sphere', 'An imaginary circle with negative radius', 'A polynomial of fifth degree'], 0, 30),
+      q('c11ma2109', 'How does the eccentricity e distinguish between circles, ellipses, parabolas, and hyperbolas in polar conic definitions?', ['Circle (e = 0), Ellipse (0 < e < 1), Parabola (e = 1), Hyperbola (e > 1)', 'Circle (e = 1), Hyperbola (e = 0)', 'All conics have e = 1', 'Parabola (e = 0)'], 0, 30),
+      q('c11ma2110', 'Why is studying general quadratic conics fundamental in classical mechanics and astronomy?', ['Kepler’s laws prove that planetary orbits around the Sun follow conic sections (ellipses, parabolas, or hyperbolas)', 'To calculate grocery store tax rates', 'To design kitchen appliances', 'To balance chemical equations'], 0, 30),
+    ],
+  },
+
+  // 2. Maths 22
+  {
+    id: 'c11-math-22',
+    title: 'Mathematical Proof Techniques: Proof by Contradiction & Mathematical Induction',
+    grade: 11,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c11ma2201', 'What is the foundational strategy of Proof by Contradiction (Reductio ad Absurdum)?', ['Assume the negation of the proposition is true, and show that this assumption logically leads to a contradiction or absurdity', 'Prove the statement for n = 1 only', 'Verify every infinite integer individually', 'Assume the conclusion is false and stop'], 0, 30),
+      q('c11ma2202', 'How is the classical proof that √2 is an irrational number structured?', ['Proof by contradiction: assume √2 is rational (a/b in lowest terms), leading to the contradiction that both a and b are even', 'Direct algebraic expansion', 'Mathematical induction up to n = 100', 'Geometric graphing on a coordinate plane'], 0, 30),
+      q('c11ma2203', 'What are the two mandatory logical steps required in a proof by Mathematical Induction for any statement P(n) for all integers n ≥ 1?', ['Base case (verify for n = 1) and Inductive step (assume P(k) true, prove P(k+1) true)', 'Inductive step only', 'Base case for n = 100', 'Proof by contradiction'], 0, 30),
+      q('c11ma2204', 'In the inductive step of mathematical induction, what is the "Inductive Hypothesis"?', ['The assumption that the proposition P(k) holds true for an arbitrary positive integer k', 'The final conclusion for n = ∞', 'The assumption that P(n) is false', 'The base case calculation for n = 1'], 0, 30),
+      q('c11ma2205', 'What is the sum of the first n positive integers (1 + 2 + 3 + ... + n) proven via induction?', ['n(n + 1) / 2', 'n²', 'n(n + 1)(2n + 1) / 6', 'n(n - 1) / 2'], 0, 30),
+      q('c11ma2206', 'What is the formula for the sum of the first n squares (1² + 2² + 3² + ... + n²)?', ['n(n + 1)(2n + 1) / 6', 'n(n + 1) / 2', '[n(n + 1) / 2]²', 'n³ / 3'], 0, 30),
+      q('c11ma2207', 'What is the formula for the sum of the first n cubes (1³ + 2³ + 3³ + ... + n³)?', ['[n(n + 1) / 2]²', 'n(n + 1)(2n + 1) / 6', 'n²(n + 1)² / 4', 'Both [n(n + 1) / 2]² and n²(n + 1)² / 4'], 3, 30),
+      q('c11ma2208', 'What is "Strong Mathematical Induction" (Complete Induction)?', ['In the inductive step, one assumes P(1), P(2), ..., P(k) are all true in order to prove P(k+1)', 'Induction performed only on prime numbers', 'Proving the base case for negative integers', 'Assuming the theorem is false'], 0, 30),
+      q('c11ma2209', 'Why is Mathematical Induction invalid if the base case is omitted or fails?', ['Without verifying the base anchor, the chain reaction of implication cannot start, making the proof logically vacuous', 'The numbers become too large', 'Division by zero occurs', 'The formula becomes negative'], 0, 30),
+      q('c11ma2210', 'Which Greek mathematician and philosopher is credited with giving the first rigorous exposition of proof by contradiction in his *Elements*?', ['Euclid of Alexandria', 'Pythagoras of Samos', 'Archimedes of Syracuse', 'Thales of Miletus'], 0, 30),
+    ],
+  },
+
+  // 3. Physics 21
+  {
+    id: 'c11-phys-21',
+    title: 'Wave Interference: Young’s Double Slit Experiment & Path Difference',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ph2101', 'What classic 1801 experiment by Thomas Young definitively demonstrated the wave nature of light through interference?', ['Young’s Double Slit Experiment', 'Photoelectric effect experiment', 'Oil drop experiment', 'Alpha particle scattering'], 0, 30),
+      q('c11ph2102', 'What condition regarding path difference (ΔL) between two coherent light waves produces constructive interference (bright fringe)?', ['Path difference is an integer multiple of wavelength (ΔL = nλ, where n = 0, 1, 2, ...)', 'Path difference is an odd multiple of half-wavelength', 'Path difference is zero always', 'Path difference equals infinity'], 0, 30),
+      q('c11ph2103', 'What condition regarding path difference (ΔL) produces destructive interference (dark fringe)?', ['Path difference is an odd multiple of half-wavelength (ΔL = (2n + 1)λ / 2)', 'Path difference is an integer multiple of λ', 'Path difference equals λ / 4', 'Path difference equals zero'], 0, 30),
+      q('c11ph2104', 'What is the formula for fringe width (β) in Young’s double slit experiment with slit separation d, wavelength λ, and screen distance D?', ['β = λD / d', 'β = dD / λ', 'β = 2λD / d', 'β = D / (λd)'], 0, 30),
+      q('c11ph2105', 'What happens to the fringe width (β) if the entire double slit apparatus is submerged in water (refractive index n > 1)?', ['Fringe width decreases (since wavelength in water λ\' = λ / n)', 'Fringe width increases', 'Fringe width remains unchanged', 'All fringes disappear instantly'], 0, 30),
+      q('c11ph2106', 'What does "coherence" mean for two light sources in interference experiments?', ['Sources emit light waves having a constant phase difference and identical frequency (monochromatic)', 'Sources emit light at random times', 'Sources have different colors', 'Sources have zero intensity'], 0, 30),
+      q('c11ph2107', 'Why are two independent ordinary household light bulbs unable to produce a stable interference pattern on a screen?', ['Independent bulbs are incoherent; their phase relationship fluctuates randomly millions of times per second', 'Bulbs are too bright', 'Bulbs emit only sound waves', 'Filaments are too heavy'], 0, 30),
+      q('c11ph2108', 'What is the angular width (θ) of interference fringes given by θ = λ / d?', ['Independent of screen distance D', 'Directly proportional to screen distance D', 'Proportional to d²', 'Equal to zero'], 0, 30),
+      q('c11ph2109', 'How does the intensity of bright fringes compare in an ideal Young’s double slit experiment?', ['All bright fringes have equal maximum intensity (4I₀ if individual slit intensities are I₀)', 'Intensity decreases linearly with distance', 'Intensity increases exponentially', 'Only the central fringe has light'], 0, 30),
+      q('c11ph2110', 'What happens to the central bright fringe when white light is used instead of monochromatic light in a double-slit setup?', ['Central fringe remains white (zero path difference for all wavelengths), bordered by symmetrical colored fringes', 'Central fringe turns pitch black', 'Central fringe splits into ultraviolet rays', 'No fringes appear at all'], 0, 30),
+    ],
+  },
+
+  // 4. Physics 22
+  {
+    id: 'c11-phys-22',
+    title: 'Magnetic Fields of Currents: Biot-Savart Law & Ampere’s Circuital Law',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ph2201', 'What does the Biot-Savart Law calculate in electromagnetism?', ['The magnetic field dB produced at a point by a small current-element Idl', 'The electrostatic force between charges', 'The gravitational pull of planets', 'The resistance of copper wires'], 0, 30),
+      q('c11ph2202', 'According to the Biot-Savart Law, how does the magnitude of magnetic field dB vary with distance r from a current element?', ['Inversely proportional to the square of the distance (1 / r²)', 'Inversely proportional to r', 'Directly proportional to r²', 'Independent of distance'], 0, 30),
+      q('c11ph2203', 'What is Ampere’s Circuital Law mathematically expressed as for a closed loop enclosing current I_enclosed?', ['∮ B · dl = μ₀ I_enclosed', '∮ B · dl = 0', '∮ E · dl = q / ε₀', 'B = μ₀ n I'], 0, 30),
+      q('c11ph2204', 'What is the magnetic field B at a perpendicular radial distance r from an infinitely long, straight, thin wire carrying current I?', ['B = (μ₀ I) / (2π r)', 'B = (μ₀ I) / (4π r²)', 'B = μ₀ I r', 'B = (2 μ₀ I) / r'], 0, 30),
+      q('c11ph2205', 'What is the magnetic field B at the center of a circular current-loop of radius R carrying current I with N turns?', ['B = (μ₀ N I) / (2 R)', 'B = (μ₀ N I) / (2π R)', 'B = μ₀ N I R', 'B = (2μ₀ I) / (π R)'], 0, 30),
+      q('c11ph2206', 'What is the magnetic field B inside an ideal long solenoid of n turns per unit length carrying current I?', ['B = μ₀ n I', 'B = (μ₀ n I) / 2', 'B = 2π μ₀ n I', 'B = zero'], 0, 30),
+      q('c11ph2207', 'What is the magnetic field outside an ideal long, tightly-wound solenoid carrying steady current?', ['Zero (B ≈ 0 outside)', 'Equal to B inside', 'Infinite', 'Proportional to wire length'], 0, 30),
+      q('c11ph2208', 'What is a "toroid" in magnetism?', ['A hollow circular ring (doughnut shape) closely wound with insulated current-carrying wire turns', 'A straight bar magnet', 'A flat circular disk', 'A copper U-shaped pipe'], 0, 30),
+      q('c11ph2209', 'What direction is the magnetic field inside a toroid according to Ampere’s Circuital Law?', ['Concentric circular field lines confined entirely within the core of the toroid', 'Radiating outward in straight lines', 'Parallel to the central axis hole', 'Perpendicular to the toroidal plane'], 0, 30),
+      q('c11ph2210', 'What is the SI unit of magnetic field strength (magnetic B-field / magnetic induction)?', ['Tesla (T) or Weber per square meter (Wb/m²)', 'Coulomb (C)', 'Volt-second', 'Newton per meter'], 0, 30),
+    ],
+  },
+
+  // 5. Chemistry 21
+  {
+    id: 'c11-chem-21',
+    title: 'Ionic Equilibria: Solubility Product (Ksp) Calculations & Common Ion Effect',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ch2101', 'What does the Solubility Product constant (Ksp) express for a sparingly soluble ionic salt (e.g., AgCl ⇌ Ag⁺ + Cl⁻)?', ['The product of the molar concentrations of constituent ions in a saturated solution, each raised to the power of its stoichiometric coefficient', 'The sum of all ion concentrations', 'The ratio of solid salt to water volume', 'The electrical conductivity of the solution'], 0, 30),
+      q('c11ch2102', 'When does precipitation of a sparingly soluble ionic salt occur in aqueous solution regarding ionic product (IP) and solubility product (Ksp)?', ['When Ionic Product exceeds Ksp (IP > Ksp)', 'When IP < Ksp', 'When IP equals Ksp exactly', 'Precipitation never occurs'], 0, 30),
+      q('c11ch2103', 'What is the "Common Ion Effect" on the solubility of a sparingly soluble ionic salt (e.g., dissolving AgCl in NaCl solution)?', ['Solubility of the salt decreases significantly due to the presence of a common ion (Cl⁻) shifting equilibrium left', 'Solubility increases infinitely', 'Solubility remains completely unchanged', 'The salt turns into a gas'], 0, 30),
+      q('c11ch2104', 'If the solubility of a sparingly soluble salt AB is s mol/L, what is its Ksp expression in terms of s?', ['Ksp = s²', 'Ksp = 2s²', 'Ksp = s³', 'Ksp = 4s³'], 0, 30),
+      q('c11ch2105', 'If a salt of formula AB₂ dissociates into A²⁺ and 2B⁻ with solubility s mol/L, what is its Ksp formula?', ['Ksp = 4s³', 'Ksp = 2s²', 'Ksp = s²', 'Ksp = 27s⁴'], 0, 30),
+      q('c11ch2106', 'What is a buffer solution?', ['A solution that resists drastic changes in pH upon the addition of small amounts of strong acid or strong base', 'A solution containing only strong acids', 'Pure distilled water', 'A solution that neutralizes all salts'], 0, 30),
+      q('c11ch2107', 'What components constitute an acidic buffer solution?', ['A weak acid and its salt with a strong base (e.g., CH₃COOH and CH₃COONa)', 'A strong acid and strong base', 'A weak base and its salt', 'Pure sodium chloride'], 0, 30),
+      q('c11ch2108', 'What is the Henderson-Hasselbalch equation for calculating the pH of an acidic buffer solution?', ['pH = pKa + log([Salt] / [Acid])', 'pH = pKa - log([Acid] / [Salt])', 'pH = -log[H⁺]', 'pH = pKw - pKb'], 0, 30),
+      q('c11ch2109', 'What is the ionic product of water (Kw) at standard 25°C?', ['1.0 × 10⁻¹⁴ ([H⁺][OH⁻] = 10⁻¹⁴)', '1.0 × 10⁻⁷', '1.0 × 10⁻⁰', '5.5 × 10⁻⁵'], 0, 30),
+      q('c11ch2110', 'Why does adding HCl to a saturated solution of magnesium hydroxide [Mg(OH)₂] increase its solubility?', ['H⁺ ions react with OH⁻ ions to form water, removing OH⁻ from solution and shifting the solubility equilibrium to the right', 'HCl increases Ksp constant value', 'Magnesium turns into gas', 'Chlorine precipitates magnesium'], 0, 30),
+    ],
+  },
+
+  // 6. Chemistry 22
+  {
+    id: 'c11-chem-22',
+    title: 'Coordination Chemistry: Isomerism (Geometrical & Optical) in Complexes',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ch2201', 'What type of stereoisomerism occurs in square planar [Pt(NH₃)₂Cl₂] complexes where similar ligands occupy adjacent positions (cis) or opposite positions (trans)?', ['Geometrical isomerism (cis-trans isomerism)', 'Ionization isomerism', 'Linkage isomerism', 'Coordination isomerism'], 0, 30),
+      q('c11ch2202', 'Can tetrahedral complexes of type [Ma₂b₂] exhibit cis-trans geometrical isomerism?', ['No, because all four positions in a tetrahedron are adjacent to one another', 'Yes, exactly two isomers', 'Yes, four isomers', 'Only in polar solvents'], 0, 30),
+      q('c11ch2203', 'What is optical isomerism in coordination complexes?', ['Exhibiting chiral stereoisomers that are non-superimposable mirror images of each other (enantiomers)', 'Isomers differing in color', 'Isomers differing in ionization behavior', 'Isomers differing in ligand bonding atom'], 0, 30),
+      q('c11ch2204', 'Which type of octahedral coordination complex commonly exhibits optical activity (enantiomers designated as d and l)?', ['Octahedral complexes containing symmetrical bidentate chelating ligands (e.g., [Co(en)₃]³⁺)', 'Square planar [PtCl₄]²⁻', 'Octahedral [Co(NH₃)₆]³⁺', 'Tetrahedral [ZnCl₄]²⁻'], 0, 30),
+      q('c11ch2205', 'What is "linkage isomerism" in coordination compounds?', ['Exhibited by ambidentate ligands (e.g., -NO₂ vs -ONO, or -SCN vs -NCS) that can coordinate through two different atoms', 'Ligands swapping places between cation and anion complexes', 'Water molecules entering coordination sphere', 'Isomers with different molecular formulas'], 0, 30),
+      q('c11ch2206', 'What is "ionization isomerism"?', ['Isomers that yield different ions in solution because an anion exchanges places with a ligand inside the coordination sphere (e.g., [Co(NH₃)₅SO₄]Br vs [Co(NH₃)₅Br]SO₄)', 'Isomers differing in oxidation state', 'Isomers differing in polymer chain length', 'Hydrate isomerism with water'], 0, 30),
+      q('c11ch2207', 'What is "hydrate isomerism" (solvate isomerism)?', ['Isomers differing in whether a water molecule acts as a coordinated ligand or as free water of crystallization in the crystal lattice', 'Isomers of hydrocarbons', 'Isomers formed in vacuum', 'Isomers dissolved in heavy water'], 0, 30),
+      q('c11ch2208', 'Which geometrical isomer of an octahedral [Ma₃b₃] complex has three identical ligands occupying the corners of a triangular face?', ['Facial (fac) isomer', 'Meridional (mer) isomer', 'Trans isomer', 'Chiral isomer'], 0, 30),
+      q('c11ch2209', 'In an octahedral [Ma₃b₃] complex, what is the arrangement when three identical ligands lie along a meridian dividing the coordination sphere?', ['Meridional (mer) isomer', 'Facial (fac) isomer', 'Cis isomer', 'Racemic mixture'], 0, 30),
+      q('c11ch2210', 'Why do square planar complexes of type [Mabcd] exhibit three distinct geometrical isomers?', ['By fixing one ligand and permuting the positions of the other three relative to it', 'Square planar complexes have zero isomers', 'Because platinum is radioactive', 'Due to tetrahedral distortion'], 0, 30),
+    ],
+  },
+
+  // 7. Biology 21
+  {
+    id: 'c11-bio-21',
+    title: 'Photosynthetic Light Reactions: Photosystem I & II, Photophosphorylation',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11bi2101', 'In which chloroplast sub-organelle structure do the light-dependent photosynthetic reactions take place?', ['Thylakoid membranes (grana)', 'Stroma matrix', 'Outer envelope membrane', 'Ribosomes'], 0, 30),
+      q('c11bi2102', 'What is the reaction center chlorophyll a molecule of Photosystem II (PSII) designated as based on its peak light absorption wavelength?', ['P680', 'P700', 'P683', 'P430'], 0, 30),
+      q('c11bi2103', 'What is the reaction center chlorophyll a molecule of Photosystem I (PSI) designated as?', ['P700', 'P680', 'P730', 'P550'], 0, 30),
+      q('c11bi2104', 'What is the biological process of "photolysis of water" associated with Photosystem II?', ['Enzymatic splitting of water molecules into oxygen gas, protons (H⁺), and electrons to replenish P680', 'Synthesis of glucose in stroma', 'Absorption of carbon dioxide', 'Reduction of nitrogen gas'], 0, 30),
+      q('c11bi2105', 'What is "non-cyclic photophosphorylation" (Z-scheme)?', ['Electron flow from H₂O through PSII and PSI to NADP⁺, coupled with ATP synthesis via proton gradient', 'Cyclic electron flow producing ATP only', 'Photophosphorylation without oxygen release', 'Dark Calvin cycle reaction'], 0, 30),
+      q('c11bi2106', 'What occurs during "cyclic photophosphorylation" involving Photosystem I exclusively?', ['Electrons from PSI cycle back via electron transport chain to produce ATP without generating NADPH or O₂', 'Water is split rapidly', 'NADP⁺ is reduced permanently', 'Chloroplasts synthesize proteins'], 0, 30),
+      q('c11bi2107', 'According to Peter Mitchell’s Chemiosmotic Hypothesis, how is ATP synthesized across the thylakoid membrane?', ['Protons flow down their electrochemical gradient from thylakoid lumen into stroma through ATP synthase complexes', 'Direct chemical transfer of phosphate in stroma', 'Oxidation of glucose', 'Hydration of carbon dioxide'], 0, 30),
+      q('c11bi2108', 'What coenzyme is reduced to NADPH during the final step of the non-cyclic light reactions?', ['NADP⁺', 'NAD⁺', 'FAD', 'ATP'], 0, 30),
+      q('c11bi2109', 'Where do the protons accumulate in high concentration during photosynthetic electron transport to drive ATP synthase?', ['Inside the thylakoid lumen', 'In the outer chloroplast stroma', 'Inside the mitochondrial matrix', 'In the plant cell cytoplasm'], 0, 30),
+      q('c11bi2110', 'What is the primary gaseous byproduct released into the atmosphere from the light-dependent reactions of photosynthesis?', ['Oxygen (O₂)', 'Carbon dioxide (CO₂)', 'Nitrogen (N₂)', 'Methane (CH₄)'], 0, 30),
+    ],
+  },
+
+  // 8. Biology 22
+  {
+    id: 'c11-bio-22',
+    title: 'Cellular Respiration: Electron Transport Chain & Oxidative Phosphorylation',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11bi2201', 'Where are the protein complexes of the mitochondrial Electron Transport Chain (ETC) and ATP synthase embedded in eukaryotic cells?', ['Inner mitochondrial membrane (cristae)', 'Outer mitochondrial membrane', 'Mitochondrial matrix', 'Intermembrane space'], 0, 30),
+      q('c11bi2202', 'What is the final electron acceptor at the end of the mitochondrial electron transport chain in aerobic cellular respiration?', ['Molecular oxygen (O₂), which is reduced to water (H₂O)', 'Carbon dioxide (CO₂)', 'Pyruvate', 'Lactic acid'], 0, 30),
+      q('c11bi2203', 'As electrons flow down the mitochondrial ETC complexes, what active transport work do complexes I, III, and IV perform?', ['Pump protons (H⁺) from the mitochondrial matrix into the intermembrane space', 'Synthesize glucose molecules', 'Transport water out of mitochondria', 'Store ATP inside ribosomes'], 0, 30),
+      q('c11bi2204', 'What is the mobile hydrophobic electron carrier that shuttles electrons between Complex I/II and Complex III in the inner mitochondrial membrane?', ['Ubiquinone (Coenzyme Q)', 'Cytochrome c', 'Plastocyanin', 'Ferredoxin'], 0, 30),
+      q('c11bi2205', 'What is the small hemoprotein peripheral carrier that shuttles electrons between Complex III and Complex IV?', ['Cytochrome c', 'Ubiquinone', 'Hemoglobin', 'Myoglobin'], 0, 30),
+      q('c11bi2206', 'According to chemiosmotic oxidative phosphorylation, how does ATP synthase generate ATP in mitochondria?', ['Protons flow down their electrochemical concentration gradient from the intermembrane space back into the matrix through ATP synthase', 'Direct transfer of phosphate from oxygen', 'Splitting of carbon dioxide', 'Direct reduction of NADH'], 0, 30),
+      q('c11bi2207', 'Approximately how many ATP molecules are theoretically synthesized per NADH molecule oxidized via oxidative phosphorylation?', ['2.5 to 3 ATP', '1 ATP', '10 ATP', '0 ATP'], 0, 30),
+      q('c11bi2208', 'Approximately how many ATP molecules are synthesized per FADH₂ molecule entering the mitochondrial electron transport chain at Complex II?', ['1.5 to 2 ATP', '3 ATP', '0 ATP', '6 ATP'], 0, 30),
+      q('c11bi2209', 'What is the total theoretical yield of ATP produced from the complete aerobic respiration of one glucose molecule across glycolysis, Krebs cycle, and oxidative phosphorylation?', ['30 to 32 ATP', '2 ATP', '100 ATP', '4 ATP'], 0, 30),
+      q('c11bi2210', 'What happens to cellular respiration if molecular oxygen is completely absent (hypoxia/anoxia)?', ['ETC halts, NADH and FADH₂ accumulate, oxidative phosphorylation ceases, and cells rely solely on anaerobic fermentation', 'ATP production increases by 50%', 'Mitochondria multiply rapidly', 'Photosynthesis takes over'], 0, 30),
+    ],
+  },
+
+  // 9. English 21
+  {
+    id: 'c11-eng-21',
+    title: 'Stylistic Devices: Zeugma, Synecdoche, Metonymy & Periphrasis',
+    grade: 11,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c11en2101', 'What stylistic device is "Zeugma" defined as?', ['A figure of speech where a single word (usually a verb or adjective) governs two or more words incongruously (e.g., "He lost his coat and his temper")', 'Repeating the same word at sentence starts', 'Using double negatives for emphasis', 'Exaggerating a distance'], 0, 30),
+      q('c11en2102', 'What is "Synecdoche"?', ['A figure of speech in which a part is made to represent the whole or vice versa (e.g., "All hands on deck" where hands represent sailors)', 'Using two contradictory adjectives', 'Repeating vowel sounds', 'A deliberate understatement'], 0, 30),
+      q('c11en2103', 'What is "Metonymy"?', ['A figure of speech in which a thing or concept is referred to by the name of something closely associated with it (e.g., "The pen is mightier than the sword")', 'Comparing two unlike things using like or as', 'Giving human traits to animals', 'A play on words'], 0, 30),
+      q('c11en2104', 'What is "Periphrasis" (circumlocution)?', ['The use of excessive, roundabout, or indirect language and multiple words to express an idea that could be stated much more briefly', 'Using concise single-word verbs', 'Repeating initial consonants', 'A grammatical error in verb tense'], 0, 30),
+      q('c11en2105', 'In the phrase "The White House issued a statement," which rhetorical device represents the US President and administration?', ['Metonymy', 'Synecdoche', 'Zeugma', 'Litotes'], 0, 30),
+      q('c11en2106', 'In the phrase "Check out my new wheels" referring to a new car, which device is utilized?', ['Synecdoche (wheels represent the whole car)', 'Metonymy', 'Onomatopoeia', 'Oxymoron'], 0, 30),
+      q('c11en2107', 'What device is illustrated by Charles Dickens in *The Pickwick Papers*: "Mr. Weller breathed königlich and his coat-tails"?', ['Zeugma', 'Anaphora', 'Chiasmus', 'Simile'], 0, 30),
+      q('c11en2108', 'Why do writers employ periphrasis in literary prose and satirical writing?', ['To achieve rhetorical weight, euphemistic distance, or comic pomposity by inflating everyday speech', 'To shorten essay word counts', 'To eliminate all adjectives', 'To create rhyming poetry'], 0, 30),
+      q('c11en2109', 'What distinguishes Synecdoche from Metonymy?', ['Synecdoche specifically involves a physical part-to-whole (or whole-to-part) relationship; metonymy involves broader associated contiguity', 'Synecdoche is only used in verse poetry', 'Metonymy cannot be used in politics', 'There is zero difference between them'], 0, 30),
+      q('c11en2110', 'Which sentence contains a striking example of Zeugma?', ['"She lowered her standards along with her luggage."', '"The sun shone brightly across the quiet green meadow."', '"Running quickly, the marathon runner crossed the finish line."', '"Books are the quietest and most constant of friends."'], 0, 30),
+    ],
+  },
+
+  // 10. English 22
+  {
+    id: 'c11-eng-22',
+    title: 'Advanced Précis & Paragraph Cohesion Analysis',
+    grade: 11,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c11en2201', 'What is "paragraph cohesion" in advanced essay composition?', ['The explicit grammatical and lexical links (conjunctions, pronouns, lexical repetition, transitional markers) that bind sentences together into a unified text', 'The physical font size of headings', 'The spelling accuracy of vocabulary words', 'The total paragraph count in a chapter'], 0, 30),
+      q('c11en2202', 'What role do transitional cohesive markers (e.g., "consequently", "nevertheless", "furthermore") play in an academic paragraph?', ['Signal logical relationships of cause, contrast, or addition between preceding and succeeding ideas', 'Serve as decorative filler words', 'Indicate paragraph length', 'Replace punctuation marks'], 0, 30),
+      q('c11en2203', 'What is "lexical cohesion" achieved through in a well-written text?', ['Repetition of key root words, use of synonyms, antonyms, and related semantic field words across sentences', 'Using random unrelated dictionary entries', 'Changing font styles in every sentence', 'Writing sentences in reverse order'], 0, 30),
+      q('c11en2204', 'When condensing a complex argumentative essay into a precise précis, what should be done with secondary supporting illustrations?', ['Summarized or omitted entirely in favor of the core overarching thesis and primary conclusions', 'Expanded into full-page quotations', 'Moved to the title heading', 'Replaced with personal counter-arguments'], 0, 30),
+      q('c11en2205', 'What is a "topic sentence" in an analytical paragraph?', ['The core sentence that states the main controlling idea of the paragraph, to which all other sentences provide support and elaboration', 'The final concluding bibliography citation', 'The longest sentence in the essay', 'A sentence written in a foreign language'], 0, 30),
+      q('c11en2206', 'How should pronoun reference (anaphora) be handled to maintain clear textual cohesion?', ['Pronouns (it, they, this, these) must have unambiguous, immediately identifiable antecedent nouns', 'Pronouns should be omitted entirely from formal writing', 'Pronouns can refer to anything in the previous chapter', 'Every sentence must start with a pronoun'], 0, 30),
+      q('c11en2207', 'What is the danger of "cohesive rupture" in an academic paragraph?', ['Sentences fail to connect logically, leaving gaps in reasoning and disrupting the reader’s comprehension', 'The paper runs out of ink', 'The essay becomes too short', 'Grammar checkers crash instantly'], 0, 30),
+      q('c11en2208', 'What is the difference between paragraph coherence and paragraph cohesion?', ['Coherence is the underlying logical unity and flow of meaning; cohesion is the surface-level grammatical and lexical glue connecting sentences', 'Coherence applies only to poetry; cohesion to science', 'Coherence is spelling; cohesion is punctuation', 'There is zero difference'], 0, 30),
+      q('c11en2209', 'When writing a formal précis of a multi-paragraph speech, how should structural proportions be preserved?', ['The condensation must reflect the relative weight and proportion of the author’s major arguments without distorting focus', 'Every paragraph must be reduced to exactly one sentence', 'Only the final paragraph should be summarized', 'The introduction should be doubled in length'], 0, 30),
+      q('c11en2210', 'Why is objective third-person framing mandatory in academic précis summaries?', ['Maintains scholarly detachment and prevents subjective bias from contaminating the original author’s reported argument', 'First-person writing is illegal in exams', 'It makes the essay look longer', 'Précis require dialogue formatting'], 0, 30),
+    ],
+  },
+
+  // 11. Computer Science 21
+  {
+    id: 'c11-cs-21',
+    title: 'Graph Theory Foundations: Directed Graphs, Adjacency Matrices & BFS/DFS',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11cs2101', 'What mathematical components define a Graph G = (V, E)?', ['A set of vertices (nodes) V and a set of edges E connecting pairs of vertices', 'A database table and primary keys', 'A root node and leaf nodes', 'A stack and a queue'], 0, 30),
+      q('c11cs2102', 'What is the distinction between a directed graph (digraph) and an undirected graph?', ['In a digraph, edges have a specific direction (ordered pairs of vertices); in an undirected graph, edges are bidirectional', 'Digraphs cannot contain cycles', 'Undirected graphs require adjacency lists', 'Digraphs have zero edges'], 0, 30),
+      q('c11cs2103', 'How is a graph represented using an Adjacency Matrix for a graph with V vertices?', ['A V × V 2D array where entry M[i][j] indicates whether an edge exists between vertex i and vertex j', 'A linked list of tree heights', 'A single stack of vertex coordinates', 'A hash map of string keys'], 0, 30),
+      q('c11cs2104', 'What is the space complexity of an Adjacency Matrix representation for a graph with V vertices?', ['O(V²)', 'O(V + E)', 'O(log V)', 'O(1)'], 0, 30),
+      q('c11cs2105', 'What is the space complexity of an Adjacency List representation for a graph with V vertices and E edges?', ['O(V + E)', 'O(V²)', 'O(E²)', 'O(log V)'], 0, 30),
+      q('c11cs2106', 'Which graph traversal algorithm explores graph vertices level by level using a Queue (FIFO data structure)?', ['Breadth-First Search (BFS)', 'Depth-First Search (DFS)', 'Binary Search', 'Quick Sort'], 0, 30),
+      q('c11cs2107', 'Which graph traversal algorithm explores as deep as possible along each branch before backtracking, typically implemented using a Stack (LIFO or recursion)?', ['Depth-First Search (DFS)', 'Breadth-First Search (BFS)', 'Dijkstra Shortest Path', 'Prim’s Algorithm'], 0, 30),
+      q('c11cs2108', 'What is the time complexity of BFS and DFS traversal on a graph represented with adjacency lists containing V vertices and E edges?', ['O(V + E)', 'O(V²)', 'O(V log V)', 'O(E²)'], 0, 30),
+      q('c11cs2109', 'What is a "cyclic graph"?', ['A graph containing at least one closed loop where a path starts and ends at the same vertex', 'A graph with zero edges', 'A tree with no branches', 'A graph where all weights are negative'], 0, 30),
+      q('c11cs2110', 'What is a Directed Acyclic Graph (DAG)?', ['A directed graph with no directed cycles, widely used for dependency scheduling and topological sorting', 'A graph with undirected bidirectional loops', 'A complete graph where every vertex connects to all others', 'A binary search tree'], 0, 30),
+    ],
+  },
+
+  // 12. Computer Science 22
+  {
+    id: 'c11-cs-22',
+    title: 'Data Compression: Huffman Coding & Run-Length Encoding Basics',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11cs2201', 'What is the primary objective of data compression algorithms?', ['To reduce the physical storage size or transmission bandwidth of digital data while preserving essential information', 'To encrypt files with secret passwords', 'To convert text into audio waveforms', 'To delete all duplicate backup files'], 0, 30),
+      q('c11cs2202', 'What is the distinction between lossless data compression and lossy data compression?', ['Lossless compression allows exact bit-for-bit reconstruction of original data; lossy compression discards redundant perceptual data permanently', 'Lossless compression deletes 50% of files', 'Lossy compression is used for text documents', 'Lossless compression requires random passwords'], 0, 30),
+      q('c11cs2203', 'How does Run-Length Encoding (RLE) compress data streams?', ['Replaces consecutive repeating sequences of identical data values with a single data value and a count (e.g., AAAAAA → 6A)', 'Replaces words with dictionary codes', 'Encodes text using Huffman binary trees', 'Compresses images using wavelets'], 0, 30),
+      q('c11cs2204', 'What type of data is Run-Length Encoding (RLE) exceptionally efficient at compressing?', ['Data with long runs of repeated consecutive bytes (e.g., simple monochrome bitmap graphics, fax images)', 'Random encrypted password hashes', 'Highly compressed JPEG photos', 'Prime number sequences'], 0, 30),
+      q('c11cs2205', 'Who developed Huffman Coding, the famous entropy-encoding algorithm for lossless data compression?', ['David Huffman (1952)', 'Claude Shannon', 'Alan Turing', 'Vint Cerf'], 0, 30),
+      q('c11cs2206', 'How does Huffman Coding assign variable-length binary codes to characters?', ['Characters with higher frequencies of occurrence receive shorter binary codes; rarer characters receive longer codes', 'All characters receive equal 8-bit codes', 'Characters are sorted alphabetically and assigned numbers', 'Codes are assigned randomly'], 0, 30),
+      q('c11cs2207', 'What is the defining property of Huffman codes that ensures no code is a prefix of any other code, enabling unambiguous decoding without delimiters?', ['Prefix property (prefix-free code / instantaneous code)', 'Fixed-length byte alignment', 'Alphabetical sorting order', 'Symmetrical parity checking'], 0, 30),
+      q('c11cs2208', 'What data structure is constructed and traversed during the building of a Huffman coding tree?', ['Min-Priority Queue / Binary Min-Heap of frequency trees', 'Circular Queue array', 'Hash Map table', 'Doubly linked list'], 0, 30),
+      q('c11cs2209', 'Which common file formats utilize Huffman coding as part of their compression pipeline?', ['DEFLATE (ZIP, GZIP, PNG) and JPEG image compression', 'MP3 audio streaming', 'Plain ASCII text files', 'Raw uncompressed WAV audio'], 0, 30),
+      q('c11cs2210', 'What is Shannon entropy a measure of in information theory and data compression?', ['The average minimum number of bits required to encode data symbols based on their probability distribution', 'The physical temperature of computer hard drives', 'The encryption key strength of ciphers', 'The transmission speed of fiber cables'], 0, 30),
+    ],
+  },
+
+  // 13. Economics 21
+  {
+    id: 'c11-econ-21',
+    title: 'Monetary Policy Instruments: Open Market Operations, Reserve Ratios & Discount Rate',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11ec2101', 'What institution in a modern nation is responsible for formulating and executing monetary policy and regulating commercial banks?', ['Central Bank (e.g., Federal Reserve, Bank of England)', 'Commercial retail bank', 'Ministry of Public Works', 'Stock exchange'], 0, 30),
+      q('c11ec2102', 'What are "Open Market Operations" (OMO)?', ['The central bank’s buying and selling of government securities (bonds) in the open market to regulate money supply and interest rates', 'Commercial banks trading foreign currency', 'Retail stores selling inventory during sales', 'Citizens trading stocks on exchanges'], 0, 30),
+      q('c11ec2103', 'If a central bank wants to implement contractionary monetary policy to fight high inflation, what open market operation does it execute?', ['Sells government bonds to commercial banks and the public, withdrawing liquidity from the banking system', 'Buys government bonds from banks', 'Prints more paper currency', 'Abolishes all commercial loans'], 0, 30),
+      q('c11ec2104', 'What is the "Required Reserve Ratio" (RRR)?', ['The minimum percentage of total customer deposits that commercial banks must hold in vault cash or at the central bank rather than lending out', 'The profit margin charged on mortgages', 'The tax rate on central bank profits', 'The interest paid on savings accounts'], 0, 30),
+      q('c11ec2105', 'How does an increase in the Required Reserve Ratio by the central bank impact the money supply and lending?', ['Contracts the money supply by forcing banks to reduce loans and keep more reserves idle', 'Expands commercial lending capacity', 'Has zero impact on interest rates', 'Eliminates inflation overnight'], 0, 30),
+      q('c11ec2106', 'What is the "Discount Rate" (or policy lending rate)?', ['The interest rate charged by the central bank on short-term emergency loans extended to commercial banks', 'The interest rate paid on consumer credit cards', 'The dividend yield on corporate equities', 'The interbank lending rate'], 0, 30),
+      q('c11ec2107', 'What is the theoretical "Simple Money Multiplier" formula related to the Required Reserve Ratio (rr)?', ['Multiplier = 1 / rr', 'Multiplier = rr / 100', 'Multiplier = rr²', 'Multiplier = 1 - rr'], 0, 30),
+      q('c11ec2108', 'If the Required Reserve Ratio is 10% (0.10), what is the maximum potential simple money multiplier?', ['10 (1 / 0.10 = 10)', '100', '1.1', '5'], 0, 30),
+      q('c11ec2109', 'What is "expansionary monetary policy"?', ['Policy aimed at lowering interest rates and increasing money supply to stimulate economic activity during recessions', 'Policy raising reserve requirements during booms', 'Selling government bonds aggressively', 'Abolishing central banking'], 0, 30),
+      q('c11ec2110', 'What is "quantitative easing" (QE)?', ['An unconventional monetary policy where a central bank purchases long-term assets (like mortgage-backed securities and bonds) to inject liquidity when interest rates are already near zero', 'Printing plastic polymer banknotes', 'Raising income taxes on corporations', 'Fixing foreign exchange currency pegs'], 0, 30),
+    ],
+  },
+
+  // 14. Economics 22
+  {
+    id: 'c11-econ-22',
+    title: 'Economic Development Theories: Rostow’s Stages of Growth & Structural Change',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11ec2201', 'Who proposed the linear-stages-of-growth model in 1960 suggesting all countries pass through five sequential stages of economic development?', ['Walt Whitman Rostow', 'Adam Smith', 'Karl Marx', 'John Maynard Keynes'], 0, 30),
+      q('c11ec2202', 'What is the first stage in Rostow’s Stages of Economic Growth model?', ['Traditional Society (subsistence agriculture, low productivity, pre-Newtonian science)', 'Take-off into self-sustained growth', 'Drive to maturity', 'Age of high mass-consumption'], 0, 30),
+      q('c11ec2203', 'In Rostow’s model, what characterizes the critical "Take-off into self-sustained growth" stage (Stage 3)?', ['Investment rate jumps significantly (e.g., from 5% to 10%+ of GDP), manufacturing sectors expand, and institutional modernization takes hold', 'Economy stagnates into tribal barter', 'Universal free healthcare is achieved', 'Population drops to zero'], 0, 30),
+      q('c11ec2204', 'What is the final (fifth) stage in Rostow’s developmental model?', ['Age of High Mass-Consumption (service sectors dominate, widespread consumer durables and suburbanization)', 'Traditional agrarian feudalism', 'Colonial mercantilism', 'Industrial takeoff'], 0, 30),
+      q('c11ec2205', 'What is Arthur Lewis’s "Two-Sector Surplus Labor Model" of structural economic development?', ['A model where a traditional agrarian subsistence sector with zero marginal labor productivity feeds surplus workers into a booming modern industrial capitalist sector', 'A theory of international banking exchange rates', 'A model of agricultural crop rotation', 'A tax policy for luxury yachts'], 0, 30),
+      q('c11ec2206', 'According to W. Arthur Lewis, what happens to capitalist profits and industrial investment as the surplus rural labor is gradually absorbed?', ['Capitalist profits reinvested in capital accumulation drive continuous economic growth until surplus labor is exhausted', 'Industrial wages drop to zero', 'Agriculture expands to consume all factories', 'Inflation reaches 1,000%'], 0, 30),
+      q('c11ec2207', 'What is structuralism in development economics associated with economists like Raúl Prebisch and Hans Singer?', ['Focuses on structural rigidities, domestic market failures, and unequal core-periphery terms of trade between developing and developed nations', 'Argues that free markets solve all poverty instantly', 'Rejects industrialization entirely', 'Promotes medieval agrarian guilds'], 0, 30),
+      q('c11ec2208', 'What is the "Prebisch-Singer Hypothesis"?', ['Over the long term, the price of primary commodities (agriculture/minerals) declines relative to manufactured industrial goods, worsening terms of trade for developing nations', 'Industrial goods always become cheaper than food', 'Foreign aid cures all inflation', 'Exchange rates never fluctuate'], 0, 30),
+      q('c11ec2209', 'What is "import-substitution industrialization" (ISI)?', ['A trade and economic policy advocating replacement of foreign imports with domestic manufacturing production behind protective tariff walls', 'Exporting all raw minerals without processing', 'Bans on domestic factory construction', 'Importing finished cars exclusively'], 0, 30),
+      q('c11ec2210', 'What is "export-led growth" (outward-looking development strategy)?', ['An economic strategy emphasizing production for international export markets, leveraging global demand and comparative advantage (utilized by East Asian Tigers)', 'Closing all borders to foreign shipping', 'Relying exclusively on domestic barter', 'Banning foreign direct investment'], 0, 30),
+    ],
+  },
+
+  // 15. History 21
+  {
+    id: 'c11-hist-21',
+    title: 'The Enlightenment & Scientific Revolution: Descartes, Newton & Locke',
+    grade: 11,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c11hi2101', 'What philosophical and intellectual movement of 17th and 18th-century Europe emphasized reason, scientific inquiry, individual liberty, and skepticism of absolute authority?', ['The Enlightenment (Age of Reason)', 'The Scholastic Reformation', 'The Feudal Renaissance', 'The Counter-Reformation'], 0, 30),
+      q('c11hi2102', 'Which French philosopher and mathematician formulated analytic geometry and famously asserted "Cogito, ergo sum" (I think, therefore I am)?', ['René Descartes', 'Voltaire', 'Jean-Jacques Rousseau', 'Montesquieu'], 0, 30),
+      q('c11hi2103', 'Which English physicist and mathematician published *Philosophiæ Naturalis Principia Mathematica* in 1687, unifying celestial and terrestrial mechanics with laws of motion and universal gravitation?', ['Sir Isaac Newton', 'Galileo Galilei', 'Johannes Kepler', 'Robert Boyle'], 0, 30),
+      q('c11hi2104', 'In his *Two Treatises of Government* (1689), which English philosopher argued that government is a social contract protecting natural rights to life, liberty, and property?', ['John Locke', 'Thomas Hobbes', 'Jean-Jacques Rousseau', 'Edmund Burke'], 0, 30),
+      q('c11hi2105', 'What did John Locke mean by the concept of the human mind at birth as a "tabula rasa"?', ['A blank slate written upon by sensory experience and environmental education rather than containing innate ideas', 'A mind pre-loaded with royal decrees', 'A scientific formula for gravity', 'An agricultural soil map'], 0, 30),
+      q('c11hi2106', 'Which French Enlightenment thinker advocated for the separation of powers in government (executive, legislative, judicial) in *The Spirit of the Laws*?', ['Baron de Montesquieu', 'Voltaire', 'Denis Diderot', 'François Quesnay'], 0, 30),
+      q('c11hi2107', 'Who was the outspoken French Enlightenment writer who fiercely championed freedom of speech, religious tolerance, and criticism of clerical fanaticism ("Ecrasez l’infâme")?', ['Voltaire (François-Marie Arouet)', 'Jean-Jacques Rousseau', 'Rene Descartes', 'John Locke'], 0, 30),
+      q('c11hi2108', 'Which monumental 28-volume collaborative reference work edited by Denis Diderot and Jean le Rond d’Alembert aimed to compile and disseminate all human knowledge?', ['Encyclopédie', 'Magna Carta', 'Principia', 'Leviathan'], 0, 30),
+      q('c11hi2109', 'What political concept did Jean-Jacques Rousseau introduce in *The Social Contract* (1762) regarding legitimate political authority?', ['The General Will (*Volonté générale*) of the sovereign citizenry', 'Divine right of absolute kings', 'Hereditary feudal baronies', 'Corporate monopoly charters'], 0, 30),
+      q('c11hi2110', 'How did the Scientific Revolution challenge medieval Aristotelian and Ptolemaic worldviews?', ['Replaced geocentric models with heliocentrism and established the empirical scientific method combining observation, experiment, and mathematical proof', 'Banned all book printing presses', 'Reintroduced ancient tribal myths', 'Prohibited mathematical calculations'], 0, 30),
+    ],
+  },
+
+  // 16. History 22
+  {
+    id: 'c11-hist-22',
+    title: 'Decolonization and Post-War Independence Movements in South Asia',
+    grade: 11,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c11hi2201', 'Which historic legislative act passed by the British Parliament partitioned British India into two independent dominions, India and Pakistan, in August 1947?', ['Indian Independence Act 1947', 'Government of India Act 1935', 'Rowlatt Act', 'Cripps Mission Act'], 0, 30),
+      q('c11hi2202', 'Who served as the head of the boundary commission charged with drawing the partition borders between India and Pakistan (the Radcliffe Line)?', ['Sir Cyril Radcliffe', 'Lord Mountbatten', 'Sir Stafford Cripps', 'Winston Churchill'], 0, 30),
+      q('c11hi2203', 'Who became the first Governor-General of independent Pakistan in August 1947?', ['Muhammad Ali Jinnah', 'Liaquat Ali Khan', 'Allama Iqbal', 'Khawaja Nazimuddin'], 0, 30),
+      q('c11hi2204', 'Who became the first Prime Minister of independent India in August 1947?', ['Jawaharlal Nehru', 'Mahatma Gandhi', 'Sardar Vallabhbhai Patel', 'Subhas Chandra Bose'], 0, 30),
+      q('c11hi2205', 'What was the mass demographic tragedy that accompanied the partition of British India in 1947?', ['Unprecedented communal violence, riots, and the displacement of over 14 million refugees crossing borders', 'A nationwide agricultural famine', 'A naval war in the Indian Ocean', 'An epidemic of influenza'], 0, 30),
+      q('c11hi2206', 'What was the status of "Princely States" (such as Kashmir, Hyderabad, and Junagadh) during the 1947 partition of India?', ['Given the option to accede to either India or Pakistan or remain independent based on geography and ruler/population will', 'Automatically annexed by Britain', 'Converted into autonomous UN protectorates', 'Divided equally among provinces'], 0, 30),
+      q('c11hi2207', 'Which neighboring South Asian island nation (formerly Ceylon) achieved independence from British colonial rule in February 1948?', ['Sri Lanka (Ceylon)', 'Maldives', 'Nepal', 'Bhutan'], 0, 30),
+      q('c11hi2208', 'Which Himalayan kingdom maintained its traditional monarchy and independence outside British India, later transitioning to a democratic republic in 2008?', ['Nepal', 'Tibet', 'Sikkim', 'Baluchistan'], 0, 30),
+      q('c11hi2209', 'What was the objective of the 1946 Cabinet Mission Plan sent by the British government to New Delhi?', ['To discuss and negotiate the transfer of power and establish a constitutional machinery for a united independent India', 'To declare permanent British colonial rule', 'To colonize Afghanistan', 'To divide India into ten separate states'], 0, 30),
+      q('c11hi2210', 'What was the significance of the 1940 Lahore Resolution (Pakistan Resolution) passed by the All-India Muslim League?', ['Demanded that geographically contiguous units be grouped into autonomous regions where Muslims formed a majority, leading to the creation of Pakistan', 'Called for immediate re-colonization by Britain', 'Demanded a united secular confederation', 'Rejected all constitutional reforms'], 0, 30),
+    ],
+  },
+
+  // 17. Geography 21
+  {
+    id: 'c11-geo-21',
+    title: 'Hydrological Cycle: Precipitation, Evapotranspiration, Infiltration & Runoff',
+    grade: 11,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c11ge2101', 'What is "evapotranspiration" in the global hydrological cycle?', ['The combined total water loss to the atmosphere via direct evaporation from soil/water surfaces and transpiration from plant stomata', 'Rainfall runoff flowing into rivers', 'Water freezing into glacial ice', 'Condensation of clouds'], 0, 30),
+      q('c11ge2102', 'What is "infiltration" in hydrology?', ['The downward entry and movement of water from the soil surface into the soil matrix and regolith', 'Water evaporating from ocean waves', 'Surface water flowing into storm drains', 'Water vapor turning into snowflakes'], 0, 30),
+      q('c11ge2103', 'What is "percolation"?', ['The deeper downward gravitational movement of infiltrated water through soil layers and permeable rock strata down to the water table', 'Water flowing horizontally across roads', 'Ocean currents mixing with tides', 'Ice melting in spring'], 0, 30),
+      q('c11ge2104', 'What is "surface runoff" (overland flow)?', ['Water that flows over the land surface when rainfall intensity exceeds the infiltration capacity of the soil', 'Water stored deep in aquifers', 'Water absorbed by plant roots', 'Subterranean spring discharge'], 0, 30),
+      q('c11ge2105', 'What is a "water table" (phreatic surface)?', ['The upper surface of the zone of saturation where pore water pressure is equal to atmospheric pressure', 'The deepest bedrock layer of a continent', 'The surface of an ocean wave crest', 'The evaporation level of a cloud'], 0, 30),
+      q('c11ge2106', 'What is an "aquifer"?', ['A subterranean body of permeable rock, saturated sand, or gravel capable of yielding usable quantities of groundwater to wells and springs', 'An artificial concrete water reservoir', 'A dry underground limestone cave', 'A frozen polar ice sheet'], 0, 30),
+      q('c11ge2107', 'What distinguishes an "unconfined aquifer" from a "confined aquifer"?', ['Unconfined aquifers have a water table open to atmospheric pressure; confined aquifers are sandwiched between impermeable confining layers (aquicludes)', 'Unconfined aquifers contain saltwater only', 'Confined aquifers are above ground', 'Unconfined aquifers never hold water'], 0, 30),
+      q('c11ge2108', 'What is an "artesian well"?', ['A well drilled into a confined aquifer under positive hydrostatic pressure where water rises spontaneously above the top of the aquifer without pumping', 'A well dug in dry desert sand', 'A well heated by geothermal vents', 'A deep ocean oil drilling rig'], 0, 30),
+      q('c11ge2109', 'How does extensive urban paving (concrete and asphalt) alter local hydrology during heavy storms?', ['Decreases infiltration and groundwater recharge while dramatically increasing peak surface runoff and flood hazards', 'Increases groundwater levels instantly', 'Doubles evaporation rates', 'Eliminates all river flows'], 0, 30),
+      q('c11ge2110', 'What is the fundamental law of mass conservation applied to a river drainage basin hydrological budget?', ['Precipitation = Discharge + Evapotranspiration ± Change in Storage', 'Precipitation equals evaporation exactly', 'Runoff equals zero in all basins', 'Groundwater never enters rivers'], 0, 30),
+    ],
+  },
+
+  // 18. Geography 22
+  {
+    id: 'c11-geo-22',
+    title: 'Desertification, Soil Salinization & Land Degradation Control',
+    grade: 11,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c11ge2201', 'What is "desertification" in environmental geography?', ['The persistent degradation of dryland ecosystems (arid, semi-arid, dry sub-humid) caused by climate variations and unsustainable human land use', 'Natural volcanic island formation', 'Melting of polar ice caps', 'Flooding of coastal lowlands'], 0, 30),
+      q('c11ge2202', 'What primary human activities accelerate desertification in vulnerable dryland regions?', ['Overgrazing by livestock, deforestation for firewood, intensive dryland farming, and poor irrigation practices', 'Installing solar power farms', 'Planting shelterbelt forests', 'Building underground rainwater cisterns'], 0, 30),
+      q('c11ge2203', 'What is "soil salinization"?', ['The accumulation of soluble salts (e.g., sodium chloride, calcium sulfate) in the topsoil to levels that inhibit plant growth', 'The washing away of all nutrients by heavy rain', 'The acidification of forest soils by acid rain', 'The creation of rich organic humus'], 0, 30),
+      q('c11ge2204', 'Why does improper irrigation in arid agricultural zones frequently lead to severe secondary salinization?', ['Irrigation water contains dissolved salts; in hot arid climates with poor drainage, high evaporation rates draw water upward via capillary action, leaving white salt crusts behind', 'Crops secrete salt from their roots', 'Fertilizers turn directly into solid salt', 'Rainwater is pure saltwater'], 0, 30),
+      q('c11ge2205', 'What is a major international treaty established by the United Nations in 1994 to combat desertification and mitigate drought effects?', ['United Nations Convention to Combat Desertification (UNCCD)', 'Kyoto Protocol', 'Montreal Protocol', 'Paris Climate Agreement'], 0, 30),
+      q('c11ge2206', 'What is the "Great Green Wall" initiative in Africa designed to combat desertification?', ['An ambitious pan-African afforestation project spanning the Sahel from Senegal to Djibouti to restore degraded land and stop Sahara expansion', 'A wall built of glass across the Sahara', 'A navy fleet protecting coastal fisheries', 'A highway connecting North and South Africa'], 0, 30),
+      q('c11ge2207', 'How do "shelterbelts" (windbreaks) planted across agricultural fields help prevent wind erosion and land degradation?', ['Reduce near-surface wind velocity, trapping blowing soil particles and decreasing moisture evaporation from crops', 'Increase soil salinity deliberately', 'Attract desert locusts', 'Block all sunlight from reaching crops'], 0, 30),
+      q('c11ge2208', 'What is "contour ploughing" and terracing used for in soil conservation?', ['Plowing and planting across slopes along contour elevation lines rather than up and down hills, slowing runoff and preventing soil erosion', 'Plowing circles around farmhouses', 'Flooding hillsides with river water', 'Removing all topsoil before planting'], 0, 30),
+      q('c11ge2209', 'What is "crop rotation" and how does it maintain soil health?', ['Alternating different crop species (e.g., legumes with grains) across seasons to replenish soil nitrogen, disrupt pest cycles, and prevent nutrient depletion', 'Growing the exact same corn crop for 50 years', 'Leaving fields bare without plants', 'Switching from farming to parking lots'], 0, 30),
+      q('c11ge2210', 'What is "agroforestry"?', ['An integrated land-use management system combining agricultural crops and trees/shrubs on the same plots to enhance biodiversity, soil fertility, and microclimate stability', 'Clearing all trees to plant monoculture wheat', 'Logging ancient rainforests for lumber', 'Building wooden fences around pastures'], 0, 30),
+    ],
+  },
+
+  // 19. Islamic Studies 21
+  {
+    id: 'c11-isl-21',
+    title: 'The Rightly Guided Caliphs (Khulafa al-Rashidun): Governance, Consultations & Reforms',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11is2101', 'Who were the four "Rightly Guided Caliphs" (*Khulafa al-Rashidun*) in Sunni Islamic history in chronological order?', ['Abu Bakr, Umar ibn al-Khattab, Uthman ibn Affan, and Ali ibn Abi Talib (RA)', 'Ali, Uthman, Umar, Abu Bakr', 'Umar, Abu Bakr, Ali, Uthman', 'Abu Bakr, Ali, Umar, Uthman'], 0, 30),
+      q('c11is2102', 'What consultative governance principle did the Rashidun Caliphs strictly adhere to, reflecting Quranic guidance (Surah Ash-Shura 42:38)?', ['Shura (mutual consultation with leading companions and community representatives)', 'Hereditary absolute monarchy', 'Military dictatorship by decree', 'Oligarchy of wealthy merchants'], 0, 30),
+      q('c11is2103', 'What major administrative and financial institution established by Caliph Umar ibn al-Khattab registered all citizens and distributed state stipends (*Ata*) based on priority and need?', ['Diwan (the state treasury and public registry bureau)', 'Bait al-Mal currency mint', 'Military court system', 'Postal courier network'], 0, 30),
+      q('c11is2104', 'What revolutionary institutional innovation in postal communication and intelligence dispatch did Caliph Umar institute across the expanding Islamic state?', ['Barid (state courier and relay horse post system)', 'Carrier pigeon network', 'Submarine telegraph cables', 'Smoke signal towers'], 0, 30),
+      q('c11is2105', 'How did Caliph Abu Bakr handle the Ridda (apostasy and tax-withholding rebellion) wars immediately after the Prophet’s passing?', ['Defended the integrity of the Islamic state and state obligations like Zakat, affirming that prayer and Zakat are inseparable', 'Granted independence to all rebelling tribes', 'Abolished all state taxes permanently', 'Exiled all citizens from Madinah'], 0, 30),
+      q('c11is2106', 'What was the *Ahd-e-Umariyya* (Covenant of Umar) granted to the inhabitants of Jerusalem upon its peaceful surrender in 637 CE?', ['A landmark pact guaranteeing freedom of worship, personal safety, property protection, and security of churches for Christian inhabitants', 'An order expelling all non-Muslims', 'A treaty levying 100% property tax', 'A military conscription decree'], 0, 30),
+      q('c11is2107', 'How did Caliph Umar demonstrate personal piety and egalitarian justice during the conquest of Jerusalem?', ['Rode in turn on a single camel with his servant, wearing patched garments, refusing royal pageantry', 'Traveled in a golden carriage escorted by royal guards', 'Demanded that citizens bow before him', 'Built a marble palace on Mount Scopus'], 0, 30),
+      q('c11is2108', 'During whose Caliphate was the official standardized Uthmanic Codex of the Quran prepared and distributed to provincial capitals?', ['Uthman ibn Affan (RA)', 'Abu Bakr', 'Umar ibn al-Khattab', 'Ali ibn Abi Talib'], 0, 30),
+      q('c11is2109', 'What administrative police and public market oversight office was formally established and expanded during the Rashidun era to uphold commercial ethics?', ['Hisbah (market inspection and public morality oversight)', 'Secret intelligence police', 'Tax collection militia', 'Border customs blockade'], 0, 30),
+      q('c11is2110', 'What did the Rashidun Caliphs establish as the supreme constitutional standard regarding the ruler’s accountability before law?', ['The Caliph was subject to the exact same moral and legal standards as any ordinary citizen, with any person having the right to question state actions', 'The ruler was infallible and above all law', 'Only wealthy families could challenge state decrees', 'Judges were appointed directly by army generals'], 0, 30),
+    ],
+  },
+
+  // 20. Islamic Studies 22
+  {
+    id: 'c11-isl-22',
+    title: 'Islamic Ethics of Wealth Accumulation, Zakat Administration & Social Solidarity',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11is2201', 'What is the third fundamental pillar of Islam, representing a mandatory annual wealth tax levied on qualifying accumulated assets to purify wealth and aid the needy?', ['Zakat (compulsory alms-giving)', 'Sadaqah (voluntary charity)', 'Waqf (endowment)', 'Jizyah (poll tax)'], 0, 30),
+      q('c11is2202', 'What is the precise Nisab (minimum wealth threshold) for gold and silver assets subject to Zakat?', ['20 Mithqals (approx. 85 grams) of pure gold, or 200 Dirhams (approx. 595 grams) of silver', '1 gram of gold', '1,000 kilograms of silver', 'Zero threshold'], 0, 30),
+      q('c11is2203', 'What is the standard Zakat percentage rate levied annually on accumulated cash, gold, silver, and commercial trade inventory meeting the Nisab threshold?', ['2.5% (one-fortieth)', '10%', '20%', '50%'], 0, 30),
+      q('c11is2204', 'According to Surah At-Tawbah (Quran 9:60), how many specific eligible categories (*Masarif*) are designated to receive Zakat revenues?', ['Exactly eight specific categories (including the poor, needy, Zakat administrators, debtors, in the path of Allah, etc.)', 'Four categories restricted to family members', 'One single category for state rulers', 'Unlimited discretionary spending by kings'], 0, 30),
+      q('c11is2205', 'Why does Islam strictly prohibit Riba (interest/usury) while encouraging productive commercial trade and profit-sharing investments (Surah Al-Baqarah 2:275)?', ['Riba exploits borrowers by guaranteeing risk-free gain to lenders regardless of enterprise success; trade shares both profit and entrepreneurial risk fairly', 'Trade is illegal in Makkah', 'Interest is too complicated to calculate', 'Banks do not need money'], 0, 30),
+      q('c11is2206', 'What is *Infaq* in Islamic economic and ethical terminology?', ['Spending generously in the path of Allah out of one’s wealth to support family, orphans, the poor, and community welfare', 'Hoarding gold coins in private vaults', 'Paying commercial import tariffs', 'Collecting government luxury taxes'], 0, 30),
+      q('c11is2207', 'What moral warning does the Quran issue in Surah Al-Humazah (104:1–3) and Surah At-Takathur against obsessive wealth accumulation and miserliness?', ['Condemns those who amass wealth and count it repeatedly, thinking their wealth will make them immortal', 'Praises hoarders as economic geniuses', 'Encourages hiding money offshore', 'Rewards selfishness'], 0, 30),
+      q('c11is2208', 'What is the institutional role of *Waqf* (Islamic charitable trust/endowment) in building societal infrastructure?', ['Perpetual endowment of property, buildings, hospitals, or agricultural land whose revenues fund public schools, hospitals, and water fountains across generations', 'A temporary commercial loan with interest', 'A private inheritance tax', 'A tax on maritime trade'], 0, 30),
+      q('c11is2209', 'How does the Islamic inheritance law (*Ilm al-Faraid*, Surah An-Nisa) promote broad distribution of wealth across extended family?', ['Mandates fixed, mandatory inheritance shares distributed among multiple surviving relatives (children, spouses, parents, siblings), preventing dynastic monopolies', 'Leaves 100% of estate to the eldest son only', 'Bans women from inheriting property', 'Requires all wealth to be donated to state treasuries'], 0, 30),
+      q('c11is2210', 'What ethical attitude does Islam cultivate regarding worldly wealth and possessions in human hands?', ['Wealth is a trust (*Amanah*) from Allah; humans are temporary stewards (*Khulafa’*) accountable for how wealth is earned and spent', 'Wealth belongs absolutely to kings and feudal lords', 'Possessing money is inherently sinful', 'Charity is optional and carries zero reward'], 0, 30),
+    ],
+  },
+
+  // ==========================================
+  // CLASS 12: QUIZZES (20)
+  // ==========================================
+
+  // 21. Maths 21
+  {
+    id: 'c12-math-21',
+    title: 'Advanced Integration: Reduction Formulas & Definite Integral Properties',
+    grade: 12,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c12ma2101', 'What is the general purpose of a "reduction formula" in integral calculus?', ['To express the integral of a high power of a function in terms of an integral of a lower power of the same function via integration by parts', 'To eliminate all variables permanently', 'To convert integrals into algebraic matrices', 'To find the derivative of trigonometric functions'], 0, 30),
+      q('c12ma2102', 'What is the reduction formula for ∫ sinⁿ(x) dx in terms of ∫ sinⁿ⁻²(x) dx for integer n ≥ 2?', ['(-sinⁿ⁻¹(x) cos(x)) / n + ((n - 1) / n) ∫ sinⁿ⁻²(x) dx', '(sinⁿ⁺¹(x)) / (n + 1)', 'n ∫ sinⁿ⁻¹(x) dx', '-cosⁿ(x) / n'], 0, 30),
+      q('c12ma2103', 'What are the famous "Wallis’s Formulas" for evaluating definite integrals of the form ∫[0 to π/2] sinⁿ(x) dx or cosⁿ(x) dx when n is an even positive integer?', ['[(n - 1)(n - 3)...1 / n(n - 2)...2] · (π / 2)', '[n(n-2)...2 / (n-1)(n-3)...1]', '1 / n!', 'π / n'], 0, 30),
+      q('c12ma2104', 'Using Wallis’s formula, what is the exact value of the definite integral ∫[0 to π/2] sin⁴(x) dx?', ['3π / 16', 'π / 4', '1 / 2', '5π / 32'], 0, 30),
+      q('c12ma2105', 'What is the value of ∫[0 to π/2] sin³(x) dx using reduction formulas?', ['2 / 3', '4 / 3', '1 / 4', '3 / 5'], 0, 30),
+      q('c12ma2106', 'What is the reduction formula for ∫ tanⁿ(x) dx (for n ≥ 2)?', ['(tanⁿ⁻¹(x)) / (n - 1) - ∫ tanⁿ⁻²(x) dx', '(tanⁿ⁺¹(x)) / (n + 1)', '-tanⁿ⁻¹(x) / n', 'n ∫ tanⁿ⁻¹(x) dx'], 0, 30),
+      q('c12ma2107', 'How is the definite integral property ∫[a to b] f(x) dx rewritten using the substitution x = a + b - t?', ['∫[a to b] f(a + b - x) dx', '-∫[a to b] f(x) dx', '∫[a to b] x f(x) dx', '(b - a) ∫[0 to 1] f(x) dx'], 0, 30),
+      q('c12ma2108', 'What is the value of the definite integral ∫[0 to π/2] (ln(sin(x))) dx?', ['-(π / 2) ln(2)', '0', 'π ln(2)', 'π / 4'], 0, 30),
+      q('c12ma2109', 'What is the value of ∫[-π/2 to π/2] sin⁷(x) cos²(x) dx without complex computation?', ['0 (since sin⁷(x) is an odd function on symmetric interval [-a, a])', 'π / 2', '2 / 35', '1'], 0, 30),
+      q('c12ma2110', 'What is the reduction formula for ∫ xⁿ e^(ax) dx?', ['(xⁿ e^(ax)) / a - (n / a) ∫ xⁿ⁻¹ e^(ax) dx', 'n xⁿ⁻¹ e^(ax)', '(xⁿ⁺¹ e^(ax)) / (n + 1)', 'a xⁿ e^(ax)'], 0, 30),
+    ],
+  },
+
+  // 22. Maths 22
+  {
+    id: 'c12-math-22',
+    title: 'Vector Calculus: Curl, Divergence, Gradient & Stokes’ Theorem Basics',
+    grade: 12,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c12ma2201', 'How is the Gradient of a scalar field Φ(x, y, z) denoted and defined using the del operator ∇?', ['∇Φ = (∂Φ/∂x) i + (∂Φ/∂y) j + (∂Φ/∂z) k', '∇ · Φ', '∇ × Φ', '∂²Φ/∂x²'], 0, 30),
+      q('c12ma2202', 'What physical or geometric interpretation does the Gradient vector ∇Φ of a scalar field possess?', ['Points in the direction of the maximum rate of increase of Φ, and its magnitude equals that maximum rate', 'Represents total rotational circulation', 'Represents flux source density', 'Equals zero everywhere'], 0, 30),
+      q('c12ma2203', 'How is the Divergence of a vector field F = F₁i + F₂j + F₃k defined?', ['∇ · F = ∂F₁/∂x + ∂F₂/∂y + ∂F₃/∂z', '∇ × F', '∇Φ', '(∂F₁/∂x)(∂F₂/∂y)(∂F₃/∂z)'], 0, 30),
+      q('c12ma2204', 'What does a positive divergence (∇ · F > 0) at a point in a fluid velocity vector field indicate?', ['A source point (net outward flux / expansion)', 'A sink point (net inward compression)', 'Zero fluid movement', 'Pure rotational whirlpool'], 0, 30),
+      q('c12ma2205', 'How is the Curl of a vector field F defined using a determinant with unit vectors i, j, k and partial derivatives?', ['∇ × F = det([i, j, k; ∂/∂x, ∂/∂y, ∂/∂z; F₁, F₂, F₃])', '∇ · F', '∇(∇ · F)', 'F × ∇'], 0, 30),
+      q('c12ma2206', 'What does the curl of a vector field (∇ × F) physically measure?', ['The rotation or vorticity of the vector field at a given point', 'The divergence rate of expansion', 'The scalar potential energy gradient', 'The total magnitude of the vector'], 0, 30),
+      q('c12ma2207', 'What is the Divergence Theorem (Gauss’s Theorem) relating surface flux to volume integral?', ['∬[S] F · n dS = [V] (∇ · F) dV', '∮[C] F · dr = ∬[S] (∇ × F) · dS', '∇(∇ × F) = 0', '∇ · (∇ × F) = 0'], 0, 30),
+      q('c12ma2208', 'What is Stokes’ Theorem relating line integrals around a closed curve C to surface curl integrals?', ['∮[C] F · dr = ∬[S] (∇ × F) · n dS', '[V] (∇ · F) dV = ∬[S] F · n dS', '∮[C] Φ dr = 0', '∇ × (∇Φ) = 0'], 0, 30),
+      q('c12ma2209', 'What is the curl of the gradient of any smooth scalar field Φ (i.e., ∇ × (∇Φ))?', ['Always identically zero (0)', '1', '∇²Φ', 'The vector itself'], 0, 30),
+      q('c12ma2210', 'What is the divergence of the curl of any smooth vector field F (i.e., ∇ · (∇ × F))?', ['Always identically zero (0)', '1', 'Vector F', 'Laplacian of F'], 0, 30),
+    ],
+  },
+
+  // 23. Physics 21
+  {
+    id: 'c12-phys-21',
+    title: 'Nuclear Binding Energy Curve, Mass Defecit & Radioactive Decay Law',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ph2101', 'What is the "mass defect" (Δm) of an atomic nucleus containing Z protons and N neutrons with nuclear mass M_nuc?', ['Δm = [Z m_p + N m_n] - M_nuc', 'Δm = M_nuc - [Z m_p + N m_n]', 'Δm = Z m_p + N m_n + M_nuc', 'Δm = [Z + N] / M_nuc'], 0, 30),
+      q('c12ph2102', 'What is "binding energy per nucleon" (BE/A), and why is it a crucial measure of nuclear stability?', ['Total nuclear binding energy divided by mass number A; higher BE/A indicates a more stable atomic nucleus', 'Total mass of electrons in orbit', 'Radioactive half-life duration', 'Neutron-to-proton ratio'], 0, 30),
+      q('c12ph2103', 'Which atomic nucleus possesses the maximum binding energy per nucleon (~8.8 MeV/nucleon), making it the most stable nuclide in nature?', ['Iron-56 (⁵⁶Fe)', 'Uranium-235', 'Helium-4', 'Carbon-12'], 0, 30),
+      q('c12ph2104', 'Why do very heavy nuclei (like Uranium-238) undergo nuclear fission while very light nuclei (like Hydrogen isotopes) undergo fusion?', ['Heavy nuclei split to increase binding energy per nucleon; light nuclei fuse together for the same reason, moving toward Iron-56 peak stability', 'Heavy nuclei have too many electrons', 'Light nuclei lack protons', 'Fission is caused by sunlight'], 0, 30),
+      q('c12ph2105', 'What is the mathematical expression for the Radioactive Decay Law governing the number of undecayed radioactive nuclei N(t) at time t?', ['N(t) = N₀ e^(-λt)', 'N(t) = N₀ - λt', 'N(t) = N₀ / (1 + λt)', 'N(t) = N₀ e^(λt)'], 0, 30),
+      q('c12ph2106', 'What is the relationship between the radioactive decay constant (λ) and the half-life (T₁/₂) of a radioactive isotope?', ['T₁/₂ = ln(2) / λ ≈ 0.693 / λ', 'T₁/₂ = λ / 0.693', 'T₁/₂ = λ ln(2)', 'T₁/₂ = 1 / λ²'], 0, 30),
+      q('c12ph2107', 'What is the "mean life" (average life, τ) of a radioactive nucleus related to decay constant λ?', ['τ = 1 / λ', 'τ = ln(2) / λ', 'τ = λ / ln(2)', 'τ = λ²'], 0, 30),
+      q('c12ph2108', 'What is the SI unit of radioactivity (activity of a radioactive source)?', ['Becquerel (Bq), where 1 Bq = 1 disintegration per second', 'Coulomb (C)', 'Tesla (T)', 'Electron-volt (eV)'], 0, 30),
+      q('c12ph2109', 'During alpha (α) decay of a parent nucleus _Z^A X, how do atomic number Z and mass number A change?', ['Mass number A decreases by 4, and atomic number Z decreases by 2', 'Mass number decreases by 1, Z increases by 1', 'No change in Z or A', 'A increases by 4, Z increases by 2'], 0, 30),
+      q('c12ph2110', 'During beta-minus (β⁻) decay inside a nucleus, what transformation occurs at the subatomic nucleon level?', ['A neutron converts into a proton, emitting an electron (β⁻ particle) and an electron antineutrino', 'A proton converts into a neutron', 'An alpha particle is emitted', 'Two protons fuse into helium'], 0, 30),
+    ],
+  },
+
+  // 24. Physics 22
+  {
+    id: 'c12-phys-22',
+    title: 'Semiconductor Diodes: Rectification (Half-Wave & Full-Wave Bridge)',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ph2201', 'What is the primary function of a semiconductor diode rectifier circuit in power electronics?', ['To convert alternating current (AC) into pulsating direct current (DC)', 'To convert direct current into high-frequency AC radio waves', 'To amplify weak audio signals', 'To step up AC voltage levels'], 0, 30),
+      q('c12ph2202', 'How does a Half-Wave Rectifier operate using a single diode?', ['Allows only the positive half-cycles of the AC input voltage to pass through to the load resistor while blocking negative half-cycles', 'Passes both positive and negative half-cycles inverted', 'Short-circuits positive cycles completely', 'Converts AC into three-phase power'], 0, 30),
+      q('c12ph2203', 'What is the maximum theoretical rectification efficiency (η) of a single-diode half-wave rectifier?', ['40.6%', '81.2%', '50.0%', '100%'], 0, 30),
+      q('c12ph2204', 'What is the maximum theoretical rectification efficiency (η) of a center-tap or full-wave bridge rectifier?', ['81.2%', '40.6%', '50.0%', '70.7%'], 0, 30),
+      q('c12ph2205', 'How many semiconductor diodes are required in a standard single-phase Full-Wave Bridge Rectifier circuit?', ['4 diodes configured in a bridge arrangement', '2 diodes with a center-tapped transformer', '1 diode', '6 diodes'], 0, 30),
+      q('c12ph2206', 'What is the purpose of connecting a filter capacitor (smoothing capacitor) across the output of a bridge rectifier?', ['To smooth out pulsating DC ripples into a steady direct current voltage', 'To increase AC input frequency', 'To protect diodes from lightning strikes', 'To generate radio frequency interference'], 0, 30),
+      q('c12ph2207', 'What is "ripple factor" (r) in rectifier circuit performance analysis?', ['A measure of the AC ripple content remaining in the rectified DC output voltage (ratio of RMS ripple voltage to DC output voltage)', 'The total power consumed by the transformer', 'The forward resistance of silicon diodes', 'The breakdown voltage rating'], 0, 30),
+      q('c12ph2208', 'What is the Peak Inverse Voltage (PIV) rating required for diodes in a single-phase bridge rectifier with peak secondary AC voltage V_m?', ['V_m', '2 V_m', 'V_m / 2', '4 V_m'], 0, 30),
+      q('c12ph2209', 'Why is a bridge rectifier generally preferred over a center-tap full-wave rectifier in high-voltage power supplies?', ['It does not require an expensive, bulky center-tapped transformer and has double the PIV rating per diode safely', 'It uses zero diodes', 'It produces zero heat', 'It operates without any power source'], 0, 30),
+      q('c12ph2210', 'What is the output ripple frequency of a full-wave bridge rectifier operating on a 50 Hz AC mains input supply?', ['100 Hz (double the input frequency because both half-cycles are utilized)', '50 Hz', '25 Hz', '0 Hz (pure DC)'], 0, 30),
+    ],
+  },
+
+  // 25. Chemistry 21
+  {
+    id: 'c12-chem-21',
+    title: 'Aromatic Amines: Diazotization, Coupling Reactions & Synthetic Utility',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ch2101', 'What chemical reagents are used to convert aniline into a benzene diazonium chloride salt via diazotization?', ['Nitrous acid (HNO₂ generated in situ from NaNO₂ and HCl) at low temperature (0–5°C)', 'Nitric acid and sulfuric acid at 100°C', 'Sodium hydroxide and iodine', 'Zinc dust and acetic acid'], 0, 30),
+      q('c12ch2102', 'Why must the temperature be strictly maintained between 0°C and 5°C during the diazotization of aromatic amines?', ['To prevent the thermal decomposition of unstable diazonium salts into phenol and nitrogen gas', 'To freeze the liquid into ice', 'To prevent crystallization of aniline', 'To accelerate platinum catalysis'], 0, 30),
+      q('c12ch2103', 'What class of colored organic dyes is synthesized when a diazonium salt couples with reactive aromatic compounds like phenol or N,N-dimethylaniline in a coupling reaction?', ['Azo dyes (containing -N=N- linkage)', 'Nitro dyes', 'Phthalein dyes', 'Anthracene pigments'], 0, 30),
+      q('c12ch2104', 'What product is formed when benzene diazonium chloride is treated with copper(I) chloride (CuCl / HCl) in the Sandmeyer reaction?', ['Chlorobenzene', 'Iodobenzene', 'Fluorobenzene', 'Benzonitrile'], 0, 30),
+      q('c12ch2105', 'What product is formed in the Sandmeyer reaction of benzene diazonium chloride with copper(I) cyanide (CuCN / KCN)?', ['Benzonitrile (C₆H₅CN)', 'Chlorobenzene', 'Nitrobenzene', 'Benzenethiol'], 0, 30),
+      q('c12ch2106', 'How can iodobenzene be prepared directly from benzene diazonium chloride without using copper catalysts (Gattermann/Sandmeyer)?', ['By treating the diazonium salt with warm potassium iodide (KI) solution', 'By reaction with iodine gas in sunlight', 'By adding silver iodide', 'By electrolytic reduction'], 0, 30),
+      q('c12ch2107', 'What reaction replaces the diazonium group with a hydrogen atom using hypophosphorous acid (H₃PO₂) or ethanol?', ['De-amination / reduction of diazonium salt (replacement by H)', 'Hofmann degradation', 'Friedel-Crafts alkylation', 'Wurtz coupling'], 0, 30),
+      q('c12ch2108', 'Why are diazonium salts immensely valuable as synthetic intermediates in organic chemistry?', ['They allow introduction of groups (-Cl, -Br, -CN, -I, -F, -OH, -H) into aromatic rings that cannot be introduced directly via direct electrophilic substitution', 'They are stable at room temperature for decades', 'They serve as rocket propellants', 'They dissolve all plastics'], 0, 30),
+      q('c12ch2109', 'What happens when benzene diazonium chloride is treated with fluoroboric acid (HBF₄) followed by thermal decomposition (Schiemann reaction)?', ['Fluorobenzene', 'Chlorobenzene', 'Iodobenzene', 'Phenol'], 0, 30),
+      q('c12ch2110', 'What is formed when a benzene diazonium salt is boiled with water?', ['Phenol (C₆H₅OH)', 'Benzene ring destruction', 'Aniline hydrochloride', 'Benzoic acid'], 0, 30),
+    ],
+  },
+
+  // 26. Chemistry 22
+  {
+    id: 'c12-chem-22',
+    title: 'Enzyme Kinetics: Michaelis-Menten Equation, Vmax & Competitive Inhibition',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ch2201', 'What is the Michaelis-Menten equation describing enzyme-catalyzed reaction velocity v as a function of substrate concentration [S]?', ['v = (V_max [S]) / (K_m + [S])', 'v = K_m / (V_max [S])', 'v = V_max + [S]', 'v = (K_m + [S]) / V_max'], 0, 30),
+      q('c12ch2202', 'What does the Michaelis constant (K_m) represent physically in enzyme kinetics?', ['The substrate concentration at which the reaction velocity is exactly half of its maximum velocity (V_max / 2)', 'The absolute maximum velocity of the enzyme', 'The total enzyme concentration', 'The dissociation rate of products'], 0, 30),
+      q('c12ch2203', 'What does V_max represent in an enzyme-catalyzed reaction?', ['The maximum achievable reaction velocity when all enzyme active sites are fully saturated with substrate', 'The velocity at zero substrate concentration', 'The inhibition constant', 'The turnover number per century'], 0, 30),
+      q('c12ch2204', 'How does a "competitive inhibitor" affect enzyme kinetics (V_max and apparent K_m)?', ['Increases apparent K_m (lowers substrate affinity) while leaving V_max unchanged because high [S] can outcompete the inhibitor', 'Decreases V_max and leaves K_m unchanged', 'Decreases both V_max and K_m', 'Increases V_max significantly'], 0, 30),
+      q('c12ch2205', 'How does a "non-competitive inhibitor" affect enzyme kinetics?', ['Decreases V_max while leaving K_m unchanged (inhibitor binds to allosteric site regardless of substrate binding)', 'Increases apparent K_m and V_max', 'Increases V_max while doubling K_m', 'Has zero effect on enzyme activity'], 0, 30),
+      q('c12ch2206', 'What is the Lineweaver-Burk plot (double-reciprocal plot) constructed by plotting?', ['1/v versus 1/[S]', 'v versus [S]', 'log v versus log[S]', 'v/[S] versus v'], 0, 30),
+      q('c12ch2207', 'On a Lineweaver-Burk plot, what do the y-intercept and x-intercept represent?', ['Y-intercept = 1/V_max; X-intercept = -1/K_m', 'Y-intercept = K_m; X-intercept = V_max', 'Y-intercept = V_max; X-intercept = K_m', 'Y-intercept = 0; X-intercept = ∞'], 0, 30),
+      q('c12ch2208', 'What is the "turnover number" (k_cat) of an enzyme?', ['The maximum number of substrate molecules converted to product per enzyme active site per unit time', 'The total weight of the enzyme protein', 'The temperature coefficient Q₁₀', 'The pH optimum value'], 0, 30),
+      q('c12ch2209', 'What structural nature do enzymes possess that makes them highly specific biological catalysts?', ['Globular protein tertiary structures with specific active sites complementary in shape and charge to their substrates', 'Rigid inorganic metal crystals', 'Linear unbranched DNA strands', 'Simple carbohydrate polymers'], 0, 30),
+      q('c12ch2210', 'How do extreme temperatures and extreme pH values denature enzymes?', ['Disrupt fragile non-covalent forces (hydrogen bonds, ionic salt bridges, hydrophobic interactions) maintaining protein tertiary structure', 'Accelerate catalytic turnover permanently', 'Convert proteins into DNA', 'Increase substrate solubility infinitely'], 0, 30),
+    ],
+  },
+
+  // 7. Biology 21
+  {
+    id: 'c12-bio-21',
+    title: 'Applied Genetics: Pedigree Analysis, Mendelian Disorders & Chromosomal Aberrations',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12bi2101', 'In human pedigree charts, what symbol standardly represents an unaffected female individual?', ['Unfilled (open) circle', 'Filled black circle', 'Unfilled square', 'Filled black square'], 0, 30),
+      q('c12bi2102', 'What symbol standardly represents an affected male individual in a pedigree diagram?', ['Filled (shaded) square', 'Unfilled square', 'Filled circle', 'Diamond shape'], 0, 30),
+      q('c12bi2103', 'What is the inheritance pattern of Phenylketonuria (PKU), Cystic Fibrosis, and Sickle-cell anemia?', ['Autosomal recessive disorders', 'Autosomal dominant disorders', 'X-linked dominant disorders', 'Y-linked disorders'], 0, 30),
+      q('c12bi2104', 'What is the inheritance pattern of Huntington’s disease and Myotonic dystrophy in human pedigrees?', ['Autosomal dominant disorders', 'Autosomal recessive disorders', 'X-linked recessive disorders', 'Mitochondrial maternal disorders'], 0, 30),
+      q('c12bi2105', 'Why do X-linked recessive disorders (e.g., hemophilia, red-green color blindness) affect human males far more frequently than females?', ['Males have only one X chromosome (XY), so a single mutant recessive allele on X expresses the trait without a second normal X to mask it', 'Males have two Y chromosomes', 'Females lack hemoglobin', 'X chromosomes do not replicate in males'], 0, 30),
+      q('c12bi2106', 'What chromosomal genetic aberration causes Down syndrome (Trisomy 21)?', ['Presence of an extra copy of chromosome 21 (trisomy caused by meiotic non-disjunction)', 'Monosomy of X chromosome', 'Deletion on chromosome 5', 'Translocation between chromosome 9 and 22'], 0, 30),
+      q('c12bi2107', 'What is the chromosomal karyotype and phenotypic syndrome associated with Klinefelter syndrome in humans?', ['47, XXY (male phenotype with feminized features and sterility)', '45, XO (Turner syndrome)', '47, XYY', '46, XX'], 0, 30),
+      q('c12bi2108', 'What is the chromosomal makeup and condition of Turner syndrome in human females?', ['45, XO (monosomy of X, resulting in sterile females with short stature)', '47, XXX', '46, XY', '47, XXY'], 0, 30),
+      q('c12bi2109', 'What chromosomal structural deletion causes "Cri-du-chat" syndrome in infants?', ['Deletion of the short arm of chromosome 5 (5p-)', 'Deletion of chromosome 21', 'Duplication of chromosome 18', 'Inversion of chromosome 9'], 0, 30),
+      q('c12bi2110', 'What is "meiotic non-disjunction"?', ['Failure of homologous chromosomes (or sister chromatids) to separate properly during anaphase of meiosis, resulting in aneuploidy (gain or loss of chromosomes)', 'Crossing over during prophase I', 'DNA replication failure in S phase', 'Spindle fiber overproduction'], 0, 30),
+    ],
+  },
+
+  // 8. Biology 22
+  {
+    id: 'c12-bio-22',
+    title: 'Biogeochemical Cycles: Carbon, Nitrogen, Phosphorus & Water Cycles in Biosphere',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12bi2201', 'What is the primary atmospheric reservoir of carbon in the global carbon cycle?', ['Carbon dioxide (CO₂)', 'Methane (CH₄)', 'Carbon monoxide (CO)', 'Calcium carbonate'], 0, 30),
+      q('c12bi2202', 'How do autotrophic green plants and phytoplankton remove carbon dioxide from the atmosphere?', ['Photosynthesis (fixing inorganic CO₂ into organic glucose)', 'Cellular respiration', 'Nitrogen fixation', 'Transpiration'], 0, 30),
+      q('c12bi2203', 'Why is the phosphorus cycle classified as a sedimentary cycle rather than a gaseous cycle?', ['Phosphorus lacks a significant atmospheric phase; its primary reservoirs are rock mineral deposits and ocean sediments', 'Phosphorus exists only as gas in clouds', 'Phosphorus cannot dissolve in water', 'Phosphorus is synthesized by plants'], 0, 30),
+      q('c12bi2204', 'What is the role of nitrogen-fixing bacteria (e.g., Rhizobium, Azotobacter) in the global nitrogen cycle?', ['Convert inert atmospheric nitrogen gas (N₂) into ammonia (NH₃) usable by plants', 'Convert nitrates into nitrogen gas', 'Decompose animal bones into calcium', 'Oxidize carbon into methane'], 0, 30),
+      q('c12bi2205', 'What soil bacterial process converts ammonia (NH₃) into nitrites (NO₂⁻) and subsequently into nitrates (NO₃⁻)?', ['Nitrification', 'Denitrification', 'Ammonification', 'Nitrogen fixation'], 0, 30),
+      q('c12bi2206', 'Which bacterial group completes the nitrogen cycle by returning nitrogen gas (N₂) back into the atmosphere from soil nitrates?', ['Denitrifying bacteria (e.g., Pseudomonas)', 'Nitrifying bacteria', 'Leguminous root symbionts', 'Mycorrhizal fungi'], 0, 30),
+      q('c12bi2207', 'What is "eutrophication" caused by excessive runoff of nitrogen and phosphorus fertilizers into aquatic ecosystems?', ['Nutrient over-enrichment triggering massive algal blooms, subsequent oxygen depletion (hypoxia), and fish kills', 'Freezing of lake surfaces in winter', 'Increase of crystal-clear drinking water', 'Growth of deep-sea coral reefs'], 0, 30),
+      q('c12bi2208', 'What is the main driving engine powering the global water (hydrological) cycle?', ['Solar radiation heat energy driving evaporation and transpiration', 'Earth’s magnetic field', 'Lunar gravitational tides', 'Geothermal mantle heat'], 0, 30),
+      q('c12bi2209', 'How do fossil fuel combustion and deforestation disrupt the natural carbon cycle?', ['Release massive quantities of stored geological carbon into the atmosphere as CO₂ faster than natural sinks can absorb it', 'Increase atmospheric oxygen levels infinitely', 'Convert carbon into solid diamonds', 'Purify ocean water'], 0, 30),
+      q('c12bi2210', 'Why is phosphorus an absolutely irreplaceable, essential macronutrient for all living organisms?', ['Critical constituent of nucleic acids (DNA and RNA), ATP energy currency, and phospholipid cell membranes', 'Used only for plant flower coloration', 'Acts as a hormone in animals', 'Provides skeletal elasticity'], 0, 30),
+    ],
+  },
+
+  // 9. English 21
+  {
+    id: 'c12-eng-21',
+    title: 'Postmodern Literature: Metafiction, Intertextuality & Temporal Distortion',
+    grade: 12,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c12en2101', 'What is "metafiction" in postmodern literary narrative?', ['Fiction that self-consciously draws attention to its own artificial status as a literary construct or book', 'Fiction based strictly on historical archives', 'Non-fiction journalism reporting real events', 'Poetry written without rhyme'], 0, 30),
+      q('c12en2102', 'What does the literary term "intertextuality" denote (coined by Julia Kristeva)?', ['The shaping of a text’s meaning by other texts through allusion, quotation, parody, or pastiche', 'The physical binding of book pages together', 'Reading books aloud in libraries', 'Translating books into foreign languages'], 0, 30),
+      q('c12en2103', 'What postmodern narrative technique involves scrambling chronological time, using nonlinear flashbacks, flashforwards, and fragmented temporal sequences?', ['Temporal distortion (fragmentation / nonlinear time)', 'Strict chronological linear plotting', 'Epistolary diary framing', 'Real-time dramatic unity'], 0, 30),
+      q('c12en2104', 'Which postmodern American author wrote *Slaughterhouse-Five*, utilizing nonlinear temporal distortion and metafictional framing to depict the firebombing of Dresden?', ['Kurt Vonnegut', 'Thomas Pynchon', 'Don DeLillo', 'John Barth'], 0, 30),
+      q('c12en2105', 'Which postmodern novel by Gabriel García Márquez blends magical realism, cyclic history, and fantastical events in the fictional town of Macondo?', ['One Hundred Years of Solitude', 'Love in the Time of Cholera', 'The House of the Spirits', 'The Labyrinth of Solitude'], 0, 30),
+      q('c12en2106', 'What is "magical realism" as a literary mode in postmodern fiction?', ['The incorporation of fantastical, magical, or miraculous elements into an otherwise realistic, matter-of-fact depiction of everyday life', 'Fairy tales set in medieval castles', 'Science fiction set on distant spaceships', 'Strictly factual newspaper journalism'], 0, 30),
+      q('c12en2107', 'Which postmodern novel by Salman Rushdie employs magical realism, postcolonial identity, and intertextual mythic framing following a miraculous survival from an exploded airliner?', ['Midnight’s Children (or The Satanic Verses)', 'The Moor’s Last Sigh', 'Shalimar the Clown', 'Grimus'], 0, 30),
+      q('c12en2108', 'What is "pastiche" in postmodern art and literature?', ['The imitation or stitching together of multiple artistic styles, genres, or past works as an homage or stylistic collage', 'A serious scholarly critique', 'An anonymous plagiarism', 'A strict translation'], 0, 30),
+      q('c12en2109', 'Why do postmodern authors frequently utilize unreliable narrators and fragmented plots?', ['To reflect a skeptical worldview questioning absolute truths, grand meta-narratives, and objective reality', 'To make books easier to read for children', 'To reduce publishing printing costs', 'To comply with 19th-century censorship laws'], 0, 30),
+      q('c12en2110', 'Which postmodern novel by Italian author Italo Calvino begins with the reader sitting in a room opening a new book titled *If on a winter’s night a traveler*?', ['If on a winter’s night a traveler', 'Invisible Cities', 'The Baron in the Trees', 'Cosmicomics'], 0, 30),
+    ],
+  },
+
+  // 10. English 22
+  {
+    id: 'c12-eng-22',
+    title: 'Sociolinguistics: Dialects, Sociolects, Code-Switching & Language Planning',
+    grade: 12,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c12en2201', 'What is the central focus of sociolinguistic research?', ['The study of how language interacts with society, culture, social class, gender, geography, and situational context', 'The internal syntactic structure of ancient Latin grammar', 'The acoustic physics of vocal cord vibration', 'The translation of computer code'], 0, 30),
+      q('c12en2202', 'What is the distinction between a "regional dialect" and a "sociolect"?', ['A regional dialect varies based on geographic location; a sociolect varies based on social group, class, age, or occupation', 'A dialect is spoken; a sociolect is written', 'A dialect has bad grammar; sociolects are official', 'There is zero difference'], 0, 30),
+      q('c12en2203', 'What is "code-switching" in bilingual and multilingual speech communities?', ['The alternating use of two or more languages or dialects within the same conversation or utterance', 'Translating books from English to French', 'Switching off microphones during debates', 'Learning a new foreign language in school'], 0, 30),
+      q('c12en2204', 'What is a "pidgin" language?', ['A simplified contact language developed as a makeshift means of communication between people who share no common native language', 'A fully developed national mother tongue', 'An ancient literary dialect of poetry', 'A computer programming language'], 0, 30),
+      q('c12en2205', 'How does a "creole" language evolve from a pidgin?', ['When a pidgin becomes the native, mother-tongue language of a new generation of speakers, acquiring expanded vocabulary and complex grammar', 'When a language is forgotten by adults', 'When two dialects merge into a dictionary', 'When a government bans foreign words'], 0, 30),
+      q('c12en2206', 'What is "linguistic imperialism" (or linguistic hegemony)?', ['The dominance of one language over others, often resulting from colonial power and marginalizing indigenous languages', 'Learning foreign languages for travel', 'Creating artificial international languages', 'Translating ancient texts'], 0, 30),
+      q('c12en2207', 'What is "language planning" and "corpus planning" in government policy?', ['Deliberate government intervention to guide language use, coin new terminology, standardize writing systems, or select official national languages', 'Teaching children how to spell correctly', 'Writing poetry in journals', 'Translating movies into subtitles'], 0, 30),
+      q('c12en2208', 'What is "diglossia" in sociolinguistics (coined by Charles Ferguson)?', ['A situation where two distinct varieties of a language exist side by side in a community—a high variety (formal) and a low variety (colloquial)', 'Speaking two different foreign languages fluently', 'An optical speech impediment', 'Bilingual dictionary publishing'], 0, 30),
+      q('c12en2209', 'What is an "idiolect"?', ['The unique, individual speech habit, vocabulary, and pronunciation style characteristic of a single specific person', 'A language spoken by an entire nation', 'An extinct tribal tongue', 'A computer encryption key'], 0, 30),
+      q('c12en2210', 'Why do sociolinguists reject the notion of "linguistic deficiency" among non-standard dialects?', ['All natural human dialects possess complete, systematic, and logical grammatical rules capable of expressing complex thoughts and emotions', 'Non-standard dialects are always superior', 'Grammar rules do not exist in spoken language', 'Schools forbid teaching standard English'], 0, 30),
+    ],
+  },
+
+  // 11. Computer Science 21
+  {
+    id: 'c12-cs-21',
+    title: 'Dynamic Programming: Memoization, Fibonacci Optimization & Knapsack Problem',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12cs2101', 'What two core properties must a computational problem exhibit for Dynamic Programming (DP) to be applicable and efficient?', ['Optimal substructure and Overlapping subproblems', 'Greedy choice property and Randomized pivoting', 'Linear time complexity and Zero memory', 'Single-threaded execution and Binary inputs'], 0, 30),
+      q('c12cs2102', 'What is the distinction between "Memoization" (top-down DP) and "Tabulation" (bottom-up DP)?', ['Memoization solves recursively while caching results in a lookup table; tabulation builds solutions iteratively from base cases upward in a table', 'Memoization is used only in hardware; tabulation in software', 'Tabulation uses exponential memory', 'There is zero algorithmic difference'], 0, 30),
+      q('c12cs2103', 'What is the time complexity of calculating the n-th Fibonacci number using naive recursive branching without memoization?', ['O(2ⁿ) exponential time', 'O(n) linear time', 'O(n log n)', 'O(1) constant time'], 0, 30),
+      q('c12cs2104', 'What is the time complexity of calculating the n-th Fibonacci number using Dynamic Programming (memoization or tabulation)?', ['O(n) linear time (with O(1) space optimization)', 'O(n²)', 'O(2ⁿ)', 'O(log n)'], 0, 30),
+      q('c12cs2105', 'What is the 0/1 Knapsack Problem in computer science?', ['Given items with weights and values, find the subset of items that maximizes total value without exceeding a maximum weight capacity, where each item can be taken or left (0 or 1)', 'Sorting an array of numbers', 'Finding the shortest path in a graph', 'Compressing files with Huffman trees'], 0, 30),
+      q('c12cs2106', 'What is the time complexity of solving the 0/1 Knapsack Problem using standard 2D table Dynamic Programming with n items and capacity W?', ['O(n W) pseudo-polynomial time', 'O(2ⁿ) exponential time', 'O(n log n)', 'O(W²)'], 0, 30),
+      q('c12cs2107', 'How does the Fractional Knapsack Problem differ from the 0/1 Knapsack Problem regarding algorithmic strategy?', ['Fractional knapsack can be solved optimally in O(n log n) using a Greedy Algorithm by taking items sorted by value-to-weight ratio', 'Fractional knapsack requires exponential brute force', 'Fractional knapsack cannot be solved', 'Fractional knapsack uses divide-and-conquer'], 0, 30),
+      q('c12cs2108', 'What is the "Longest Common Subsequence" (LCS) problem solved efficiently via 2D table Dynamic Programming?', ['Finding the longest subsequence present in two sequences in the same relative order (not necessarily contiguous)', 'Finding the shortest path in a weighted graph', 'Sorting strings alphabetically', 'Finding duplicate numbers in an array'], 0, 30),
+      q('c12cs2109', 'What is Bellman-Ford algorithm used for in graph theory, and how does it relate to DP?', ['Calculates shortest paths from a single source vertex to all other vertices in a weighted graph, allowing negative edge weights by building solutions across edge relaxation steps', 'Finds minimum spanning trees using greedy choices', 'Sorts vertices topologically', 'Traverses graphs breadth-first'], 0, 30),
+      q('c12cs2110', 'Why is a "Greedy Algorithm" generally unable to solve the 0/1 Knapsack Problem optimally?', ['Greedy choice based on value density can leave empty capacity that yields a suboptimal total value compared to dynamic programming exploration', 'Greedy algorithms run too slowly', 'Greedy algorithms require negative numbers', 'Greedy algorithms use too much RAM'], 0, 30),
+    ],
+  },
+
+  // 12. Computer Science 22
+  {
+    id: 'c12-cs-22',
+    title: 'Object-Oriented Design Patterns: Singleton, Factory & Observer Principles',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12cs2201', 'What is an "Object-Oriented Design Pattern"?', ['A reusable, proven best-practice solution to a commonly occurring software architecture design problem within a given context', 'A compiler error debugging tool', 'A specific programming language syntax like Python or Java', 'A database normalization rule'], 0, 30),
+      q('c12cs2202', 'What is the primary architectural purpose of the Singleton Design Pattern?', ['Ensures a class has only one single instance throughout the application lifecycle and provides a global point of access to it', 'Allows creating millions of identical objects', 'Splits a class into 50 subclasses', 'Deletes objects automatically to save RAM'], 0, 30),
+      q('c12cs2203', 'How is a Singleton class typically implemented in programming languages like Java or C++?', ['A private constructor, a private static instance variable, and a public static getter method controlling instantiation', 'A public constructor callable by anyone', 'Extending the main operating system kernel', 'Using global variables exclusively'], 0, 30),
+      q('c12cs2204', 'What problem does the Factory Method (Creational) Design Pattern solve?', ['Provides an interface for creating objects in a superclass, but allows subclasses or factory methods to alter the type of instantiated objects without coupling client code to concrete classes', 'Forces all objects to be singletons', 'Deletes objects from memory', 'Sorts arrays of objects'], 0, 30),
+      q('c12cs2205', 'What is the Observer (Behavioral) Design Pattern used for?', ['Defines a one-to-many dependency between objects so that when one object (subject) changes state, all its dependents (observers) are notified and updated automatically', 'Encrypts network packets between servers', 'Sorts database tables alphabetically', 'Manages CPU thread scheduling'], 0, 30),
+      q('c12cs2206', 'Which real-world software architecture is a classic application of the Observer pattern?', ['GUI event handling (listeners/callbacks reacting to button clicks or data store updates)', 'Hard drive disk formatting', 'Compiling C++ source code', 'Calculating mathematical square roots'], 0, 30),
+      q('c12cs2207', 'What is the Strategy (Behavioral) Design Pattern?', ['Enables selecting an algorithm’s behavior at runtime by encapsulating interchangeable algorithms inside separate classes implementing a common interface', 'Forces all algorithms to execute simultaneously', 'Hardcodes conditional if-else statements inside a monolith', 'Encrypts storage passwords'], 0, 30),
+      q('c12cs2208', 'What is the Decorator (Structural) Design Pattern?', ['Allows adding new behaviors or responsibilities to individual objects dynamically without affecting the behavior of other objects from the same class', 'Deletes methods from a class', 'Changes private variables into public constants', 'Converts classes into database tables'], 0, 30),
+      q('c12cs2209', 'According to the SOLID principles of object-oriented design, what does the "S" (Single Responsibility Principle) state?', ['A class should have one, and only one, reason to change (it should have only a single well-defined job)', 'A class should have twenty different responsibilities', 'Software should be written in a single day', 'Classes must be singletons'], 0, 30),
+      q('c12cs2210', 'According to SOLID principles, what does the "D" (Dependency Inversion Principle) mandate?', ['Depend upon abstractions, do not depend upon concrete implementations', 'Depend directly on hardware memory addresses', 'Invert all database primary keys', 'Make all classes private'], 0, 30),
+    ],
+  },
+
+  // 13. Economics 21
+  {
+    id: 'c12-econ-21',
+    title: 'International Trade Theory: Heckscher-Ohlin Model & Factor Abundance',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12ec2101', 'How does the Heckscher-Ohlin (H-O) Theorem explain the pattern of international trade between nations?', ['A country exports goods that intensively use its relatively abundant factor of production (labor or capital) and imports goods that use its scarce factor', 'Trade is determined solely by maritime shipping costs', 'All nations export identical goods in equal quantities', 'Trade depends exclusively on national currency color'], 0, 30),
+      q('c12ec2102', 'What is "factor abundance" in the Heckscher-Ohlin model?', ['A country having a higher ratio of a particular factor of production (e.g., capital-to-labor or land-to-labor) compared to its trading partners', 'Having the largest population in the world', 'Owning all gold mines on Earth', 'Having zero public debt'], 0, 30),
+      q('c12ec2103', 'What is the "Leontief Paradox" that stunned trade economists in 1953?', ['Wassily Leontief discovered that the United States (the world’s most capital-abundant nation) exported labor-intensive goods and imported capital-intensive goods, contradicting the H-O theorem', 'US trade volume equaled zero', 'Capital was cheaper in developing nations', 'Labor abundance caused inflation'], 0, 30),
+      q('c12ec2104', 'What is the Factor-Price Equalization Theorem (Stolper-Samuelson corollary of H-O)?', ['Free international trade equalizes the relative and absolute returns to homogeneous factors of production (wages and rental rates of capital) across trading nations', 'All global workers earn the exact same salary instantly', 'Prices of manufactured goods drop to zero', 'Exchange rates become permanently fixed'], 0, 30),
+      q('c12ec2105', 'What is the Rybczynski Theorem in international trade theory?', ['At constant relative commodity prices, an increase in the endowment of one factor of production leads to a magnified expansion in the output of the industry intensive in that factor, and a contraction in the other industry', 'Tariffs increase consumer surplus', 'Capital flows away from high-wage nations', 'Population growth eliminates trade'], 0, 30),
+      q('c12ec2106', 'How does the classical Ricardian model of comparative advantage differ from the Heckscher-Ohlin model?', ['Ricardian model assumes labor is the sole factor of production and trade is driven by technological productivity differences; H-O uses multiple factors and identical technology', 'Ricardian model ignores international shipping', 'Ricardian model applies only to services', 'H-O model bans tariffs'], 0, 30),
+      q('c12ec2107', 'What is "Intra-industry trade" (e.g., countries trading similar manufactured goods like cars or electronics with each other)?', ['Trade of products within the same industry category between nations, explained by economies of scale and product differentiation rather than factor endowments', 'Trading agricultural grain for oil', 'Barter trade between villages', 'Illegal smuggling across borders'], 0, 30),
+      q('c12ec2108', 'What does the "Stolper-Samuelson Theorem" predict regarding the income distribution effects of imposing a tariff?', ['A tariff raises the real return to the scarce factor of production and lowers the real return to the abundant factor', 'Everyone benefits equally from tariffs', 'Tariffs reduce government revenue', 'Tariffs increase national wages'], 0, 30),
+      q('c12ec2109', 'What is "immiserizing growth" (as formulated by Jagdish Bhagwati)?', ['Economic growth in an exporting country (driven by export expansion) can worsen its terms of trade so severely that the country is worse off overall than before growth', 'Growth always reduces poverty', 'Export growth doubles national income', 'Trade deficits create wealth'], 0, 30),
+      q('c12ec2110', 'What is "intra-firm trade"?', ['International trade transactions conducted between parent multinational corporations and their foreign affiliates or subsidiaries', 'Trade between rival retail stores', 'Street market vendor exchanges', 'Central bank bond auctions'], 0, 30),
+    ],
+  },
+
+  // 14. Economics 22
+  {
+    id: 'c12-econ-22',
+    title: 'Behavioral Macroeconomics: Bounded Rationality & Consumer Confidence',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12ec2201', 'What is "Bounded Rationality" introduced by Herbert Simon in behavioral economics?', ['Decision-makers have limited cognitive capacity, information, and time, so they use heuristics (rules of thumb) rather than achieving complete economic optimization', 'Consumers always calculate infinite mathematical probabilities instantly', 'Markets are perfectly efficient 100% of the time', 'Humans possess zero reasoning ability'], 0, 30),
+      q('c12ec2202', 'How does Behavioral Economics challenge the traditional neoclassical assumption of *Homo economicus* (rational economic man)?', ['Shows that human economic decisions are systematically influenced by cognitive biases, emotions, framing effects, and social preferences rather than pure cold calculation', 'Proves that money has no value', 'Demonstrates that supply equals demand always', 'Claims people never buy groceries'], 0, 30),
+      q('c12ec2203', 'What is "Prospect Theory" developed by Daniel Kahneman and Amos Tversky?', ['A behavioral model showing that people evaluate gains and losses differently, exhibiting "loss aversion" (losses hurt significantly more than equivalent gains feel good)', 'A theory of stock market bubbles', 'A model of central bank interest rate setting', 'A method of calculating GDP'], 0, 30),
+      q('c12ec2204', 'What is "Loss Aversion" in behavioral finance and macroeconomics?', ['The psychological asymmetry where the pain of losing $100 is roughly twice as intense as the pleasure of winning $100', 'Investing all savings in lottery tickets', 'Forgetting bank account passwords', 'Refusing to pay income taxes'], 0, 30),
+      q('c12ec2205', 'What is the economic role of "Consumer Confidence Indices" in forecasting macroeconomic activity?', ['Surveys measuring public optimism or pessimism about future economic conditions, which strongly predict discretionary household spending and savings', 'Measures physical gold reserves in vaults', 'Tracks the melting of polar ice caps', 'Counts number of registered cars'], 0, 30),
+      q('c12ec2206', 'What is "Mental Accounting" in behavioral consumer theory?', ['The tendency for people to categorize and treat money differently depending on where it came from or what it is intended for (e.g., bonus vs salary)', 'Keeping double-entry corporate balance sheets', 'Calculating personal income tax returns', 'Using a pocket calculator for shopping'], 0, 30),
+      q('c12ec2207', 'What is the "Endowment Effect"?', ['A cognitive bias where people ascribe higher value to objects simply because they own them compared to what they would pay to acquire them', 'Selling items below wholesale cost', 'Donating money to charity', 'Renting apartments in cities'], 0, 30),
+      q('c12ec2208', 'What is "Herding Behavior" in financial markets and macroeconomic panics?', ['Individuals mimic the financial actions of a larger crowd or group, leading to asset bubbles and sudden market crashes', 'Farmers moving cattle across plains', 'Central banks buying gold', 'Consumers boycotting luxury brands'], 0, 30),
+      q('c12ec2209', 'What is "Nudge Theory" pioneered by Richard Thaler and Cass Sunstein in public policy?', ['Designing choice architecture that alters people’s behavior in a predictable way without forbidding any options or significantly changing economic incentives', 'Imposing 90% criminal fines for bad saving habits', 'Banning junk food by military force', 'Abolishing paper currency'], 0, 30),
+      q('c12ec2210', 'How do "animal spirits" (a term popularized by J.M. Keynes) drive macroeconomic investment cycles?', ['Spontaneous waves of optimism or pessimism among business leaders and investors that drive capital investment and economic fluctuations independently of rational calculation', 'Spiritual meditation by central bankers', 'Energy drinks consumed in corporate offices', 'Animal export trade tariffs'], 0, 30),
+    ],
+  },
+
+  // 15. History 21
+  {
+    id: 'c12-hist-21',
+    title: 'Post-Cold War Global Order: Unipolarity, Regional Conflicts & Global Terrorism',
+    grade: 12,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c12hi2101', 'What monumental geopolitical event in December 1991 marked the formal dissolution of the Soviet Union and ended the bipolar Cold War era?', ['Collapse and dissolution of the USSR', 'Fall of the Berlin Wall in 1989', 'Reunification of Germany', 'Signing of the Maastricht Treaty'], 0, 30),
+      q('c12hi2102', 'What term did political scientists use to describe the global distribution of power in the immediate post-Cold War decade where the United States stood as the sole military superpower?', ['Unipolarity (unipolar moment)', 'Multipolarity', 'Bipolar equilibrium', 'Anarchic stalemate'], 0, 30),
+      q('c12hi2103', 'What thesis did political scientist Francis Fukuyama propose in his 1992 book *The End of History and the Last Man*?', ['The global triumph of Western liberal democracy marked the endpoint of humanity’s ideological evolution and the final form of human government', 'History books would no longer be published', 'Monarchies would return globally', 'Communism would conquer the world'], 0, 30),
+      q('c12hi2104', 'What counter-thesis did political scientist Samuel P. Huntington propose in *The Clash of Civilizations* (1993)?', ['Future global conflicts would not occur between nations or ideologies, but along cultural and civilizational fault lines (e.g., Western, Islamic, Sinic)', 'All nations would merge into a single culture', 'Economics would replace culture entirely', 'Wars would cease completely'], 0, 30),
+      q('c12hi2105', 'Which devastating international terrorist attacks on September 11, 2001, triggered the US-led "War on Terror" and transformed global security architecture?', ['Al-Qaeda attacks on the World Trade Center and Pentagon', 'Embassy bombings in East Africa', 'London underground bombings', 'Madrid train bombings'], 0, 30),
+      q('c12hi2106', 'What was the official designation of the US-led military coalition invasion of Iraq launched in March 2003 under the pretext of eliminating weapons of mass destruction?', ['Operation Iraqi Freedom (Iraq War)', 'Operation Desert Storm', 'Operation Enduring Freedom', 'Operation Restore Hope'], 0, 30),
+      q('c12hi2107', 'What wave of pro-democracy protests, uprisings, and civil wars across the Middle East and North Africa began in late 2010 in Tunisia?', ['Arab Spring', 'Green Revolution', 'Velvet Revolution', 'Rose Revolution'], 0, 30),
+      q('c12hi2108', 'What major geopolitical shift characterized the transition from the 1990s unipolar moment toward the 21st century?', ['Emergence of multipolarity with the rise of economic powers like China, India, and resurgent Russia', 'Return of the Soviet Union', 'Global disarmament of all nuclear weapons', 'Dissolution of the United Nations'], 0, 30),
+      q('c12hi2109', 'What is "globalization" in the post-Cold War era characterized by?', ['Rapid integration and interdependence of national economies, cultures, technologies, and communications across international borders', 'Complete isolation of national economies', 'Banning international air travel', 'Abolishing global currency exchange'], 0, 30),
+      q('c12hi2110', 'What is "asymmetric warfare" that dominated post-Cold War military conflicts and counter-insurgencies?', ['Warfare between belligerents whose military power, tactics, or resources differ drastically (e.g., state military forces vs non-state insurgent guerrilla networks)', 'Traditional naval battles between identical battleship fleets', 'Formal declarations of war between superpowers', 'Chess tournaments between diplomats'], 0, 30),
+    ],
+  },
+
+  // 16. History 22
+  {
+    id: 'c12-hist-22',
+    title: 'International Human Rights Framework: UDHR, ICCPR & ICESCR Covenants',
+    grade: 12,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c12hi2201', 'When was the Universal Declaration of Human Rights (UDHR) formally adopted by the United Nations General Assembly?', ['December 10, 1948 (Resolution 217 A)', 'October 24, 1945', 'June 26, 1945', 'November 11, 1918'], 0, 30),
+      q('c12hi2202', 'Who played the pivotal role as chair of the UN Commission on Human Rights in drafting the Universal Declaration of Human Rights?', ['Eleanor Roosevelt', 'Dag Hammarskjöld', 'René Cassin', 'Charles Malik'], 0, 30),
+      q('c12hi2203', 'What is the legal distinction between the UDHR and subsequent human rights treaties like the ICCPR and ICESCR?', ['UDHR is a foundational declaration setting common standards (morally binding); the ICCPR and ICESCR are binding international human rights treaties', 'UDHR applies only to Europe; treaties apply globally', 'UDHR carries prison sentences; treaties do not', 'There is zero difference'], 0, 30),
+      q('c12hi2204', 'What rights are primarily protected under the International Covenant on Civil and Political Rights (ICCPR)?', ['First-generation civil and political rights (right to life, freedom of speech, fair trial, prohibition of torture, voting rights)', 'Second-generation economic and social rights', 'Third-generation environmental rights', 'Corporate copyright patents'], 0, 30),
+      q('c12hi2205', 'What rights are primarily protected under the International Covenant on Economic, Social and Cultural Rights (ICESCR)?', ['Second-generation economic, social, and cultural rights (right to work, education, health, adequate standard of living, social security)', 'Political voting rights and trial procedures', 'Military defense treaties', 'Maritime navigation rights'], 0, 30),
+      q('c12hi2206', 'What treaty body monitors state compliance with the International Covenant on Civil and Political Rights (ICCPR)?', ['UN Human Rights Committee', 'International Court of Justice', 'Security Council', 'UNESCO General Conference'], 0, 30),
+      q('c12hi2207', 'What landmark 1948 international convention criminalized and defined the intentional destruction of national, ethnic, racial, or religious groups?', ['Convention on the Prevention and Punishment of the Crime of Genocide', 'Geneva Convention relative to Prisoners of War', 'Vienna Convention on Diplomatic Relations', 'Universal Copyright Convention'], 0, 30),
+      q('c12hi2208', 'What do the Geneva Conventions of 1949 primarily govern in international law?', ['International humanitarian law protecting victims of armed conflict (wounded soldiers, prisoners of war, and civilian populations)', 'International maritime shipping lanes', 'Global commercial patent laws', 'Diplomatic embassy immunity'], 0, 30),
+      q('c12hi2209', 'What is the principle of "universality" in human rights philosophy?', ['Human rights belong inherently to all human beings regardless of nationality, race, gender, religion, or cultural background', 'Rights are granted solely by national constitutions', 'Only democratic governments possess human rights', 'Rights expire at age 65'], 0, 30),
+      q('c12hi2210', 'What is the role of the UN Human Rights Council (UNHRC) based in Geneva?', ['An intergovernmental body within the UN system responsible for strengthening promotion and protection of human rights around the globe and addressing human rights violations', 'An international criminal prison for warlords', 'A court that sentences individual criminals', 'A financial bank for poor nations'], 0, 30),
+    ],
+  },
+
+  // 17. Geography 21
+  {
+    id: 'c12-geo-21',
+    title: 'Fluvial Geomorphology: Stream Gradient, Base Level & Stream Capture',
+    grade: 12,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c12ge2101', 'What is "base level" in fluvial geomorphology?', ['The lowest level to which a river stream can erode its valley (ultimate base level is sea level)', 'The highest mountain peak of a watershed', 'The width of a river channel', 'The velocity of river rapids'], 0, 30),
+      q('c12ge2102', 'What happens to a river’s longitudinal profile and grading when an artificial dam is constructed across its channel?', ['Creates a local base level behind the dam, forcing sediment to drop out in the reservoir and causing downstream channel erosion (incision)', 'Increases downstream water flow infinitely', 'Causes the river to flow backward uphill', 'Eliminates all evaporation'], 0, 30),
+      q('c12ge2103', 'What is "stream capture" (river piracy)?', ['A natural geomorphic process where the headward erosion of a more aggressive, steeper stream breaches a watershed divide and diverts the headwaters of an adjacent, sluggish stream into its own channel', 'The illegal damming of a river by citizens', 'The evaporation of a river in summer', 'A flood submerging a coastal city'], 0, 30),
+      q('c12ge2104', 'What is an "incised meander" (entrenched meander)?', ['A meandering river loop carved deeply into bedrock canyons because tectonic uplift or drop in base level caused the river to renew vertical downcutting', 'A flat river delta in the ocean', 'A straight artificial drainage canal', 'A dried desert river bed'], 0, 30),
+      q('c12ge2105', 'What is a "graded stream"?', ['A stream in dynamic equilibrium where slope gradient, discharge, channel geometry, and sediment load are balanced so neither major erosion nor deposition occurs', 'A river with artificial concrete banks', 'A river flowing at the speed of sound', 'A completely frozen glacier'], 0, 30),
+      q('c12ge2106', 'What is "headward erosion"?', ['Erosion that occurs at the origin/source of a stream channel, lengthening the valley upslope away from its mouth', 'Erosion occurring only at river mouths into oceans', 'Downward scouring of river beds', 'Lateral bank collapsing on curves'], 0, 30),
+      q('c12ge2107', 'What is an "alluvial terrace"?', ['Step-like bench surfaces flanking a river valley, representing remnants of former floodplain levels abandoned due to renewed downcutting', 'A concrete bridge over rapids', 'A swampy river delta island', 'A sand dune in a desert'], 0, 30),
+      q('c12ge2108', 'What is "stream competence" versus "stream capacity"?', ['Competence refers to the maximum size (diameter) of particles a stream can transport; capacity refers to the total maximum load of sediment weight a stream can carry', 'Competence is speed; capacity is water temperature', 'Competence is depth; capacity is width', 'There is zero difference'], 0, 30),
+      q('c12ge2109', 'How does stream velocity and turbulence affect particle transport competence along the bed?', ['Competence increases dramatically with flow velocity (proportional to velocity to the 6th power in Hjulström curves)', 'Competence decreases as velocity rises', 'Velocity has no effect on particle size', 'Only water temperature matters'], 0, 30),
+      q('c12ge2110', 'What is a "water gap" or "wind gap" in mountain ranges crossed by rivers?', ['A water gap is a pass through a mountain ridge carved by a river; a wind gap is an abandoned water gap left dry due to stream capture', 'A tunnel drilled for railway trains', 'A volcanic crater lake', 'A coastal marine fjord'], 0, 30),
+    ],
+  },
+
+  // 18. Geography 22
+  {
+    id: 'c12-geo-22',
+    title: 'Biomes & Biodiversity Hotspots: Conservation Priorities & Ecological Corridors',
+    grade: 12,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c12ge2201', 'What is a "biodiversity hotspot" as defined by conservation scientist Norman Myers?', ['A biogeographic region characterized by exceptional levels of plant endemism (at least 1,500 endemic vascular plants) and severe habitat loss (at least 70% primary vegetation destroyed)', 'Any desert with cactus plants', 'A volcanic thermal hot spring', 'An urban city center with high human population'], 0, 30),
+      q('c12ge2202', 'Approximately how many official global biodiversity hotspots are recognized worldwide today?', ['36 hotspots', '5 hotspots', '100 hotspots', '10 hotspots'], 0, 30),
+      q('c12ge2203', 'What is an "endemic species"?', ['A species native and restricted exclusively to a specific, defined geographic location or habitat (found nowhere else on Earth)', 'A species found on every continent', 'An invasive weed species', 'A domesticated farm animal'], 0, 30),
+      q('c12ge2204', 'What is an "ecological corridor" (wildlife corridor)?', ['A strip of natural habitat connecting wildlife populations separated by human-built infrastructure, agriculture, or urban development to combat habitat fragmentation', 'A highway tunnel for cars', 'A shipping canal for cargo ships', 'An electrical power transmission grid'], 0, 30),
+      q('c12ge2205', 'What is "habitat fragmentation"?', ['The process by which continuous, large blocks of natural habitat are broken up into smaller, isolated patches surrounded by human-altered landscapes', 'The natural growth of forests', 'Volcanic island splitting', 'Ocean current circulation'], 0, 30),
+      q('c12ge2206', 'What is the primary ecological consequence of habitat fragmentation on native species populations?', ['Reduced population sizes, genetic isolation (inbreeding depression), edge effects, and increased extinction vulnerability', 'Increased genetic diversity and health', 'Expansion of territorial ranges', 'Zero impact on wildlife'], 0, 30),
+      q('c12ge2207', 'What is a "biome"?', ['A major global biotic community characterized by distinct plant and animal adaptations shaped by regional climate (temperature and precipitation)', 'A single microscopic pond cell', 'An underground cave system', 'A county-level park'], 0, 30),
+      q('c12ge2208', 'Which terrestrial biome exhibits the highest terrestrial biodiversity, high primary productivity, and intense nutrient recycling?', ['Tropical Rainforest', 'Boreal Taiga forest', 'Tundra', 'Temperate grassland steppe'], 0, 30),
+      q('c12ge2209', 'What is "in-situ conservation" versus "ex-situ conservation"?', ['In-situ protects species within their natural habitats (national parks, reserves); ex-situ protects species outside natural habitats (zoos, botanical gardens, seed banks)', 'In-situ is in labs; ex-situ is in oceans', 'In-situ is illegal; ex-situ is mandatory', 'There is zero difference'], 0, 30),
+      q('c12ge2210', 'What is the "Svalbard Global Seed Vault" located in Norway’s Arctic archipelago?', ['A secure underground seed bank preserving duplicates of world crop seed varieties from catastrophic global disasters', 'A military nuclear missile silo', 'A commercial grain export warehouse', 'An underwater submarine base'], 0, 30),
+    ],
+  },
+
+  // 19. Islamic Studies 21
+  {
+    id: 'c12-isl-21',
+    title: 'Islamic Legal Maxims (Qawaid Fiqhiyyah): Custom, Hardship & Certainty',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12is2101', 'What are *Qawaid Fiqhiyyah* (Islamic Legal Maxims) in Islamic jurisprudence (*Usul al-Fiqh*)?', ['Abstract legal principles derived from detailed rulings of Fiqh that summarize broad overarching legal objectives and guide jurists', 'Detailed stories of the prophets', 'Quranic verses of inheritance', 'Arabic grammar conjugation rules'], 0, 30),
+      q('c12is2102', 'What is the foundational legal maxim: "Al-Umur bi-Maqasidiha" (Matters are judged by their intentions/purposes)?', ['Actions and contracts are evaluated based on the underlying intent of the actor (derived from Hadith "Actions are judged by intentions")', 'Intentions do not matter in law', 'Only written contracts count in court', 'Words are always literal'], 0, 30),
+      q('c12is2103', 'What is the legal maxim regarding certainty and doubt: "Al-Yaqeen la yazulu bi-al-Shakk" (Certainty is not removed by doubt)?', ['An established, certain legal state or fact cannot be overturned by mere subsequent doubt or suspicion', 'Doubt always overrides certainty', 'Uncertainty is illegal', 'Guilt is presumed until proven'], 0, 30),
+      q('c12is2104', 'What does the maxim "Al-Masyaqqah tajlibu al-Taysir" (Hardship brings ease/facilitation) establish in Islamic law?', ['When strict observance of a rule causes severe hardship or distress, Islamic law provides legitimate dispensations, concessions (*Rukhsah*), and flexibility', 'Hardship is required for all worship', 'Law becomes void during winter', 'Travelers must fast regardless of illness'], 0, 30),
+      q('c12is2105', 'What does the legal maxim "Al-Darar yuza" (Harm must be eliminated) mandate?', ['Any recognized harm or injury in society must be prevented or removed, serving as the basis for environmental, consumer, and public safety laws', 'Harm is permitted in trade', 'Injuries cannot be treated', 'Courts ignore private damages'], 0, 30),
+      q('c12is2106', 'How does the maxim "Al-Adah muhakkamah" (Custom is authoritative) apply in Islamic jurisprudence?', ['Established, sound social customs and cultural practices can serve as legal bases for rulings where no explicit text exists, provided they do not violate Shariah', 'Customs always override Quranic texts', 'Cultural traditions are strictly forbidden', 'Only royal decrees matter'], 0, 30),
+      q('c12is2107', 'What does the legal maxim "Tasarruf al-Imam ‘ala al-Raiyyah manutun bi-al-Maslahah" state regarding governance?', ['The actions and policies of a ruler or public official regarding citizens must be strictly governed by public interest (*Maslahah*), not arbitrary whim', 'Rulers have absolute power over property', 'Citizens have zero rights', 'Government decisions are exempt from ethics'], 0, 30),
+      q('c12is2108', 'What does the maxim "Yutahammal al-Darar al-Khas li-Daf al-Darar al-Am" dictate?', ['A specific, lesser private harm can be tolerated or endured to prevent a massive, widespread public harm (*Darar ‘Amm*)', 'Public harm is ignored', 'Private harm is never allowed', 'All harm is equal'], 0, 30),
+      q('c12is2109', 'What does the maxim "Al-Asl bara’at al-dhimmah" establish regarding legal liability and innocence?', ['Presumption of innocence and freedom from liability is the original fundamental state until proven otherwise', 'Guilt is assumed upon accusation', 'Debts are presumed permanent', 'Contracts are assumed invalid'], 0, 30),
+      q('c12is2110', 'How do Islamic Legal Maxims differ from primary legal texts (Quran and Sunnah)?', ['Maxims are secondary juristic summaries formulated by scholars to group scattered rulings; primary texts are the divine and prophetic sources themselves', 'Maxims replace the Quran', 'Maxims are binding legislative statutes', 'There is zero difference'], 0, 30),
+    ],
+  },
+
+  // 20. Islamic Studies 22
+  {
+    id: 'c12-isl-22',
+    title: 'Islamic Ethics of Intellectual Property, Copyright & Fair Trading',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12is2201', 'How do modern Islamic scholars and academies (e.g., Islamic Fiqh Academy) view intellectual property (IP), copyrights, and patents?', ['Recognized as protected financial rights (*Huquq Maliyyah*); unauthorized piracy, plagiarism, or counterfeiting is forbidden (*Haram*) because it inflicts financial injury', 'Ideas belong to everyone freely, so copyright is illegal', 'Intellectual property cannot be owned', 'Only physical goods can be protected'], 0, 30),
+      q('c12is2202', 'What prophetic ethical warning applies to business fraud, adulteration, or concealing defects in merchandise (e.g., mixing good grain with rotten grain)?', ['"Whoever cheats/deceives us is not one of us" (*Man ghassa fa-laysa minna*)', '"Business is war, so cheating is permitted"', 'Fraud is acceptable if profit is high', 'Defects need not be disclosed online'], 0, 30),
+      q('c12is2203', 'What is the Islamic prohibition of *Najsh* in market trading practices?', ['Bidding up the price of goods artificially in an auction without any intention of buying, merely to deceive other buyers into paying inflated prices', 'Selling damaged goods at discount', 'Trading in foreign currency', 'Bartering food grains'], 0, 30),
+      q('c12is2204', 'What does Islamic commercial ethics mandate regarding accurate weights and measures, referencing Surah Al-Mutaffifin (83:1–3)?', ['"Woe to those who give short measure... who, when they take a measure from people, take in full, but when they give by measure or weight to them, cause loss"', 'Weights are approximate only', 'Sellers may adjust scales freely', 'Measurement laws do not apply online'], 0, 30),
+      q('c12is2205', 'What is *Talaqqi al-Rukban* (intercepting trade caravans outside the city market) prohibited by the Prophet?', ['Preventing merchants from entering open city markets so they can be exploited through price ignorance before knowing fair market rates', 'Offering hospitality to travelers', 'Taxing highway shipping', 'Charging highway tolls'], 0, 30),
+      q('c12is2206', 'What is the Islamic stance on hoarding essential goods (*Ihtikar*) to artificially create scarcity and jack up market prices?', ['Strictly prohibited (*Haram*) if it harms the community by inflating prices of essential foodstuffs or necessities', 'Encouraged as smart business strategy', 'Permitted only for grain merchants', 'Tax-exempted by rulers'], 0, 30),
+      q('c12is2207', 'What did the Prophet Muhammad (PBUH) teach about honesty, transparency, and truthful disclosure in commercial transactions?', ['"The truthful, trustworthy merchant is with the prophets, the truthful, and the martyrs"', '"Profits justify any deception"', 'Buyers must beware (*Caveat emptor* without limits)', 'Secrets ensure highest earnings'], 0, 30),
+      q('c12is2208', 'How does Islamic law view the patenting of life-saving medical drugs and scientific research?', ['Permitted and protected to reward innovation and research investment, provided prices remain accessible and do not cause public hardship (*Harm*)', 'Banned as interference with nature', 'Mandated to be free instantly', 'Reserved solely for government labs'], 0, 30),
+      q('c12is2209', 'What is the ethical rule regarding digital software licensing, downloading pirated software, or cracking copyright protections in Islamic ethics?', ['Unlicensed pirating or cracking of software violates binding commercial agreements (*Uqud*) and moral property rights, making it impermissible (*Haram*)', 'Digital files cannot be stolen', 'Copyright expires in cyberspace', 'Cracking software is a charitable act'], 0, 30),
+      q('c12is2210', 'What moral virtue did the Prophet pray for in merchants and buyers in a famous Sahih Bukhari Hadith?', ['"May Allah have mercy on a person who is lenient when he sells, when he buys, and when he makes a claim (*Rahima Allah rajulan samhan...*)', 'May Allah reward aggressive monopolies', 'May merchants hoard all wealth', 'May buyers never negotiate'], 0, 30),
+    ],
+  },
+];
+
+const SENIOR_QUIZZES_12: Quiz[] = [
+  // ==========================================
+  // CLASS 11: QUIZZES (20)
+  // ==========================================
+
+  // 1. Maths 23
+  {
+    id: 'c11-math-23',
+    title: 'Probability Distributions: Expected Value, Variance & Binomial Trials',
+    grade: 11,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c11ma2301', 'What is the expected value E(X) (mean μ) of a discrete random variable X with probability distribution P(X = x)?', ['∑ [x · P(X = x)]', '∑ [P(X = x) / x]', '∑ [x² · P(X = x)]', 'Maximum value of x'], 0, 30),
+      q('c11ma2302', 'What is the standard variance formula Var(X) (or σ²) for a discrete random variable X in terms of E(X) and E(X²)?', ['E(X²) - [E(X)]²', 'E(X) - [E(X²)]²', '[E(X)]² - E(X²)', 'E(X - μ)'], 0, 30),
+      q('c11ma2303', 'What are the four defining conditions of a Binomial probability trial (Bernoulli trials)?', ['Fixed number of trials n, two mutually exclusive outcomes (success/failure), constant probability p of success, independent trials', 'Infinite trials with varying success probability', 'Continuous values with zero variance', 'Dependent sequential outcomes'], 0, 30),
+      q('c11ma2304', 'What is the general formula for the binomial probability P(X = k) of exactly k successes in n independent trials with success probability p?', ['ⁿCₖ pᵏ (1 - p)ⁿ⁻ᵏ', 'ⁿCₖ pⁿ (1 - p)ᵏ', 'pᵏ / n!', 'n! p / k!'], 0, 30),
+      q('c11ma2305', 'What is the expected value (mean) of a binomial distribution with parameters n and p?', ['μ = n · p', 'μ = n · p · (1 - p)', 'μ = √(n p)', 'μ = p / n'], 0, 30),
+      q('c11ma2306', 'What is the variance Var(X) of a binomial distribution with parameters n and p?', ['Var(X) = n · p · (1 - p)', 'Var(X) = n · p', 'Var(X) = n p² (1 - p)', 'Var(X) = √(n p)'], 0, 30),
+      q('c11ma2307', 'What is the sum of probabilities for all possible outcomes in any discrete probability distribution (∑ P(X = x))?', ['Exactly 1 (100%)', '0', 'Infinity', 'Depends on sample size'], 0, 30),
+      q('c11ma2308', 'What is the standard deviation σ of a random variable X related to its variance Var(X)?', ['σ = √Var(X)', 'σ = [Var(X)]²', 'σ = Var(X) / 2', 'σ = 1 / Var(X)'], 0, 30),
+      q('c11ma2309', 'If a fair coin is tossed 5 times, what is the probability of getting exactly 3 heads?', ['10 / 32 (or 5/16)', '1 / 32', '3 / 5', '1/2'], 0, 30),
+      q('c11ma2310', 'What is a "probability density function" (PDF) used for in continuous random variables?', ['A function whose integral over an interval gives the probability of the continuous random variable falling within that interval', 'The exact sum of discrete counts', 'The cumulative total variance', 'The average slope of a graph'], 0, 30),
+    ],
+  },
+
+  // 2. Maths 24
+  {
+    id: 'c11-math-24',
+    title: 'Differential Equations: Homogeneous & Exact First-Order Equations',
+    grade: 11,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c11ma2401', 'What defines a first-order homogeneous differential equation M(x, y) dx + N(x, y) dy = 0?', ['M(x, y) and N(x, y) are homogeneous functions of the exact same degree n', 'M and N are constant numbers', 'The equation is linear in y only', 'The degree of x is zero'], 0, 30),
+      q('c11ma2402', 'What standard algebraic substitution is universally used to solve first-order homogeneous differential equations?', ['y = v · x (or x = v · y)', 'y = e^x', 'y = sin(x)', 'y = 1 / x'], 0, 30),
+      q('c11ma2403', 'When substituting y = vx into a homogeneous differential equation, what does dy/dx transform into using the product rule?', ['v + x (dv/dx)', 'dv/dx', 'x (dv/dx)', 'v · (dx/dv)'], 0, 30),
+      q('c11ma2404', 'What is an "exact differential equation" of the form M(x, y) dx + N(x, y) dy = 0?', ['An equation where ∂M/∂y = ∂N/∂x, meaning the expression is the exact differential dF(x, y) of some scalar function F(x, y)', 'An equation with zero coefficients', 'An equation with no solutions', 'A linear equation with constant coefficients'], 0, 30),
+      q('c11ma2405', 'If M dx + N dy = 0 is an exact differential equation (∂M/∂y = ∂N/∂x), how is the potential function F(x, y) obtained?', ['Integrating M(x, y) with respect to x (treating y as constant) plus a function of y determined by ∂F/∂y = N(x, y)', 'Differentiating twice with respect to x', 'Dividing M by N', 'Setting both M and N to zero'], 0, 30),
+      q('c11ma2406', 'What is an "integrating factor" (I.F.) for a non-exact first-order differential equation M dx + N dy = 0?', ['A multiplying function μ(x, y) that transforms the non-exact equation into an exact differential equation', 'A constant multiplier that sets coefficients to zero', 'A derivative of the solution curve', 'A boundary condition'], 0, 30),
+      q('c11ma2407', 'Which of the following is a classic non-linear first-order differential equation named after a Swiss mathematician?', ['Bernoulli differential equation (dy/dx + P(x)y = Q(x)yⁿ)', 'Pythagorean differential equation', 'Euclidean linear equation', 'Newtonian wave equation'], 0, 30),
+      q('c11ma2408', 'What is the order and degree of the differential equation (y\'\')² + 3(y\')⁴ + y = 0?', ['Order 2, Degree 2', 'Order 2, Degree 4', 'Order 4, Degree 2', 'Order 1, Degree 3'], 0, 30),
+      q('c11ma2409', 'What is the general solution of a separable differential equation dy/dx = f(x) g(y)?', ['∫ [1 / g(y)] dy = ∫ f(x) dx + C', '∫ f(x) g(y) dx = C', 'f(x) + g(y) = C', 'dy / dx = C'], 0, 30),
+      q('c11ma2410', 'Why is finding an explicit general solution to a differential equation often superior to a numerical approximation?', ['An explicit formula provides exact functional relationships for all domain values rather than discrete point estimates', 'Numerical methods are forbidden', 'Explicit solutions require zero calculation', 'Numerical solutions cannot be graphed'], 0, 30),
+    ],
+  },
+
+  // 3. Physics 23
+  {
+    id: 'c11-phys-23',
+    title: 'Electromagnetic Induction: Faraday’s Law, Lenz’s Law & Eddy Currents',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ph2301', 'According to Faraday’s Law of Electromagnetic Induction, what induces an electromotive force (emf) in a closed circuit?', ['Time rate of change of magnetic flux passing through the circuit (ε = -dΦ_B / dt)', 'Constant static magnetic field strength', 'Steady direct electric current', 'Electrostatic charge accumulation'], 0, 30),
+      q('c11ph2302', 'What is the physical meaning of the negative sign (minus) in Faraday-Lenz’s law of induction (ε = -dΦ_B / dt)?', ['The induced emf and current always oppose the change in magnetic flux that produced them (conservation of energy)', 'Indicates negative voltage values', 'Indicates electron flow direction is reversed', 'Shows magnetic fields are imaginary'], 0, 30),
+      q('c11ph2303', 'Lenz’s Law is a direct consequence of which fundamental conservation law in physics?', ['Conservation of Energy', 'Conservation of Linear Momentum', 'Conservation of Charge', 'Conservation of Baryon Number'], 0, 30),
+      q('c11ph2304', 'What are "eddy currents" induced in bulk conductors when exposed to changing magnetic fields?', ['Circulating loops of induced electric current swirling within the body of a conductor', 'Surface sparks in air', 'Static electric charges on wire insulation', 'Quantum particle collisions'], 0, 30),
+      q('c11ph2305', 'How are power losses caused by unwanted eddy currents minimized in transformer iron cores?', ['Using laminated iron cores coated with insulating varnish to break current paths', 'Using solid copper blocks', 'Removing the core entirely', 'Cooling the transformer with saltwater'], 0, 30),
+      q('c11ph2306', 'What is motional electromotive force (ε) induced in a straight conducting rod of length l moving with velocity v perpendicular to a uniform magnetic field B?', ['ε = B · l · v', 'ε = B · l / v', 'ε = v / (B · l)', 'ε = B² · l · v²'], 0, 30),
+      q('c11ph2307', 'What is "self-induction" in a coil or inductor?', ['Induction of an opposing back-emf in a coil whenever the electric current flowing through the same coil changes over time', 'Induction of current in an external wire', 'Battery self-charging', 'Permanent magnet retention'], 0, 30),
+      q('c11ph2308', 'What is the unit of inductance (self-inductance L)?', ['Henry (H), equivalent to Weber per Ampere (Wb/A)', 'Farad (F)', 'Ohm (Ω)', 'Tesla (T)'], 0, 30),
+      q('c11ph2309', 'What is mutual induction between two adjacent coils?', ['Induction of emf in a secondary coil due to a changing electric current flowing through the primary coil', 'Magnetic repulsion between magnets', 'Resistance to current flow in resistors', 'Capacitive charge storage'], 0, 30),
+      q('c11ph2310', 'What is the electromagnetic principle underlying the operation of electrical generators and alternators?', ['Mechanical work rotates a wire coil inside a magnetic field, continuously changing magnetic flux to induce an alternating emf', 'Chemical batteries reacting inside copper', 'Resistance heating of filaments', 'Piezoelectric crystal pressure'], 0, 30),
+    ],
+  },
+
+  // 4. Physics 24
+  {
+    id: 'c11-phys-24',
+    title: 'AC Circuits: Impedance, Reactance, Resonance & Power Factor',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ph2401', 'What is "inductive reactance" (X_L) of an inductor with inductance L in an AC circuit driven at angular frequency ω?', ['X_L = ωL = 2πfL', 'X_L = 1 / (ωL)', 'X_L = ω / L', 'X_L = L / ω'], 0, 30),
+      q('c11ph2402', 'What is "capacitive reactance" (X_C) of a capacitor with capacitance C in an AC circuit driven at angular frequency ω?', ['X_C = 1 / (ωC) = 1 / (2πfC)', 'X_C = ωC', 'X_C = C / ω', 'X_C = ω²C'], 0, 30),
+      q('c11ph2403', 'How is total impedance (Z) defined in a series LCR alternating current circuit with resistance R, inductive reactance X_L, and capacitive reactance X_C?', ['Z = √(R² + (X_L - X_C)²)', 'Z = R + X_L + X_C', 'Z = R² + X_L² + X_C²', 'Z = √(R² + X_L² + X_C²)'], 0, 30),
+      q('c11ph2404', 'When does electrical resonance occur in a series LCR AC circuit?', ['When inductive reactance equals capacitive reactance (X_L = X_C), making impedance purely resistive (Z = R)', 'When resistance equals zero', 'When frequency equals zero', 'When capacitance is disconnected'], 0, 30),
+      q('c11ph2405', 'What is the resonant frequency (f_r) formula for a series LCR circuit with inductance L and capacitance C?', ['f_r = 1 / (2π √(LC))', 'f_r = 2π √(LC)', 'f_r = √(LC) / (2π)', 'f_r = L / (2πC)'], 0, 30),
+      q('c11ph2406', 'What is the "power factor" (cos φ) in an AC circuit?', ['The ratio of real power (P) to apparent power (S), or cos(φ) = R / Z', 'The ratio of reactive power to total power', 'The voltage divided by current', 'The frequency divided by resistance'], 0, 30),
+      q('c11ph2407', 'What is the phase relationship between voltage and current in a purely resistive AC circuit?', ['Voltage and current are completely in phase (phase angle φ = 0°)', 'Voltage leads current by 90°', 'Current leads voltage by 90°', 'Voltage and current are 180° out of phase'], 0, 30),
+      q('c11ph2408', 'What is the phase relationship between voltage and current in a purely inductive AC circuit?', ['Voltage leads current by 90° (π/2 radians)', 'Current leads voltage by 90°', 'Voltage and current are in phase', 'Voltage lags current by 180°'], 0, 30),
+      q('c11ph2409', 'What is the average true power (P) dissipated in a purely capacitive or purely inductive AC circuit over one complete cycle?', ['Zero (P = 0)', 'Maximum power equal to V_rms · I_rms', 'Equal to capacitive reactance', 'Depends on frequency'], 0, 30),
+      q('c11ph2410', 'What is "Quality factor" (Q-factor) in a resonant LCR circuit?', ['A dimensionless parameter characterizing the sharpness of resonance (ratio of resonant frequency to bandwidth: Q = ω_r L / R)', 'The ratio of copper weight to iron weight', 'The efficiency of household light bulbs', 'The voltage rating of capacitors'], 0, 30),
+    ],
+  },
+
+  // 5. Chemistry 23
+  {
+    id: 'c11-chem-23',
+    title: 'Chemical Thermodynamics: Enthalpy, Entropy, Gibbs Free Energy & Spontaneity',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ch2301', 'What is the First Law of Thermodynamics regarding internal energy change (ΔU), heat added (Q), and work done (W)?', ['ΔU = Q - W (conservation of energy in thermodynamic systems)', 'ΔU = Q + W', 'ΔU = 0 always', 'ΔU = P · ΔV'], 0, 30),
+      q('c11ch2302', 'How is Enthalpy (H) formally defined in thermodynamics?', ['H = U + PV (Internal energy plus pressure-volume product)', 'H = U - TS', 'H = Q / T', 'H = G + TS'], 0, 30),
+      q('c11ch2303', 'What does Second Law of Thermodynamics state regarding entropy (S) of an isolated thermodynamic system for any spontaneous process?', ['Total entropy of an isolated system always increases over time (ΔS_total > 0)', 'Total entropy remains constant', 'Entropy always decreases', 'Entropy equals zero at 100°C'], 0, 30),
+      q('c11ch2304', 'What is the mathematical definition of Gibbs Free Energy (G) in terms of enthalpy (H), temperature (T), and entropy (S)?', ['G = H - TS', 'G = H + TS', 'G = U - PV', 'G = T(ΔS)'], 0, 30),
+      q('c11ch2305', 'Under constant temperature and pressure, what is the exact mathematical criterion for a chemical process to be spontaneous?', ['Change in Gibbs Free Energy must be negative (ΔG < 0)', 'ΔG > 0', 'ΔG = 0', 'ΔH must be positive'], 0, 30),
+      q('c11ch2306', 'If a chemical reaction has both negative enthalpy change (ΔH < 0, exothermic) and positive entropy change (ΔS > 0), when is it spontaneous?', ['Spontaneous at all temperatures', 'Spontaneous only at high temperatures', 'Non-spontaneous at all temperatures', 'Spontaneous only at absolute zero'], 0, 30),
+      q('c11ch2307', 'What is the Third Law of Thermodynamics regarding pure crystalline substances at absolute zero temperature (T = 0 K)?', ['The entropy of a perfectly crystalline pure substance at absolute zero is exactly zero (S = 0)', 'Entropy reaches its absolute maximum at 0 K', 'Enthalpy equals infinity at absolute zero', 'All molecular motion doubles at 0 K'], 0, 30),
+      q('c11ch2308', 'What is standard enthalpy of formation (Δf H⁰)?', ['The enthalpy change when one mole of a substance is formed from its constituent elements in their standard states', 'The heat required to vaporize one mole of liquid', 'The bond energy of diatomic gases', 'The combustion heat of carbon'], 0, 30),
+      q('c11ch2309', 'What does Hess’s Law of Constant Heat Summation state?', ['The total enthalpy change of a chemical reaction is independent of the pathway or number of steps taken, depending only on initial and final states', 'Enthalpy depends on how fast a reaction runs', 'Catalysts change the overall enthalpy of reaction', 'Intermediate steps have zero heat'], 0, 30),
+      q('c11ch2310', 'At chemical equilibrium, what is the value of the change in Gibbs Free Energy (ΔG)?', ['ΔG = 0', 'ΔG < 0', 'ΔG > 0', 'ΔG = infinity'], 0, 30),
+    ],
+  },
+
+  // 6. Chemistry 24
+  {
+    id: 'c11-chem-24',
+    title: 'Electrochemistry: Nernst Equation, Standard Electrode Potentials & Galvanic Cells',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11ch2401', 'What is a Galvanic (Voltaic) cell designed to accomplish?', ['Converts spontaneous chemical reaction energy into electrical energy', 'Uses electricity to force non-spontaneous chemical reactions', 'Stores thermal energy as light', 'Measures atmospheric pressure'], 0, 30),
+      q('c11ch2402', 'In a standard electrochemical galvanic cell, at which electrode does oxidation always take place?', ['Anode (loss of electrons)', 'Cathode (gain of electrons)', 'Salt bridge', 'External voltmeter'], 0, 30),
+      q('c11ch2403', 'At which electrode does reduction take place in an electrochemical cell?', ['Cathode (gain of electrons)', 'Anode', 'Electrolyte boundary', 'Salt bridge'], 0, 30),
+      q('c11ch2404', 'What is the role of the salt bridge connecting the two half-cells in a galvanic cell?', ['Maintains electrical neutrality by allowing ion migration between half-cells while preventing direct solution mixing', 'Provides electrons from outside power source', 'Measures electrical resistance', 'Heats the electrolyte solutions'], 0, 30),
+      q('c11ch2405', 'What is the Standard Hydrogen Electrode (SHE) assigned as the universal reference standard electrode potential?', ['Exactly 0.00 Volts', '+1.00 Volt', '-1.00 Volt', '+1.23 Volts'], 0, 30),
+      q('c11ch2406', 'What is the Nernst Equation used to calculate for a half-cell or full electrochemical cell under non-standard conditions?', ['E = E⁰ - (RT / nF) ln(Q)', 'E = E⁰ + nF / RT', 'E = I · R', 'E = mc²'], 0, 30),
+      q('c11ch2407', 'What is the relationship between standard cell potential E⁰_cell and the equilibrium constant K_eq of the redox reaction?', ['ΔG⁰ = -nFE⁰_cell = -RT ln(K_eq)', 'E⁰_cell = K_eq / nF', 'E⁰_cell = RT ln(K_eq)', 'K_eq = nFE⁰_cell'], 0, 30),
+      q('c11ch2408', 'What is the Faraday constant (F) representing the electrical charge carried by one mole of electrons?', ['≈ 96,485 C/mol', '6.022 × 10²³ C/mol', '8.314 J/(mol·K)', '1.602 × 10⁻¹⁹ C'], 0, 30),
+      q('c11ch2409', 'What characterizes an element with a very large positive standard reduction potential (e.g., Fluorine or Gold)?', ['It is a very strong oxidizing agent and is easily reduced', 'It is a strong reducing agent', 'It has zero electrons', 'It reacts with glass'], 0, 30),
+      q('c11ch2410', 'How is standard cell potential (E⁰_cell) calculated from standard reduction potentials of cathode and anode?', ['E⁰_cell = E⁰_cathode - E⁰_anode', 'E⁰_cell = E⁰_anode + E⁰_cathode', 'E⁰_cell = E⁰_anode - E⁰_cathode', 'E⁰_cell = (E⁰_cathode · E⁰_anode) / 2'], 0, 30),
+    ],
+  },
+
+  // 7. Biology 23
+  {
+    id: 'c11-bio-23',
+    title: 'Plant Growth & Development: Auxins, Gibberellins, Cytokinins & Photoperiodism',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11bi2301', 'Which plant hormone discovered by Darwin promotes cell elongation, apical dominance, and phototropic bending away from light on shaded sides?', ['Auxin (e.g., IAA - Indole-3-acetic acid)', 'Abscisic acid', 'Ethylene', 'Cytokinin'], 0, 30),
+      q('c11bi2302', 'What is the primary physiological effect of Gibberellins (GAs) on dwarf plant mutants and seed germination?', ['Stimulates dramatic stem elongation, internode stretching, and triggers hydrolytic enzymes (amylase) during seed germination', 'Causes rapid leaf shedding and dormancy', 'Inhibits all cell division', 'Triggers fruit ripening'], 0, 30),
+      q('c11bi2303', 'Which plant hormone promotes cell division (cytokinesis) and delays leaf senescence (aging) when combined with auxins?', ['Cytokinins', 'Ethylene', 'Abscisic acid', 'Brassinosteroids'], 0, 30),
+      q('c11bi2304', 'Which gaseous plant hormone regulates fruit ripening, flower fading, and abcission (leaf drop)?', ['Ethylene (C₂H₄)', 'Auxin', 'Gibberellic acid', 'Indole acetic acid'], 0, 30),
+      q('c11bi2305', 'What is "abscisic acid" (ABA) known for as a stress hormone in plants?', ['Induces seed dormancy, promotes stomatal closure during drought stress, and inhibits growth', 'Stimulates rapid stem elongation', 'Ripens bananas', 'Causes cell division in root meristems'], 0, 30),
+      q('c11bi2306', 'What is "photoperiodism" in plant physiology?', ['The physiological response of plants (such as flowering) to the relative lengths of light and dark periods (day length)', 'Plant bending toward sunlight', 'Opening of flowers at dawn', 'Leaf movement in response to touch'], 0, 30),
+      q('c11bi2307', 'What is a "short-day plant" (long-night plant)?', ['A plant that flowers only when the continuous dark period exceeds a critical threshold length (e.g., autumn/winter flowering)', 'Plants flowering only in summer', 'Plants unaffected by daylight hours', 'Plants requiring zero darkness'], 0, 30),
+      q('c11bi2308', 'What is the photoreceptor pigment protein responsible for sensing photoperiods and regulating flowering in plants?', ['Phytochrome (P_r and P_fr forms)', 'Chlorophyll b', 'Carotenoid', 'Anthocyanin'], 0, 30),
+      q('c11bi2309', 'What is "vernalization"?', ['The induction of a plant’s flowering process by exposure to prolonged cold winter temperatures (e.g., in winter wheat)', 'Flowering induced by heat waves', 'Seed germination in dark soil', 'Auxin accumulation in root tips'], 0, 30),
+      q('c11bi2310', 'What is "apical dominance"?', ['The phenomenon where the growing apical bud inhibits the growth of lateral axillary buds via auxin transport down the stem', 'Roots growing downward into soil', 'Leaves turning toward the sun', 'Fruit dropping before harvest'], 0, 30),
+    ],
+  },
+
+  // 8. Biology 24
+  {
+    id: 'c11-bio-24',
+    title: 'Human Reproduction: Gametogenesis, Menstrual Cycle, Fertilization & Embryogenesis',
+    grade: 11,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c11bi2401', 'Where does spermatogenesis take place within the human male reproductive system?', ['Seminiferous tubules of the testes', 'Epididymis', 'Prostate gland', 'Vas deferens'], 0, 30),
+      q('c11bi2402', 'What hormonal surge triggers ovulation (release of the secondary oocyte from the Graafian follicle) around day 14 of the human menstrual cycle?', ['Luteinizing Hormone (LH) surge', 'FSH surge', 'Progesterone peak', 'Oxytocin surge'], 0, 30),
+      q('c11bi2403', 'Where does fertilization of the secondary oocyte by a sperm cell normally occur in the human female reproductive tract?', ['Ampulla of the Fallopian tube (oviduct)', 'Uterine cavity', 'Cervix', 'Ovarian surface'], 0, 30),
+      q('c11bi2404', 'What is the acrosome reaction of a sperm cell during fertilization?', ['Enzymatic breakdown of the outer jelly layer (zona pellucida and corona radiata) surrounding the oocyte to allow sperm plasma membrane fusion', 'Sperm tail movement acceleration', 'Sperm mitochondrial replication', 'Sperm capacitation in epididymis'], 0, 30),
+      q('c11bi2405', 'What prevents polyspermy (fertilization of an egg by more than one sperm) immediately upon entry of the first sperm?', ['Cortical reaction (hardening of the zona pellucida / fertilization membrane via exocytosis of cortical granules)', 'Sperm tail detachment', 'Oocyte mitotic division', 'Progesterone secretion'], 0, 30),
+      q('c11bi2406', 'What is the hollow, fluid-filled early embryonic stage consisting of inner cell mass and trophoblast that implants into the uterine endometrium?', ['Blastocyst', 'Morula', 'Zygote', 'Gastrula'], 0, 30),
+      q('c11bi2407', 'Which hormone produced by the developing blastocyst/placenta maintains the corpus luteum during early pregnancy and serves as the basis of pregnancy tests?', ['Human Chorionic Gonadotropin (hCG)', 'Estrogen', 'Prolactin', 'Relaxin'], 0, 30),
+      q('c11bi2408', 'What major developmental event occurs during the embryonic stage of "gastrulation"?', ['Formation of the three primary germ layers: ectoderm, mesoderm, and endoderm', 'First heartbeat of fetus', 'Neural tube closure', 'Placenta separation'], 0, 30),
+      q('c11bi2409', 'What structures and tissues develop primarily from the embryonic ectoderm germ layer?', ['Nervous system, brain, spinal cord, and epidermis of skin', 'Skeleton, muscles, and circulatory system', 'Lining of digestive tract and respiratory system', 'Liver and pancreas'], 0, 30),
+      q('c11bi2410', 'What is the primary endocrine function of the corpus luteum formed in the ovary after ovulation?', ['Secretes large amounts of progesterone and estrogen to maintain the uterine endometrial lining for implantation', 'Produces testosterone', 'Releases oxytocin during labor', 'Secretes FSH and LH'], 0, 30),
+    ],
+  },
+
+  // 9. English 23
+  {
+    id: 'c11-eng-23',
+    title: 'Classical Rhetoric: Ethos, Pathos, Logos & Kairos in Oratory',
+    grade: 11,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c11en2301', 'According to Aristotle’s classical rhetoric, what are the three foundational modes of persuasion?', ['Ethos, Pathos, and Logos', 'Syntax, Semantics, and Pragmatics', 'Metaphor, Simile, and Irony', 'Prose, Poetry, and Drama'], 0, 30),
+      q('c11en2302', 'What does "Ethos" represent in rhetorical persuasion?', ['The speaker’s character, credibility, authority, and trustworthiness established before an audience', 'Emotional appeal to audience sympathy', 'Logical proof and statistical data', 'Timing and situational context'], 0, 30),
+      q('c11en2303', 'What does "Pathos" denote in rhetorical speech and writing?', ['Appeal to the audience’s emotions, passions, sympathy, and imagination', 'Logical deduction and statistics', 'The speaker’s professional resume', 'The grammatical tense used'], 0, 30),
+      q('c11en2304', 'What does "Logos" signify in argumentative discourse?', ['Appeal to reason, logic, structured evidence, facts, and statistical data', 'Emotional storytelling', 'The speaker’s moral reputation', 'Physical stage presence'], 0, 30),
+      q('c11en2305', 'What is "Kairos" in classical rhetorical theory?', ['The opportune, perfect, or critical time and contextual window for delivering a persuasive argument', 'The physical length of a speech', 'The rhyme scheme of a poem', 'The speaker’s vocal volume'], 0, 30),
+      q('c11en2306', 'Which rhetorical appeal is demonstrated when an expert oncologist cites peer-reviewed clinical trials in a medical debate?', ['Logos (logical evidence and data)', 'Pathos (emotional appeal)', 'Ethos (speaker authority alone)', 'Kairos (timing)'], 0, 30),
+      q('c11en2307', 'Which appeal is prominent when an orator uses vivid, heartbreaking imagery of suffering to move an audience to charity?', ['Pathos', 'Logos', 'Ethos', 'Syllogism'], 0, 30),
+      q('c11en2308', 'What is a "syllogism" in formal deductive logic (associated with logos)?', ['A logical argument structure consisting of a major premise, minor premise, and a conclusion (e.g., All humans are mortal; Socrates is human; therefore Socrates is mortal)', 'An emotional appeal in poetry', 'A speech delivery technique', 'A figure of speech'], 0, 30),
+      q('c11en2309', 'What is an "enthymeme" in rhetoric?', ['A rhetorical syllogism in which one of the premises is implied rather than explicitly stated', 'A logical fallacy of circular reasoning', 'An emotional metaphor', 'A speech spoken in complete silence'], 0, 30),
+      q('c11en2310', 'Why did Aristotle argue that a truly persuasive speech requires a balance of all three appeals (Ethos, Pathos, Logos)?', ['Appeals to character alone lack proof, logic without emotion fails to motivate action, and emotion without reason lacks credibility', 'To make speeches exactly 10 minutes long', 'To satisfy ancient Greek tax laws', 'To eliminate the need for grammar'], 0, 30),
+    ],
+  },
+
+  // 10. English 24
+  {
+    id: 'c11-eng-24',
+    title: 'Comparative Literary Analysis: Theme, Tone, Diction & Point of View',
+    grade: 11,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c11en2401', 'What is the distinction between the "subject" of a literary work and its "theme"?', ['Subject is the general topic (e.g., war); theme is the underlying philosophical statement or universal insight about that topic (e.g., war destroys human morality)', 'Subject is fictional; theme is non-fictional', 'Subject is poetry; theme is prose', 'There is zero difference'], 0, 30),
+      q('c11en2402', 'How is "tone" defined in literary analysis?', ['The author’s attitude toward the subject matter or audience (e.g., sarcastic, solemn, nostalgic, objective)', 'The physical sound of spoken dialogue', 'The time period when the book was printed', 'The book cover illustration'], 0, 30),
+      q('c11en2403', 'What is "diction" in prose and poetry?', ['The author’s deliberate choice of words and vocabulary style (formal, informal, colloquial, archaic)', 'The rhythmic meter of verse lines', 'The sequence of plot events', 'The spelling of character names'], 0, 30),
+      q('c11en2404', 'What is "syntax" in literary style?', ['The arrangement of words and phrases to create well-formed sentences, including sentence length and structure', 'Word choice vocabulary', 'Poetic rhyme scheme', 'Character development'], 0, 30),
+      q('c11en2405', 'What is the difference between first-person, second-person, and third-person "point of view"?', ['First uses "I/we"; second uses "you"; third uses "he/she/they/it"', 'First is past tense; third is future', 'First is fiction; third is biography', 'Point of view applies only to poetry'], 0, 30),
+      q('c11en2406', 'What is an "omniscient narrator" in third-person fiction?', ['An all-knowing narrator who has access to the thoughts, feelings, and motivations of all characters in the story', 'A narrator who knows only one character’s thoughts', 'A character inside the story using "I"', 'A narrator who refuses to describe characters'], 0, 30),
+      q('c11en2407', 'What is "mood" (atmosphere) in a literary text?', ['The emotional feeling or aura created in the reader by the setting, tone, and descriptions', 'The author’s personal biographical mood', 'The grammatical verb mood (subjunctive)', 'The plot climax'], 0, 30),
+      q('c11en2408', 'What is a "foil" character in literary narrative?', ['A character who contrasts with another character (usually the protagonist) to highlight particular qualities of the main character', 'A character who villains the plot', 'A narrator who tells false stories', 'A minor background extra'], 0, 30),
+      q('c11en2409', 'What is "motif" in literary composition?', ['A recurring image, sound, action, or figure that has a symbolic significance and helps develop the theme', 'The main protagonist of a play', 'The publishing house logo', 'The chapter index number'], 0, 30),
+      q('c11en2410', 'Why is comparative literary analysis valuable in academic study?', ['Reveals how different authors treat similar universal human themes through distinct stylistic choices, historical contexts, and narrative techniques', 'Proves which book is oldest', 'Eliminates the need for reading books', 'Transforms novels into math equations'], 0, 30),
+    ],
+  },
+
+  // 11. Computer Science 23
+  {
+    id: 'c11-cs-23',
+    title: 'Database Management Systems: SQL Joins, Indexing & ACID Transactions',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11cs2301', 'What does the acronym ACID stand for in Database Management Systems transaction integrity?', ['Atomicity, Consistency, Isolation, Durability', 'Accuracy, Concurrency, Indexing, Distribution', 'Access, Control, Isolation, Data', 'Automatic, Centralized, Integrated, Dynamic'], 0, 30),
+      q('c11cs2302', 'What does the "Atomicity" property guarantee in a database transaction?', ['All operations within the transaction complete successfully as a single indivisible unit, or the entire transaction is rolled back completely', 'Transactions execute simultaneously', 'Data is saved permanently on disk', 'Transactions run in isolation'], 0, 30),
+      q('c11cs2303', 'What does "Isolation" ensure in concurrent database transactions?', ['Executing concurrent transactions leaves the database in the same state as if they were executed sequentially, preventing race conditions', 'Transactions are isolated from the internet', 'Data is stored on separate computers', 'Passwords are encrypted'], 0, 30),
+      q('c11cs2304', 'What is an INNER JOIN in relational SQL queries?', ['Returns only the records that have matching values in both joined tables based on the join condition', 'Returns all records from the left table regardless of matches', 'Returns all records from both tables', 'Returns the Cartesian product of tables'], 0, 30),
+      q('c11cs2305', 'What does a LEFT (OUTER) JOIN return?', ['All records from the left table, and the matched records from the right table (with NULLs for unmatched right-side columns)', 'Only matching records', 'Only records with no matches', 'Records from the right table only'], 0, 30),
+      q('c11cs2306', 'What is the primary purpose of creating a database index (such as a B-Tree index) on a table column?', ['Dramatically speeds up data retrieval SELECT queries by avoiding full table scans, at the cost of slower INSERT/UPDATE writes', 'Encrypts sensitive password data', 'Normalizes tables into 3NF', 'Deletes duplicate rows automatically'], 0, 30),
+      q('c11cs2307', 'What is a "Primary Key" constraint on a relational database table?', ['A column (or set of columns) that uniquely identifies every single row/tuple in the table and cannot contain NULL values', 'Any foreign key pointing to another table', 'The first column listed in the schema', 'A column storing floating-point numbers'], 0, 30),
+      q('c11cs2308', 'What is a "Foreign Key" constraint?', ['A field (or collection of fields) in one table that uniquely identifies a row of another table, enforcing referential integrity', 'A key used for foreign currency exchange', 'An encrypted database password', 'A backup file on external drives'], 0, 30),
+      q('c11cs2309', 'What is a "Deadlock" in concurrent database transaction processing?', ['A situation where two or more transactions are permanently blocked because each holds a lock needed by the other', 'A server hardware power failure', 'A database schema compilation error', 'A network cable disconnection'], 0, 30),
+      q('c11cs2310', 'What is the SQL command used to permanently save and commit transaction changes to the database?', ['COMMIT', 'ROLLBACK', 'SAVEPOINT', 'ABORT'], 0, 30),
+    ],
+  },
+
+  // 12. Computer Science 24
+  {
+    id: 'c11-cs-24',
+    title: 'Computer Networks: TCP/IP Model, DNS Routing & Packet Switching',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11cs2401', 'What are the four layers of the standard TCP/IP network architecture model?', ['Application, Transport, Internet (Network), and Link (Network Access)', 'Physical, Data Link, Network, Transport, Session, Presentation, Application', 'Hardware, Kernel, Shell, User', 'Input, Processing, Storage, Output'], 0, 30),
+      q('c11cs2402', 'Which layer of the TCP/IP model does the Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) operate in?', ['Transport Layer', 'Application Layer', 'Internet Layer', 'Link Layer'], 0, 30),
+      q('c11cs2403', 'What is the fundamental difference between TCP and UDP connection protocols?', ['TCP is connection-oriented, reliable, guarantees delivery with acknowledgments; UDP is connectionless, unreliable, fast, and unacknowledged', 'UDP is slower than TCP', 'TCP does not use IP addresses', 'UDP guarantees packet delivery order'], 0, 30),
+      q('c11cs2404', 'What is the primary function of the Domain Name System (DNS) on the internet?', ['Translates human-readable domain names (e.g., example.com) into numerical IP addresses (e.g., 192.0.2.1)', 'Encrypts web traffic using SSL/TLS', 'Routes email messages between servers', 'Assigns MAC addresses to network cards'], 0, 30),
+      q('c11cs2405', 'What is "packet switching" in modern computer networks?', ['Data is broken into discrete packets, transmitted independently across network routers along varying paths, and reassembled at the destination', 'A dedicated physical copper circuit is held open for a call', 'Files are transmitted as a single continuous byte stream', 'Data is broadcast via radio waves only'], 0, 30),
+      q('c11cs2406', 'What does IP stand for in TCP/IP, and what is its primary network role?', ['Internet Protocol; responsible for logical addressing and routing data packets across interconnected networks', 'Internal Processor', 'Information Pipeline', 'Interactive Packet'], 0, 30),
+      q('c11cs2407', 'What is the purpose of the 3-way handshake in establishing a TCP connection?', ['Synchronizes sequence numbers and acknowledges connection parameters between client and server before data transfer begins', 'Encrypts user passwords with RSA', 'Tests internet connection speed', 'Terminates idle web sockets'], 0, 30),
+      q('c11cs2408', 'What is an IP address collision on a local area network?', ['Two devices configured with the exact same IP address attempting to communicate, causing network disruption', 'Two cables plugged into the same port', 'A router overheating', 'A domain name expiration'], 0, 30),
+      q('c11cs2409', 'What is the function of a network Gateway or Router?', ['Forwards data packets between different computer networks by inspecting IP destination headers', 'Amplifies electrical signals on copper cables', 'Stores website HTML files', 'Generates Wi-Fi encryption keys'], 0, 30),
+      q('c11cs2410', 'What is the difference between IPv4 and IPv6 address formats?', ['IPv4 uses 32-bit addresses (~4.3 billion); IPv6 uses 128-bit addresses providing a virtually limitless address space', 'IPv6 uses fewer bits than IPv4', 'IPv4 is encrypted; IPv6 is plain text', 'IPv6 works without routers'], 0, 30),
+    ],
+  },
+
+  // 13. Economics 23
+  {
+    id: 'c11-econ-23',
+    title: 'Fiscal Policy: Government Budgets, Automatic Stabilizers & Public Debt',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11ec2301', 'What is fiscal policy in macroeconomics?', ['Government policy regarding taxation and public expenditure to influence aggregate demand and economic activity', 'Central bank interest rate manipulation', 'Commercial bank lending regulations', 'International currency exchange pegs'], 0, 30),
+      q('c11ec2302', 'What is "expansionary fiscal policy"?', ['Increasing government spending and/or cutting taxes to stimulate aggregate demand during economic recessions', 'Cutting government spending during booms', 'Raising income taxes to 90%', 'Abolishing the national budget'], 0, 30),
+      q('c11ec2303', 'What is "contractionary fiscal policy"?', ['Reducing government expenditures and/or raising taxes to cool down an overheating economy and curb inflation', 'Printing more currency', 'Subsidizing corporate loans', 'Lowering interest rates to zero'], 0, 30),
+      q('c11ec2304', 'What are "automatic stabilizers" in fiscal policy?', ['Built-in fiscal mechanisms (such as progressive income taxes and unemployment welfare benefits) that automatically counteract economic fluctuations without new legislation', 'Manual tax hikes voted by parliament every month', 'Central bank bond purchases', 'Emergency military spending'], 0, 30),
+      q('c11ec2305', 'What is a government budget deficit versus a budget surplus?', ['Deficit occurs when government spending exceeds tax revenue in a fiscal year; surplus occurs when tax revenue exceeds spending', 'Deficit occurs when exports exceed imports', 'Surplus is national debt', 'Budget deficit equals GDP'], 0, 30),
+      q('c11ec2306', 'What is the "National Debt" (Public Debt)?', ['The cumulative total sum of all past government budget deficits minus surpluses, financed by issuing government bonds and securities', 'The annual tax revenue collected', 'The total trade deficit of merchandise goods', 'Consumer credit card debt'], 0, 30),
+      q('c11ec2307', 'What is the "Crowding-Out Effect" of government deficit borrowing?', ['Government borrowing drives up domestic interest rates, reducing private sector investment and consumer borrowing', 'Government spending builds new factories', 'Tax cuts encourage private savings', 'Exports increase automatically'], 0, 30),
+      q('c11ec2308', 'What is the "Structural Budget Deficit"?', ['The portion of the budget deficit that persists even when the economy is operating at full employment (structural component unaffected by business cycle swings)', 'The cyclical deficit caused by recessions', 'The trade deficit of steel', 'The municipal city tax shortfall'], 0, 30),
+      q('c11ec2309', 'What is the "Laffer Curve" in public finance?', ['A theoretical curve illustrating the relationship between tax rates and total government tax revenue, suggesting a tipping point where excessive tax rates reduce revenue', 'A graph of inflation versus unemployment', 'A curve of supply and demand equilibrium', 'A measure of income inequality'], 0, 30),
+      q('c11ec2310', 'What is "Supply-Side Fiscal Policy"?', ['Policy focusing on tax cuts, deregulation, and infrastructure investments aimed at shifting the aggregate supply curve outward to boost long-term economic output and productivity', 'Increasing welfare transfer payments', 'Expanding money supply via central banks', 'Imposing strict import quotas'], 0, 30),
+    ],
+  },
+
+  // 14. Economics 24
+  {
+    id: 'c11-econ-24',
+    title: 'International Economics: Exchange Rate Systems, Tariffs & Protectionism',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11ec2401', 'What is a "floating exchange rate system"?', ['An exchange rate regime where the value of a national currency is determined freely by market forces of supply and demand in foreign exchange markets', 'A system where the central bank fixes the currency value to gold', 'A system where currency is pegged to the US dollar', 'A barter trade agreement between nations'], 0, 30),
+      q('c11ec2402', 'What is a "fixed (pegged) exchange rate system"?', ['An exchange rate regime where a government or central bank ties its official currency value to another major currency or basket of currencies', 'A currency whose value fluctuates daily', 'A cryptocurrency network', 'A system with zero trade'], 0, 30),
+      q('c11ec2403', 'What is currency "appreciation" versus "depreciation" in a floating exchange rate system?', ['Appreciation is an increase in the value of a currency relative to others; depreciation is a decrease in its value', 'Appreciation is inflation; depreciation is deflation', 'Appreciation increases imports; depreciation increases exports', 'Appreciation is set by law; depreciation is accidental'], 0, 30),
+      q('c11ec2404', 'What economic impact does a weaker domestic currency have on a nation’s exports and imports?', ['Makes exports cheaper and more competitive abroad, while making imports more expensive for domestic consumers', 'Makes exports expensive and halts all trade', 'Stops all tourism', 'Eliminates trade deficits instantly'], 0, 30),
+      q('c11ec2405', 'What is a "tariff" in international trade policy?', ['A tax or duty levied by a government on imported goods and services from foreign nations', 'A subsidy paid to domestic exporters', 'A physical quota on imported units', 'A sanitary safety inspection'], 0, 30),
+      q('c11ec2406', 'What is an "import quota"?', ['A government-imposed quantitative restriction limiting the physical maximum quantity of a specific good that can be imported over a time period', 'A tax paid per imported kilogram', 'A ban on all international travel', 'A voluntary export restraint'], 0, 30),
+      q('c11ec2407', 'Who are the primary economic beneficiaries of a protective import tariff on manufactured goods?', ['Domestic producers competing with imports and the collecting government', 'Domestic consumers buying imported electronics', 'Foreign shipping companies', 'Global retail buyers'], 0, 30),
+      q('c11ec2408', 'What is the "infant industry argument" for protectionism?', ['New domestic industries need temporary tariff shelter from mature foreign competitors until they achieve economies of scale and efficiency', 'Permanent protection of failing industries is optimal', 'Agriculture should never be mechanized', 'Foreign goods should be permanently banned'], 0, 30),
+      q('c11ec2409', 'What is "dumping" in international commerce?', ['Exporting a product to a foreign market at a price below its cost of production or home market price to drive out rivals', 'Throwing surplus produce into the ocean', 'Imposing retaliatory trade sanctions', 'Trading without commercial bills of lading'], 0, 30),
+      q('c11ec2410', 'What is the World Trade Organization (WTO)?', ['The global international organization established in 1995 that oversees rules of international trade and adjudicates trade disputes between member states', 'An international bank issuing global currency', 'A shipping cartel of cargo ships', 'A UN peacekeeping military force'], 0, 30),
+    ],
+  },
+
+  // 15. History 23
+  {
+    id: 'c11-hist-23',
+    title: 'The Renaissance & Reformation: Humanism, Printing Press & Religious Schisms',
+    grade: 11,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c11hi2301', 'What was the European "Renaissance" (14th to 17th centuries)?', ['A fervent cultural, artistic, and intellectual movement originating in Italy, marked by rediscovery of classical Greek and Roman art, philosophy, and humanism', 'A medieval religious crusade', 'A dark age of economic collapse', 'An industrial revolution of steam engines'], 0, 30),
+      q('c11hi2302', 'What intellectual movement of the Renaissance emphasized human potential, secular education, classical literature, and critical reasoning over strict scholastic dogma?', ['Renaissance Humanism', 'Feudal Scholasticism', 'Monastic Asceticism', 'Absolute Absolutism'], 0, 30),
+      q('c11hi2303', 'Who invented the movable-type printing press in Europe around 1440, revolutionizing literacy, science, and the spread of knowledge?', ['Johannes Gutenberg', 'Leonardo da Vinci', 'Galileo Galilei', 'Martin Luther'], 0, 30),
+      q('c11hi2304', 'What landmark religious event occurred in October 1517 when Martin Luther nailed his Ninety-five Theses to the door of Wittenberg Castle church?', ['Sparked the Protestant Reformation by challenging Catholic practices like the sale of indulgences', 'Started the French Revolution', 'Founded the Church of England', 'Launched the Crusades'], 0, 30),
+      q('c11hi2305', 'What core theological doctrine did Martin Luther champion against Catholic salvation practices?', ['Justification by faith alone (*Sola fide*) and authority of scripture alone (*Sola scriptura*)', 'Salvation through purchase of papal indulgences', 'Primacy of the Roman Curia', 'Monastic vows of silence'], 0, 30),
+      q('c11hi2306', 'Which English monarch broke ties with the Roman Catholic Church in 1534 via the Act of Supremacy, declaring himself Supreme Head of the Church of England?', ['King Henry VIII', 'King Richard the Lionheart', 'King Edward I', 'King James II'], 0, 30),
+      q('c11hi2307', 'What was the "Counter-Reformation" (Catholic Reformation)?', ['The Catholic Church’s 16th-century movement of internal reform, reaffirmation of doctrine, and spiritual renewal launched largely at the Council of Trent', 'A military war against Protestant kings', 'The banning of all printing presses in Europe', 'The closing of all Catholic monasteries'], 0, 30),
+      q('c11hi2308', 'Which religious order founded by Ignatius of Loyola in 1540 played a pivotal role in Catholic education and global missionary work during the Counter-Reformation?', ['The Jesuits (Society of Jesus)', 'The Franciscans', 'The Dominicans', 'The Templars'], 0, 30),
+      q('c11hi2309', 'Which Italian polymath painted the *Mona Lisa* and *The Last Supper* while embodying the ultimate Renaissance Man ideal?', ['Leonardo da Vinci', 'Michelangelo Buonarroti', 'Raphael Sanzio', 'Donatello'], 0, 30),
+      q('c11hi2310', 'How did the invention of Gutenberg’s printing press directly fuel both the Renaissance and the Protestant Reformation?', ['Enabled mass production and cheap distribution of books, vernacular Bibles, and scientific treatises across Europe, breaking clerical information monopolies', 'Created the first computer operating system', 'Made handwritten manuscripts more valuable', 'Banned all political pamphlets'], 0, 30),
+    ],
+  },
+
+  // 16. History 24
+  {
+    id: 'c11-hist-24',
+    title: 'The Age of Imperialism: Scramble for Africa & Asian Colonial Partition',
+    grade: 11,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c11hi2401', 'What was the "Scramble for Africa" during the late 19th century (approx. 1881–1914)?', ['The rapid invasion, occupation, colonization, and annexation of African territory by European imperial powers', 'An African sports competition', 'A treaty partitioning South America', 'A trade agreement between African kingdoms'], 0, 30),
+      q('c11hi2402', 'Which 1884–1885 international conference regulated European colonization and trade in Africa, formalizing rules for the Scramble without a single African delegate present?', ['Berlin Conference', 'Vienna Congress', 'Yalta Conference', 'Paris Peace Conference'], 0, 30),
+      q('c11hi2403', 'Which two African nations successfully maintained their sovereignty and independence throughout the European scramble for the continent?', ['Ethiopia and Liberia', 'Egypt and South Africa', 'Morocco and Congo', 'Sudan and Kenya'], 0, 30),
+      q('c11hi2404', 'What was the "British East India Company" (EIC) and its historical role in Asian imperialism?', ['A powerful joint-stock mercantile corporation that gradually colonized and ruled vast regions of the Indian subcontinent before direct British crown rule', 'An Indian shipping cooperative', 'A cultural society for art', 'A Mughal tax agency'], 0, 30),
+      q('c11hi2405', 'What major uprising across northern and central India in 1857–1858 shook British East India Company rule and led to direct British Crown administration (the British Raj)?', ['Indian Rebellion of 1857 (Sepoy Mutiny)', 'Salt March', 'Quit India Movement', 'Battle of Plassey'], 0, 30),
+      q('c11hi2406', 'What was the "Opium Wars" (1839–1842 and 1856–1860) fought between Britain and Qing Dynasty China?', ['Conflicts triggered by Chinese efforts to halt illegal British opium trafficking, resulting in unequal treaties and cession of Hong Kong', 'Wars over tea trade monopolies', 'Border disputes in Tibet', 'Naval battles in the Mediterranean'], 0, 30),
+      q('c11hi2407', 'What were the "Unequal Treaties" imposed on Qing China and Tokugawa Japan by Western imperial powers?', ['Treaties (starting with Treaty of Nanking) granting extraterritoriality, indemnity payments, and tariff control to foreign nations while eroding sovereignty', 'Fair trade agreements negotiated mutually', 'Peace treaties ending European wars', 'Maritime fishing rights'], 0, 30),
+      q('c11hi2408', 'What rapid modernization and industrialization program in Japan starting in 1868 prevented Western colonization and transformed Japan into an imperial power?', ['Meiji Restoration', 'Tokugawa Shogunate', 'Taisho Democracy', 'Edo Reformation'], 0, 30),
+      q('c11hi2409', 'What was "Social Darwinism" and how was it used by European imperialists to justify colonial conquest?', ['Misapplication of evolutionary theory ("survival of the fittest") to human societies, claiming European racial and technological dominance justified imperial subjugation', 'A socialist theory of economic equality', 'A biological study of plant genetics', 'A medical theory of disease'], 0, 30),
+      q('c11hi2410', 'Which imperial power colonized Indochina (Vietnam, Laos, Cambodia) during the 19th century?', ['France', 'Great Britain', 'Netherlands', 'Portugal'], 0, 30),
+    ],
+  },
+
+  // 17. Geography 23
+  {
+    id: 'c11-geo-23',
+    title: 'Atmospheric Circulation: Coriolis Effect, Jet Streams & Global Pressure Belts',
+    grade: 11,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c11ge2301', 'What is the "Coriolis Effect" and what causes it?', ['The apparent deflection of moving objects (wind and ocean currents) to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, caused by Earth’s rotation', 'Gravitational pull of the Moon', 'Solar heating of tropical oceans', 'Friction of mountain ranges'], 0, 30),
+      q('c11ge2302', 'Where is the magnitude of the Coriolis deflection force strongest, and where is it zero?', ['Strongest at the poles; zero at the equator', 'Strongest at the equator; zero at the poles', 'Equal everywhere on Earth', 'Strongest at mid-latitudes'], 0, 30),
+      q('c11ge2303', 'What are the global "Trade Winds" (easterlies)?', ['Reliable surface winds blowing from the subtropical high-pressure belts toward the equatorial low-pressure trough (Doldrums)', 'Winds blowing from poles to equator', 'Winds circling Antarctica', 'Coastal sea breezes'], 0, 30),
+      q('c11ge2304', 'What are the "Westerlies"?', ['Prevailing surface winds blowing from the subtropical high-pressure zones toward the subpolar low-pressure belts in middle latitudes (30° to 60°)', 'Winds blowing strictly from east to west at the equator', 'Polar vortex winds', 'Monsoon rain squalls'], 0, 30),
+      q('c11ge2305', 'What is the "Intertropical Convergence Zone" (ITCZ) or Doldrums?', ['A low-pressure thermal belt near the equator where converging trade winds meet, creating calm winds, soaring humidity, and torrential convective thunderstorms', 'A high-pressure desert belt', 'A polar ice shelf zone', 'A mid-latitude jet stream'], 0, 30),
+      q('c11ge2306', 'What are "Jet Streams" in the upper troposphere?', ['Fast-flowing, narrow meandering air currents high in the atmosphere (e.g., Polar jet and Subtropical jet) driven by thermal temperature contrasts', 'Underground air ducts in cities', 'Coastal sea breeze currents', 'Volcanic smoke plumes'], 0, 30),
+      q('c11ge2307', 'What is a "Monsoon" circulation system?', ['A seasonal reversal of prevailing wind and precipitation systems driven by differential heating between massive landmasses and adjacent oceans (e.g., South Asian monsoon)', 'A daily sea breeze cycle', 'A permanent hurricane spinning over deserts', 'A winter blizzard in Antarctica'], 0, 30),
+      q('c11ge2308', 'What is a "Hadley Cell" in the three-cell general atmospheric circulation model?', ['A tropical atmospheric circulation cell where warm air rises at the equator, moves poleward, sinks at 30° latitude, and returns via trade winds', 'A polar vortex cell', 'A mid-latitude storm cell', 'A marine coastal fog cell'], 0, 30),
+      q('c11ge2309', 'What meteorological conditions characterize the Subtropical High-Pressure belts (Horse Latitudes around 30° N/S)?', ['Descending dry air creating calm clear skies, high evaporation, and the world’s major deserts (Sahara, Arabian, Australian)', 'Torrential daily rainfall and jungles', 'Blizzards and permanent glaciers', 'Monsoon flood plains'], 0, 30),
+      q('c11ge2310', 'How do cyclonic storm systems (low-pressure vortices) rotate in the Northern Hemisphere versus the Southern Hemisphere?', ['Counter-clockwise in the Northern Hemisphere; clockwise in the Southern Hemisphere', 'Clockwise in both hemispheres', 'Counter-clockwise in both hemispheres', 'Always straight from north to south'], 0, 30),
+    ],
+  },
+
+  // 18. Geography 24
+  {
+    id: 'c11-geo-24',
+    title: 'Global Climate Change: Greenhouse Effect, Carbon Sequestration & Mitigation',
+    grade: 11,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c11ge2401', 'What is the natural "Greenhouse Effect" and why is it essential for life on Earth?', ['Atmospheric greenhouse gases absorb and re-emit outgoing terrestrial infrared radiation, keeping Earth’s average surface temperature at a habitable ~15°C instead of -18°C', 'Blocks all solar radiation from reaching the ground', 'Cools the polar ice caps', 'Generates aurora borealis lights'], 0, 30),
+      q('c11ge2402', 'Which anthropogenic greenhouse gases are primarily responsible for accelerated global climate change since the Industrial Revolution?', ['Carbon dioxide (CO₂), Methane (CH₄), Nitrous Oxide (N₂O), and synthetic fluorinated gases', 'Oxygen and Nitrogen', 'Water vapor and helium', 'Argon and neon'], 0, 30),
+      q('c11ge2403', 'What is "carbon sequestration"?', ['The long-term capture and secure storage of atmospheric carbon dioxide in natural sinks (forests, oceans, soils) or via engineered geological carbon capture and storage (CCS)', 'Burning coal in power plants', 'Releasing methane from permafrost', 'Ventilating factory exhaust into clouds'], 0, 30),
+      q('c11ge2404', 'What is "albedo" in climatology, and how does melting Arctic sea ice create a positive feedback loop?', ['Albedo is the reflectivity of a surface; melting white reflective ice exposes dark absorbing ocean water, which absorbs more solar heat and accelerates warming', 'Albedo is air humidity; melting ice dries the air', 'Albedo is wind speed; ice increases winds', 'Albedo has zero impact on climate'], 0, 30),
+      q('c11ge2405', 'What is the primary objective of international climate agreements like the 2015 Paris Agreement?', ['To hold global average temperature increase well below 2°C above pre-industrial levels, pursuing efforts to limit the increase to 1.5°C', 'To ban all fossil fuel usage within 48 hours', 'To establish a single global currency', 'To privatize world ocean waters'], 0, 30),
+      q('c11ge2406', 'What is "climate change mitigation" versus "climate change adaptation"?', ['Mitigation addresses the root causes by reducing greenhouse gas emissions; adaptation adjusts human systems and infrastructure to cope with unavoidable climate impacts', 'Mitigation is building sea walls; adaptation is planting trees', 'Mitigation is global; adaptation is local only', 'There is zero difference'], 0, 30),
+      q('c11ge2407', 'What is "ocean acidification" caused by increasing atmospheric CO₂ absorption?', ['Seawater absorbs excess CO₂, lowering ocean pH and reducing carbonate ion concentrations needed by coral reefs and shell-building marine organisms', 'Oceans become boiling hot', 'Ocean salinity drops to zero', 'Oceans turn into freshwater lakes'], 0, 30),
+      q('c11ge2408', 'What is "permafrost thaw" in polar tundra regions, and why does it pose a dangerous feedback risk?', ['Permanently frozen ground thaws, releasing vast quantities of trapped ancient methane and carbon dioxide into the atmosphere, amplifying warming', 'Permafrost thaw creates giant freshwater reservoirs', 'Permafrost turns into solid granite bedrock', 'Permafrost expansion cools the atmosphere'], 0, 30),
+      q('c11ge2409', 'What are renewable energy transition strategies essential for climate mitigation?', ['Transitioning electricity generation and transport from fossil fuels to solar photovoltaic, wind, hydroelectric, geothermal, and green hydrogen power', 'Burning more coal and oil', 'Using diesel generators everywhere', 'Abolishing electricity'], 0, 30),
+      q('c11ge2410', 'What is "net-zero carbon emissions"?', ['Achieving an overall balance between greenhouse gas emissions produced and greenhouse gas emissions removed from the atmosphere (e.g., through carbon sinks and capture)', 'Producing zero electricity worldwide', 'Banning all breathing organisms', 'Halting all industrial manufacturing'], 0, 30),
+    ],
+  },
+
+  // 19. Islamic Studies 23
+  {
+    id: 'c11-isl-23',
+    title: 'Islamic Jurisprudence Sources: Ijma, Qiyas, Istihsan & Maslahah Mursalah',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11is2301', 'What are the four primary consensus-backed sources of Islamic law (*Usul al-Fiqh*) recognized in Sunni methodology?', ['Quran, Sunnah, Ijma (Consensus), and Qiyas (Analogical deduction)', 'Quran, Hadith, Royal decrees, and Local customs', 'Tafsir, Seerah, Arabic grammar, and Caliph letters', 'Fiqh manuals, Roman law, Persian customs, and Treaties'], 0, 30),
+      q('c11is2302', 'What is *Ijma* (Consensus) in Islamic legal theory and why is it legally binding?', ['The unanimous agreement of qualified Muslim jurists (*Mujtahidun*) of a given era on a legal ruling, protected from error by prophetic tradition', 'A majority vote among general citizens', 'An agreement between two trading partners', 'A royal decree by a caliph'], 0, 30),
+      q('c11is2303', 'What is *Qiyas* (Analogical Deduction) and what are its four essential pillars (*Arkan*)?', ['Extending a legal ruling from an original text case (*Asl*) to a new case (*Far’*) based on a shared effective legal cause (*‘Illah*), guided by the original ruling (*Hukm*)', 'Guessing moral values without evidence', 'Following personal desires', 'Translating foreign laws'], 0, 30),
+      q('c11is2304', 'What is *Istihsan* (Juristic Preference), prominently employed in the Hanafi school of jurisprudence?', ['Departing from a strict apparent analogy in favor of an alternate ruling justified by a stronger evidence of public equity or necessity', 'Following dreams or mystical visions', 'Voting by show of hands in court', 'Applying pre-Islamic tribal vendettas'], 0, 30),
+      q('c11is2305', 'What is *Maslahah Mursalah* (Unrestricted Public Interest / Welfare) championed especially in the Maliki school?', ['Deriving a legal ruling to secure public welfare or prevent harm in matters where no specific text exists either confirming or forbidding it', 'Enforcing state monopolies on salt', 'Abolishing established religious pillars', 'Adopting foreign judicial codes without scrutiny'], 0, 30),
+      q('c11is2306', 'What is *Urf* (Customary Practice) in Islamic jurisprudence?', ['Recognized social customs and traditions of a society that can form the basis of legal rulings as long as they do not violate clear Islamic texts or principles', 'Unverified folklore and superstitions', 'Royal court ceremonies exclusively', 'A tax levied on maritime cargo'], 0, 30),
+      q('c11is2307', 'What is *Sadd al-Dara’i* (Blocking the Means) in legal methodology?', ['Prohibiting a lawful action that normally serves as a direct pathway or instrument leading to an unlawful outcome or major harm', 'Opening doors for trade', 'Building bridges across rivers', 'Closing mosques at night'], 0, 30),
+      q('c11is2308', 'What is *Istishab* (Presumption of Continuity)?', ['The legal principle that a previously established state or rule is presumed to remain valid and continuing unless definitive evidence proves otherwise', 'Creating brand new laws daily', 'Forgetting past agreements', 'Canceling all contracts'], 0, 30),
+      q('c11is2309', 'What did the Prophet Muhammad (PBUH) say to Mu’adh ibn Jabal regarding how he should judge cases in Yemen?', ['"By the Book of Allah; if not found, by the Sunnah of His Messenger; if not found, by exerting my own scholarly reasoning (*ajtahidu ra’yi*)"', 'By consulting the local Persian governor only', 'By casting lots with arrows', 'By following whichever party paid higher fees'], 0, 30),
+      q('c11is2310', 'What is the purpose of *Ijtihad* (independent scholarly exertion) in a dynamic society?', ['To derive contemporary legal answers to evolving civilizational, scientific, and social questions while anchoring them firmly in foundational Shariah principles', 'To rewrite the Quranic text', 'To abolish all previous jurisprudence', 'To invent new pillars of faith'], 0, 30),
+    ],
+  },
+
+  // 20. Islamic Studies 24
+  {
+    id: 'c11-isl-24',
+    title: 'Islamic Family Law: Marriage Contracts, Mahr, Custody & Inheritance Rules',
+    grade: 11,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c11is2401', 'How is marriage (*Nikah*) defined fundamentally in Islamic jurisprudence (*Fiqh*)?', ['A solemn, sacred civil and legal contract based on mutual consent, offer (*Ijab*), acceptance (*Qabul*), witnesses, and dower (*Mahr*)', 'A sacrament performed exclusively by priests in churches', 'An informal verbal promise with zero witnesses', 'A temporary commercial lease'], 0, 30),
+      q('c11is2402', 'What is *Mahr* (Dower) in an Islamic marriage contract?', ['A mandatory financial gift or property given exclusively by the groom to the bride as an unconditional right of financial security and respect', 'A bride-price paid to the bride’s father', 'A wedding party catering fee', 'A tax paid to the state government'], 0, 30),
+      q('c11is2403', 'What are the essential legal pillars (*Arkan*) required for a valid Islamic marriage contract?', ['Mutual consent of bride and groom, presence of witnesses, proposal (*Ijab*), acceptance (*Qabul*), and agreement on Mahr', 'Renting a wedding banquet hall', 'Purchasing gold jewelry', 'Recording marriage in foreign embassies'], 0, 30),
+      q('c11is2404', 'What are the legal rights of a wife regarding her personal property, earnings, and wealth in Islamic family law?', ['Absolute financial independence; a wife retains 100% ownership of her own wealth, earnings, and Mahr, with zero obligation to spend on family upkeep', 'All personal wealth transfers to husband upon marriage', 'Wife cannot own real estate', 'Husband controls all personal bank accounts'], 0, 30),
+      q('c11is2405', 'What is the legal framework governing *Hadanah* (child custody and care) after a divorce or marital separation in Islamic law?', ['The mother has primary custody rights (*Hadanah*) during early childhood as long as she is able and fit, while the father remains legally responsible for financial maintenance (*Nafaqah*)', 'Father takes all custody automatically', 'Children are placed in state orphanages', 'Grandparents decide custody via lottery'], 0, 30),
+      q('c11is2406', 'What is *Khula* in Islamic family law?', ['A divorce initiated by the wife through mutual agreement where she returns the Mahr (or agreed compensation) to her husband to dissolve the marriage', 'Unilateral divorce by husband without reason', 'A court-ordered annulment due to illness', 'Automatic divorce after one year'], 0, 30),
+      q('c11is2407', 'What is *Talaq* in Islamic jurisprudence?', ['A divorce pronounced by the husband, governed by strict moral rules requiring waiting periods (*Iddah*) and reconciliation efforts', 'Divorce granted only by civil judges', 'An agreement between neighbors', 'A financial penalty'], 0, 30),
+      q('c11is2408', 'What is the *Iddah* (waiting period) required for a divorced or widowed woman before entering a new marriage?', ['A prescribed waiting period (typically three menstrual cycles or four months and ten days for widows) to verify absence of pregnancy and mourn', 'Zero waiting period', 'Exactly 5 years of solitude', 'Permanent prohibition of remarriage'], 0, 30),
+      q('c11is2409', 'How does the Quranic system of inheritance (*Al-Faraid*, Surah An-Nisa) distribute shares among surviving relatives?', ['Mandates fixed proportional shares to multiple designated family members (daughters, sons, wives, husbands, mothers, fathers), preventing primogeniture monopolies', 'Leaves 100% of estate to the eldest son', 'Bans female relatives from inheriting', 'Donates all wealth to charity automatically'], 0, 30),
+      q('c11is2410', 'What moral ethos does the Quran emphasize for spouses in Surah Ar-Rum (30:21) regarding marriage?', ['"And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy (*Mawaddah wa Rahmah*)', 'Marriage is a battlefield of wits', 'Spouses must maintain separate financial budgets', 'Love is irrelevant in marriage contracts'], 0, 30),
+    ],
+  },
+
+  // ==========================================
+  // CLASS 12: QUIZZES (20)
+  // ==========================================
+
+  // 21. Maths 23
+  {
+    id: 'c12-math-23',
+    title: 'Integral Calculus Applications: Volumes of Revolution & Arc Length',
+    grade: 12,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c12ma2301', 'What is the formula for calculating the volume V of a solid of revolution formed by rotating the curve y = f(x) around the x-axis from x = a to x = b (Disk Method)?', ['V = π ∫[a to b] [f(x)]² dx', 'V = 2π ∫[a to b] x f(x) dx', 'V = ∫[a to b] f(x) dx', 'V = π ∫[a to b] f(x) dx'], 0, 30),
+      q('c12ma2302', 'What is the formula for calculating the volume of revolution using the Cylindrical Shell Method around the y-axis?', ['V = 2π ∫[a to b] x · f(x) dx', 'V = π ∫[a to b] [f(x)]² dx', 'V = 2π ∫[a to b] [f(x)]² dx', 'V = ∫[a to b] x² dx'], 0, 30),
+      q('c12ma2303', 'What is the formula for the arc length s of a smooth curve y = f(x) from x = a to x = b?', ['s = ∫[a to b] √(1 + [f\'(x)]²) dx', 's = ∫[a to b] (1 + f\'(x)) dx', 's = 2π ∫[a to b] f(x) dx', 's = ∫[a to b] √(1 - [f\'(x)]²) dx'], 0, 30),
+      q('c12ma2304', 'What is the surface area S of a solid of revolution generated by rotating y = f(x) (where f(x) ≥ 0) about the x-axis from a to b?', ['S = 2π ∫[a to b] f(x) √(1 + [f\'(x)]²) dx', 'S = π ∫[a to b] [f(x)]² dx', 'S = 2π ∫[a to b] x f(x) dx', 'S = ∫[a to b] √(1 + f\'(x)) dx'], 0, 30),
+      q('c12ma2305', 'What is the volume of a sphere of radius R derived using the disk method (rotating y = √(R² - x²) around the x-axis)?', ['(4/3) π R³', '(4/3) π R²', '2 π R³', 'π R³ / 3'], 0, 30),
+      q('c12ma2306', 'What is the arc length of the straight line y = mx + c from x = 0 to x = L?', ['L √(1 + m²)', 'L · m', '√(L² + c²)', 'L / (1 + m)'], 0, 30),
+      q('c12ma2307', 'When is the washer method used instead of the disk method for volumes of revolution?', ['When finding the volume of a hollow solid generated by rotating the region between two curves f(x) and g(x)', 'When rotating around the origin point only', 'When curves intersect at infinity', 'When calculating surface area'], 0, 30),
+      q('c12ma2308', 'What is the formula for arc length of a parametric curve given by x = x(t) and y = y(t) from t₁ to t₂?', ['s = ∫[t₁ to t₂] √([dx/dt]² + [dy/dt]²) dt', 's = ∫[t₁ to t₂] ([dx/dt] + [dy/dt]) dt', 's = 2π ∫[t₁ to t₂] x(t) dt', 's = ∫[t₁ to t₂] [x(t) · y(t)] dt'], 0, 30),
+      q('c12ma2309', 'What is the volume of a right circular cone of radius R and height h derived via integration?', ['(1/3) π R² h', 'π R² h', '(4/3) π R² h', '(1/2) π R h²'], 0, 30),
+      q('c12ma2310', 'Why does the arc length formula contain the square root term √(1 + [dy/dx]²)?', ['Derives directly from the Pythagorean theorem applied to an infinitesimal hypotenuse ds = √(dx² + dy²)', 'Derived from Newton’s second law', 'Represents polar angle conversion', 'Ensures volume equals zero'], 0, 30),
+    ],
+  },
+
+  // 22. Maths 24
+  {
+    id: 'c12-math-24',
+    title: 'Linear Algebra: Eigenvalues, Eigenvectors & Diagonalization of Matrices',
+    grade: 12,
+    subject: 'Maths',
+    isBuiltIn: true,
+    questions: [
+      q('c12ma2401', 'What is the defining matrix equation for an eigenvalue λ and corresponding eigenvector v of a square matrix A?', ['A v = λ v (where v ≠ 0)', 'A + v = λ v', 'A v = λ + v', 'det(A - λ) = 0'], 0, 30),
+      q('c12ma2402', 'How is the Characteristic Equation of a square matrix A solved to find its eigenvalues λ?', ['det(A - λI) = 0', 'trace(A) = λ', 'A v = 0', 'det(A) = λ²'], 0, 30),
+      q('c12ma2403', 'What is the "Trace" of a square matrix A, and how does it relate to its eigenvalues?', ['The sum of the main diagonal elements, which equals the sum of all eigenvalues (Tr(A) = ∑ λᵢ)', 'The determinant of the matrix', 'The product of all eigenvalues', 'The number of rows'], 0, 30),
+      q('c12ma2404', 'How does the Determinant of a square matrix A relate to its eigenvalues λᵢ?', ['det(A) equals the product of all its eigenvalues (det(A) = ∏ λᵢ)', 'det(A) equals the sum of eigenvalues', 'det(A) equals trace(A)', 'det(A) is always zero for matrices with eigenvalues'], 0, 30),
+      q('c12ma2405', 'What does it mean for a square matrix A of size n × n to be "diagonalizable"?', ['A can be factored as P D P⁻¹, where D is a diagonal matrix of eigenvalues and P is formed by eigenvectors', 'A contains only zero elements', 'A has no eigenvalues', 'A is symmetric'], 0, 30),
+      q('c12ma2406', 'What condition guarantees that an n × n matrix is guaranteed to be diagonalizable?', ['Having n distinct (non-repeated) eigenvalues', 'Having zero determinant', 'Having all eigenvalues equal to zero', 'Being a non-square matrix'], 0, 30),
+      q('c12ma2407', 'What are the eigenvalues of any triangular matrix (upper or lower triangular)?', ['The entries along its main diagonal', 'Zeros everywhere', 'The matrix determinant', 'One for each row'], 0, 30),
+      q('c12ma2408', 'What is an "orthogonal matrix" Q?', ['A square matrix whose columns and rows are orthonormal vectors, satisfying Q⁻¹ = Qᵀ', 'A matrix with zero determinant', 'A matrix where Q = -Q', 'A diagonal matrix with 1s and 0s'], 0, 30),
+      q('c12ma2409', 'What important spectral property do real symmetric matrices (A = Aᵀ) possess regarding their eigenvectors?', ['Eigenvectors corresponding to distinct eigenvalues are mutually orthogonal', 'All eigenvalues are strictly complex numbers', 'Eigenvectors are always parallel', 'Determinant is always zero'], 0, 30),
+      q('c12ma2410', 'What is the Cayley-Hamilton Theorem in linear algebra?', ['Every square matrix satisfies its own characteristic equation (substituting matrix A into its characteristic polynomial yields the zero matrix)', 'Every matrix is diagonalizable', 'Eigenvalues are always real', 'Determinants are additive'], 0, 30),
+    ],
+  },
+
+  // 23. Physics 23
+  {
+    id: 'c12-phys-23',
+    title: 'Quantum Mechanics: Wave-Particle Duality, de Broglie Wavelength & Uncertainty Principle',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ph2301', 'What is the de Broglie wavelength formula λ associated with any moving material particle of mass m and momentum p?', ['λ = h / p = h / (mv)', 'λ = h · p', 'λ = p / h', 'λ = m c² / h'], 0, 30),
+      q('c12ph2302', 'What famous experiment by Davisson and Germer in 1927 provided definitive experimental proof of de Broglie’s matter waves?', ['Electron diffraction by a nickel crystal lattice', 'Photoelectric effect', 'Alpha particle scattering', 'Oil drop charge measurement'], 0, 30),
+      q('c12ph2303', 'What does Werner Heisenberg’s Uncertainty Principle state regarding position (x) and momentum (p)?', ['Δx · Δp ≥ ℏ / 2 (it is impossible to simultaneously measure precise position and momentum with arbitrary accuracy)', 'Δx · Δp = 0', 'Position and momentum can be known with infinite precision', 'Energy and time have zero uncertainty'], 0, 30),
+      q('c12ph2304', 'What is the energy-time Heisenberg uncertainty relation?', ['ΔE · Δt ≥ ℏ / 2', 'ΔE · Δt = 0', 'E = m c²', 'ΔE / Δt = h'], 0, 30),
+      q('c12ph2305', 'What is the physical interpretation of the square of the wave function (|Ψ|²) in quantum mechanics (Max Born rule)?', ['Represents the probability density of finding a quantum particle at a given spatial location', 'Represents the physical mass of the particle', 'Represents total electric charge', 'Represents wave frequency'], 0, 30),
+      q('c12ph2306', 'What is Erwin Schrödinger’s time-independent wave equation for a quantum state Ψ of energy E?', ['Ĥ Ψ = E Ψ (Hamiltonian operator acting on wave function equals energy eigenvalue times wave function)', 'F = ma', 'P V = nRT', '∇ · B = 0'], 0, 30),
+      q('c12ph2307', 'Why do macroscopic objects (like a baseball or car) not exhibit observable quantum wave interference effects?', ['Their de Broglie wavelength is unimaginably minuscule (far smaller than atomic diameters) due to large macroscopic mass m', 'Macroscopic objects have zero momentum', 'Plank’s constant is zero for macroscopic items', 'Air resistance destroys wave properties'], 0, 30),
+      q('c12ph2308', 'What is quantum tunneling?', ['The quantum mechanical phenomenon where a particle penetrates through a potential energy barrier higher than its kinetic energy', 'Particle reflection from a mirror', 'Radioactive alpha decay inside nuclei', 'Electron capture in atoms'], 0, 30),
+      q('c12ph2309', 'What is a "photon" in quantum electrodynamics?', ['A discrete quantum packet (quanta) of electromagnetic energy and momentum', 'A heavy radioactive nucleus', 'A slow-moving neutron', 'An orbiting atomic electron'], 0, 30),
+      q('c12ph2310', 'What is the reduced Planck constant ℏ (Dirac constant) defined as?', ['ℏ = h / (2π)', 'ℏ = h · 2π', 'ℏ = h²', 'ℏ = h / c'], 0, 30),
+    ],
+  },
+
+  // 24. Physics 24
+  {
+    id: 'c12-phys-24',
+    title: 'Nuclear Physics: Fission Chain Reactions, Critical Mass & Stellar Fusion',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ph2401', 'What happens during the neutron-induced nuclear fission of Uranium-235?', ['A U-235 nucleus captures a thermal neutron, becomes unstable, and splits into two lighter fission fragments, releasing 2-3 neutrons and ~200 MeV', 'Uranium decays into stable lead via alpha emission', 'Uranium fuses with carbon to form gold', 'Neutrons are absorbed without energy release'], 0, 30),
+      q('c12ph2402', 'What is the neutron multiplication factor (k) for a nuclear reactor operating in a steady, self-sustaining critical state?', ['k = 1', 'k > 1', 'k < 1', 'k = 0'], 0, 30),
+      q('c12ph2403', 'What is the role of control rods (made of cadmium or boron) in a nuclear fission reactor?', ['Absorb excess neutrons to regulate power output or rapidly shut down the fission chain reaction', 'Accelerate neutrons to relativistic speeds', 'Produce heavy water moderator', 'Cool the outer containment building'], 0, 30),
+      q('c12ph2404', 'What is the primary energy source powering main-sequence stars like our Sun?', ['Thermonuclear fusion of four protons into one Helium-4 nucleus via the proton-proton (p-p) chain', 'Uranium and plutonium fission chain reactions', 'Chemical combustion of hydrogen gas in oxygen', 'Gravitational contraction alone'], 0, 30),
+      q('c12ph2405', 'Why are extremely high temperatures (millions of Kelvin) required to initiate thermonuclear fusion in stars?', ['To provide atomic nuclei with enough kinetic energy to overcome electrostatic Coulomb repulsion between positive charges', 'To freeze electrons into atomic shells', 'To break strong nuclear forces into gravity', 'To cool the stellar core'], 0, 30),
+      q('c12ph2406', 'What is the "mass defect" (Δm) related to the enormous energy (Q) released in nuclear reactions by Einstein’s equation?', ['Q = Δm · c²', 'Q = Δm / c²', 'Q = (1/2) Δm c', 'Q = Δm² c'], 0, 30),
+      q('c12ph2407', 'Why is Iron-56 (⁵⁶Fe) the endpoint of energy-releasing stellar fusion?', ['It has the highest binding energy per nucleon; fusing elements heavier than iron consumes energy rather than releasing it', 'Iron has zero neutrons', 'Iron cannot exist in star cores', 'Iron is chemically inert'], 0, 30),
+      q('c12ph2408', 'What is the purpose of a moderator (such as graphite or heavy water D₂O) in a nuclear reactor?', ['Slows down fast fission neutrons to thermal speeds so they can be captured efficiently by U-235', 'Absorbs all neutrons instantly', 'Shields workers from gamma rays', 'Generates electrical voltage'], 0, 30),
+      q('c12ph2409', 'What is "critical mass" in nuclear physics?', ['The minimum mass of fissile material required to sustain a self-sustaining nuclear chain reaction', 'The maximum mass a star can reach before exploding', 'The mass of an electron', 'The mass of radioactive waste'], 0, 30),
+      q('c12ph2410', 'What is the main advantage of controlled nuclear fusion over fission as a future energy source?', ['Abundant fuel supply (deuterium from seawater), no long-lived radioactive nuclear waste, and inherent safety against runaway meltdowns', 'Fusion requires zero temperature', 'Fusion produces pure gold', 'Fusion works at room temperature in glass beakers'], 0, 30),
+    ],
+  },
+
+  // 25. Chemistry 23
+  {
+    id: 'c12-chem-23',
+    title: 'Advanced Organic Synthesis: Grignard Reagents, Aldol Condensations & Cannizzaro Reaction',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ch2301', 'How is a Grignard Reagent (organomagnesium halide, R-Mg-X) synthesized?', ['Reaction of an alkyl or aryl halide with metallic magnesium in dry ether solvent', 'Reaction of alcohol with sulfuric acid', 'Reduction of nitrobenzene with Sn/HCl', 'Oxidation of alkenes with KMnO₄'], 0, 30),
+      q('c12ch2302', 'Why must all glassware and solvents be strictly anhydrous (moisture-free) when preparing and using Grignard reagents?', ['Grignard reagents are extremely strong carbanion nucleophiles that react violently and decompose instantly in the presence of water to form alkanes', 'Water turns Grignard reagents into solid gold', 'Moisture accelerates catalyst melting', 'Water causes polymerization'], 0, 30),
+      q('c12ch2303', 'What organic product is formed when a Grignard reagent reacts with carbon dioxide (CO₂) followed by acidic hydrolysis?', ['Carboxylic acid (R-COOH)', 'Primary alcohol', 'Ketone', 'Ether'], 0, 30),
+      q('c12ch2304', 'What type of carbonyl compounds undergo the Aldol Condensation reaction in the presence of dilute alkali?', ['Aldehydes or ketones possessing at least one alpha-hydrogen atom (α-H)', 'Aldehydes with zero alpha hydrogens', 'Tertiary alkyl halides', 'Carboxylic acid esters'], 0, 30),
+      q('c12ch2305', 'What is the Cannizzaro Reaction, and which aldehydes undergo it?', ['Disproportionation reaction of aldehydes lacking alpha-hydrogen atoms (e.g., formaldehyde, benzaldehyde) treated with concentrated alkali', 'Addition of Grignard reagents to alkenes', 'Reduction of nitro groups to amines', 'Esterification of carboxylic acids'], 0, 30),
+      q('c12ch2306', 'What two products are formed when benzaldehyde undergoes the Cannizzaro reaction with concentrated NaOH?', ['Benzyl alcohol and sodium benzoate', 'Phenol and benzoic acid', 'Methane and carbon dioxide', 'Acetone and ethanol'], 0, 30),
+      q('c12ch2307', 'What is formed when formaldehyde (methanal) reacts with a Grignard reagent followed by hydrolysis?', ['Primary alcohol (R-CH₂-OH)', 'Secondary alcohol', 'Tertiary alcohol', 'Carboxylic acid'], 0, 30),
+      q('c12ch2308', 'What type of alcohol is synthesized when a Grignard reagent reacts with a ketone (e.g., acetone)?', ['Tertiary alcohol', 'Primary alcohol', 'Secondary alcohol', 'Phenol'], 0, 30),
+      q('c12ch2309', 'What is the Clemmensen Reduction used for in organic synthesis?', ['Reduction of aldehyde or ketone carbonyl groups (>C=O) into methylene groups (-CH₂-) using zinc-amalgam and concentrated HCl', 'Oxidation of alcohols to acids', 'Nitration of benzene rings', 'Hydrolysis of nitriles'], 0, 30),
+      q('c12ch2310', 'What is the Wolff-Kishner Reduction?', ['Reduction of carbonyl groups (>C=O) to methylene (-CH₂-) using hydrazine (NH₂NH₂) and strong base KOH at high temperature', 'Reduction using zinc amalgam and HCl', 'Catalytic hydrogenation with platinum', 'Oxidation with chromic acid'], 0, 30),
+    ],
+  },
+
+  // 26. Chemistry 24
+  {
+    id: 'c12-chem-24',
+    title: 'Spectroscopy & Structure Elucidation: IR, UV-Vis & NMR Spectroscopy',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12ch2401', 'What molecular transition does Infrared (IR) spectroscopy induce in organic molecules?', ['Vibrational transitions of chemical bonds (stretching and bending modes)', 'Electronic energy level transitions', 'Nuclear spin spin-flip alignment', 'Inner core shell ionization'], 0, 30),
+      q('c12ch2402', 'In an IR spectrum, what sharp, prominent absorption band is typically observed around 1700–1750 cm⁻¹?', ['Carbonyl stretch (>C=O in aldehydes, ketones, esters, acids)', 'O-H hydroxyl stretch', 'C-H aliphatic stretch', 'N-H amine stretch'], 0, 30),
+      q('c12ch2403', 'What region of an IR spectrum (below 1500 cm⁻¹) contains complex, unique absorption patterns characteristic of the entire molecule?', ['Fingerprint region', 'Carbonyl region', 'Aromatic region', 'UV absorption band'], 0, 30),
+      q('c12ch2404', 'What molecular transition is probed by Ultraviolet-Visible (UV-Vis) spectroscopy?', ['Electronic transitions of valence electrons between molecular orbitals (e.g., π → π* and n → π*)', 'Nuclear spin resonance', 'Bond stretching vibrations', 'Molecular rotational tumbling'], 0, 30),
+      q('c12ch2405', 'What physical property does Proton Nuclear Magnetic Resonance (¹H-NMR) spectroscopy reveal about an organic molecule?', ['The chemical environment, number, and neighboring connectivity of hydrogen atoms (protons) in the molecule', 'The molecular weight of the compound', 'The elemental melting point', 'The boiling point in vacuum'], 0, 30),
+      q('c12ch2406', 'What is "chemical shift" (δ) in NMR spectroscopy measured in?', ['Parts per million (ppm) relative to TMS (tetramethylsilane) reference standard', 'Hertz (Hz)', 'Nanometers (nm)', 'Inverse centimeters (cm⁻¹)'], 0, 30),
+      q('c12ch2407', 'What is "spin-spin splitting" (multiplicity) in ¹H-NMR spectroscopy caused by?', ['Interaction between neighboring non-equivalent proton spins following the (n + 1) rule', 'Instrument magnetic field drift', 'Solvent impurity peaks', 'Vibrational bond stretching'], 0, 30),
+      q('c12ch2408', 'According to the (n + 1) rule in ¹H-NMR, what splitting pattern is observed for a proton flanked by n equivalent neighboring protons?', ['A multiplet of (n + 1) peaks (e.g., triplet for n = 2)', 'A singlet of n peaks', 'Exactly n peaks', '2n peaks'], 0, 30),
+      q('c12ch2409', 'What information does Mass Spectrometry (MS) provide for structure elucidation?', ['The molecular ion mass-to-charge ratio (m/z) giving molecular weight and structural fragmentation patterns', 'Infrared vibrational frequencies', 'Nuclear spin energy levels', 'Optical rotation angles'], 0, 30),
+      q('c12ch2410', 'Why is Tetramethylsilane (TMS) used as the universal internal reference standard (δ = 0.00 ppm) in NMR spectroscopy?', ['TMS is chemically inert, volatile, miscible with organic solvents, and its 12 equivalent protons produce a single sharp peak upfield from almost all other organic protons', 'TMS is radioactive and toxic', 'TMS absorbs UV light strongly', 'TMS has zero protons'], 0, 30),
+    ],
+  },
+
+  // 7. Biology 23
+  {
+    id: 'c12-bio-23',
+    title: 'Molecular Genetics: DNA Replication, Transcription, Translation & Operon Control',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12bi2301', 'What enzyme is responsible for synthesizing new DNA strands during semi-conservative DNA replication by adding deoxyribonucleotides to the 3\' end?', ['DNA polymerase', 'RNA polymerase', 'DNA ligase', 'Helicase'], 0, 30),
+      q('c12bi2302', 'Why is DNA replication described as "semi-conservative" (proven by Meselson and Stahl)?', ['Each newly synthesized DNA molecule consists of one original parental strand and one newly synthesized daughter strand', 'Both strands are entirely brand new', 'Parental strands are completely degraded', 'DNA replicates without enzymes'], 0, 30),
+      q('c12bi2303', 'What enzyme unwinds and unzips the double-helix DNA template strands at replication forks by breaking hydrogen bonds?', ['DNA helicase', 'DNA polymerase III', 'Topoisomerase', 'DNA primase'], 0, 30),
+      q('c12bi2304', 'What are the short discontinuous DNA segments synthesized on the lagging strand during DNA replication called?', ['Okazaki fragments', 'Primer strands', 'Codon segments', 'Introns'], 0, 30),
+      q('c12bi2305', 'What is the cellular process of "transcription"?', ['Synthesis of a single-stranded messenger RNA (mRNA) copy from a DNA template strand by RNA polymerase', 'Translation of mRNA into protein at ribosomes', 'Duplication of entire genome', 'Repair of UV-damaged DNA'], 0, 30),
+      q('c12bi2306', 'What is "translation" in molecular protein synthesis?', ['Decoding the mRNA codon sequence by ribosomes and transfer RNAs (tRNAs) to synthesize a polypeptide chain of amino acids', 'Transcription of DNA into RNA in nucleus', 'Replication of plasmid DNA', 'Hydrolysis of proteins in stomach'], 0, 30),
+      q('c12bi2307', 'What is a "codon" in the genetic code, and how many nucleotides comprise it?', ['A triplet sequence of 3 nucleotides on mRNA that specifies a single amino acid or stop signal', 'A single nucleotide pair', 'A sequence of 4 amino acids', 'A ribosomal protein subunit'], 0, 30),
+      q('c12bi2308', 'What is the function of the Lac Operon in prokaryotic (E. coli) gene regulation?', ['An inducible operon that controls the metabolism of lactose, expressed only when lactose is present and glucose is absent', 'A repressible operon synthesizing tryptophan', 'A viral replication cycle', 'A DNA repair enzyme system'], 0, 30),
+      q('c12bi2309', 'What is the role of the "repressor protein" in the lac operon system when lactose is absent?', ['Binds to the operator region to block RNA polymerase from transcribing lactose metabolism genes', 'Activates transcription instantly', 'Degrades mRNA molecules', 'Replicates plasmid loops'], 0, 30),
+      q('c12bi2310', 'What is the start codon that initiates protein translation in nearly all mRNA transcripts, encoding Methionine?', ['AUG', 'UAA', 'UAG', 'UGG'], 0, 30),
+    ],
+  },
+
+  // 8. Biology 24
+  {
+    id: 'c12-bio-24',
+    title: 'Immunology & Biotechnology: PCR, CRISPR-Cas9 Recombinant DNA & Monoclonal Antibodies',
+    grade: 12,
+    subject: 'Science',
+    isBuiltIn: true,
+    questions: [
+      q('c12bi2401', 'What does the Polymerase Chain Reaction (PCR) technique accomplish in molecular biology?', ['Rapidly amplifies millions to billions of copies of a specific targeted DNA sequence in vitro via thermal cycling', 'Sequences entire genomes overnight', 'Translates mRNA into artificial proteins', 'Cuts cellular membranes'], 0, 30),
+      q('c12bi2402', 'Why is *Taq* polymerase used in standard PCR amplification instead of human DNA polymerase?', ['Taq polymerase is a heat-stable enzyme isolated from thermophilic bacteria (*Thermus aquaticus*) that withstands 95°C denaturation temperatures without denaturing', 'Taq polymerase is cheaper to manufacture', 'Taq polymerase operates inside human blood cells', 'Taq polymerase requires zero primers'], 0, 30),
+      q('c12bi2403', 'What are the three core temperature steps in each thermal cycling loop of PCR?', ['Denaturation (~95°C) → Annealing (~55°C) → Extension (~72°C)', 'Freezing (0°C) → Boiling (100°C) → Filtering (25°C)', 'Centrifugation → Electrophoresis → Ligation', 'Transcription → Translation → Cleavage'], 0, 30),
+      q('c12bi2404', 'What is the CRISPR-Cas9 system derived from in nature, and how is it utilized in biotechnology?', ['An adaptive bacterial immune system adapted as a revolutionary tool for precise gene editing and targeted DNA cleavage', 'A viral vaccine production method', 'A bacterial fermentation tank', 'A microscope imaging lens'], 0, 30),
+      q('c12bi2405', 'What is the function of the "guide RNA" (gRNA) in the CRISPR-Cas9 gene editing complex?', ['Locates and binds to a specific complementary target DNA sequence, directing the Cas9 endonuclease enzyme to make a double-strand cut at that exact site', 'Synthesizes new amino acid chains', 'Repairs broken cell walls', 'Destroys unwanted RNA molecules'], 0, 30),
+      q('c12bi2406', 'What are "monoclonal antibodies" (mAbs)?', ['Identical laboratory-produced antibody molecules engineered from a single B-cell clone to bind to one specific unique antigen epitope', 'Antibodies produced naturally during viral colds', 'Polyclonal serum from animal blood', 'Enzymes digesting bacterial walls'], 0, 30),
+      q('c12bi2407', 'What is recombinant DNA technology?', ['Laboratory techniques joining together DNA molecules from different biological sources (often using plasmid vectors) to create transgenic organisms or express recombinant proteins', 'Natural sexual reproduction in plants', 'Spontaneous mutation of genes', 'Chemical synthesis of plastic polymers'], 0, 30),
+      q('c12bi2408', 'What is the function of "restriction endonucleases" (restriction enzymes) in genetic engineering?', ['Enzymes that recognize and cleave double-stranded DNA at specific palindromic recognition nucleotide sequences', 'Enzymes that glue DNA strands together', 'Proteins that synthesize ATP', 'Lipids forming cell membranes'], 0, 30),
+      q('c12bi2409', 'What enzyme is used in recombinant DNA technology to covalently seal and ligate DNA fragments together (e.g., inserting gene into plasmid)?', ['DNA ligase', 'DNA polymerase', 'RNA transcriptase', 'Helicase'], 0, 30),
+      q('c12bi2410', 'What is "electrophoresis" (agarose gel electrophoresis) used for in molecular laboratories?', ['Separating DNA, RNA, or protein molecules based on size and electrical charge by applying an electric field through a gel matrix', 'Amplifying DNA strands via thermal cycling', 'Staining chromosomes under microscopes', 'Measuring cellular respiration rates'], 0, 30),
+    ],
+  },
+
+  // 9. English 23
+  {
+    id: 'c12-eng-23',
+    title: 'Post-Colonial Literature: Diaspora, Hybridity & Cultural Identity',
+    grade: 12,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c12en2301', 'What is "diaspora" in post-colonial literary and cultural studies?', ['The voluntary or forced dispersion of people from their original homeland to multiple foreign countries, shaping dual loyalties and rootlessness', 'The political colonization of foreign territories', 'The translation of classical texts', 'The industrial migration from farms to cities'], 0, 30),
+      q('c12en2302', 'What does the post-colonial concept of "hybridity" (associated with Homi Bhabha) denote?', ['The cross-pollination and blending of cultures, languages, and identities resulting from colonial contact, creating new syncretic cultural forms', 'Pure, unmixed racial lineage', 'Strict adherence to Victorian traditions', 'Banning foreign loanwords'], 0, 30),
+      q('c12en2303', 'Which Indian-born British author wrote *The Satanic Verses* and *Midnight’s Children*, exploring diaspora, migration, and fractured identity?', ['Salman Rushdie', 'V.S. Naipaul', 'Hanif Kureishi', 'Amitav Ghosh'], 0, 30),
+      q('c12en2304', 'Which Trinidadian-British Nobel laureate wrote *A House for Mr Biswas* and *The Enigma of Arrival*, examining post-colonial displacement and homelessness?', ['V.S. Naipaul', 'Derek Carribean', 'C.L.R. James', 'Michael Ondaatje'], 0, 30),
+      q('c12en2305', 'What is "othering" in post-colonial literary critique (derived from Edward Said’s *Orientalism*)?', ['The discursive process by which the dominant imperial culture constructs colonized populations as exotic, inferior, or alien ("the Other")', 'Treating everyone as equal citizens', 'Translating foreign novels', 'Promoting intercultural dialogue'], 0, 30),
+      q('c12en2306', 'What was Edward Said’s thesis in his groundbreaking 1978 book *Orientalism*?', ['Western academic and literary scholarship constructed patronizing, distorted fictional stereotypes of the Middle East and Asia to justify imperial domination', 'Eastern literature is superior to Western poetry', 'Orientals conquered Europe in 1945', 'Geography has no political impact'], 0, 30),
+      q('c12en2307', 'Which Nigerian author wrote *Things Fall Apart* to counter Eurocentric colonial depictions by portraying traditional Igbo society before British intrusion?', ['Chinua Achebe', 'Wole Soyinka', 'Ngũgĩ wa Thiong’o', 'Chimamanda Ngozi Adichie'], 0, 30),
+      q('c12en2308', 'What is "unhomeliness" (*Unheimlich*) in post-colonial diasporic literature (as analyzed by Bhabha)?', ['The psychological state of the displaced migrant caught between the private domestic sphere and public cultural displacement, feeling at home nowhere', 'Living in a modern hotel room', 'Traveling on international flights', 'Being locked out of a house'], 0, 30),
+      q('c12en2309', 'Why do post-colonial authors often subvert and write back to canonical English texts (e.g., Jean Rhys writing *Wide Sargasso Sea* in response to *Jane Eyre*)?', ['To challenge imperial narratives, give voice to marginalized silenced characters, and re-examine colonial history from the perspective of the colonized', 'To copy Victorian grammar rules', 'To make novels shorter', 'To avoid copyright lawsuits'], 0, 30),
+      q('c12en2310', 'What is "ambivalence" in post-colonial theory regarding the relationship between colonizer and colonized?', ['The complex mixture of attraction and repulsion, complicity and resistance that characterizes colonial interaction', 'Complete hatred without exception', 'Unconditional admiration for empires', 'Indifference to political events'], 0, 30),
+    ],
+  },
+
+  // 10. English 24
+  {
+    id: 'c12-eng-24',
+    title: 'Applied Linguistics: Sociolinguistic Variation, Pragmatics & Discourse Analysis',
+    grade: 12,
+    subject: 'English',
+    isBuiltIn: true,
+    questions: [
+      q('c12en2401', 'What is "applied linguistics" as an academic discipline?', ['The theoretical and empirical investigation of real-world problems in which language is a central issue (e.g., language teaching, translation, speech pathology, literacy)', 'Studying ancient Latin conjugation tables', 'Writing fictional novels and poetry', 'Repairing computer translation software'], 0, 30),
+      q('c12en2402', 'What is "sociolinguistic variation"?', ['How language use varies across social variables such as social class, age, gender, ethnicity, and speech style/register', 'Dialects spoken on distant planets', 'Spelling mistakes in student essays', 'Foreign accent acquisition'], 0, 30),
+      q('c12en2403', 'What is "discourse analysis" in linguistics?', ['The study of language beyond the sentence boundary—analyzing how larger spoken or written texts and conversations are structured and achieve coherence in context', 'Analyzing individual word spellings', 'Translating phonemes into IPA symbols', 'Checking grammar in single sentences'], 0, 30),
+      q('c12en2404', 'What are "speech acts" (illocutionary acts) in pragmatics (J.L. Austin and John Searle)?', ['Actions performed via utterances, such as promising, apologizing, warning, requesting, or declaring', 'Grammatical noun phrases', 'Acoustic sound waves', 'Theater stage directions'], 0, 30),
+      q('c12en2405', 'What are Grice’s "Cooperative Principle" maxims in conversational pragmatics?', ['Quantity, Quality, Relation, and Manner', 'Subject, Verb, Object, and Modifier', 'Phoneme, Morpheme, Syntax, and Semantics', 'Ethos, Pathos, Logos, and Kairos'], 0, 30),
+      q('c12en2406', 'What is "conversational implicature" (Paul Grice)?', ['An implied meaning that is communicated indirectly without being explicitly stated in the literal words', 'A direct dictionary definition', 'A grammatical syntax error', 'A spoken stutter'], 0, 30),
+      q('c12en2407', 'What is "second language acquisition" (SLA) research focused on?', ['Investigating how humans learn an additional language after their native mother tongue, examining cognitive processes, fossilization, and interlanguage', 'Teaching children how to read their native ABCs', 'Translating ancient hieroglyphics', 'Building artificial computer chatbots'], 0, 30),
+      q('c12en2408', 'What is "interlanguage" in second language acquisition (Larry Selinker)?', ['The linguistic system constructed by a second language learner that contains elements from both the native language and the target language', 'A bilingual dictionary', 'An international diplomatic language', 'Computer machine code'], 0, 30),
+      q('c12en2409', 'What is "corpus linguistics" in modern applied language study?', ['Using large computerized databases of authentic texts to analyze word frequencies, collocations, and grammatical patterns in real use', 'Studying human anatomy of vocal cords', 'Translating dead languages', 'Collecting handwritten letters'], 0, 30),
+      q('c12en2410', 'Why is pragmatics essential for understanding human communication beyond literal semantics?', ['Words often mean very differently depending on social context, irony, tone, politeness conventions, and speaker intention', 'Grammar rules eliminate all ambiguity', 'Literal semantics is 100% sufficient', 'People always speak literally'], 0, 30),
+    ],
+  },
+
+  // 11. Computer Science 23
+  {
+    id: 'c12-cs-23',
+    title: 'Software Engineering Principles: Agile Methodologies, Design Patterns & Testing',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12cs2301', 'What are the core values of the Agile Manifesto in software engineering?', ['Individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, responding to change over following a plan', 'Strict waterfall milestone documentation over coding', 'Zero customer feedback until final release', 'Rigid adherence to initial design specs for 5 years'], 0, 30),
+      q('c12cs2302', 'What is the "Waterfall" software development lifecycle model?', ['A linear, sequential development approach where each phase (requirements, design, implementation, testing, deployment) must be completed before the next begins', 'An iterative sprint-based agile process', 'Continuous deployment every hour', 'Random coding without planning'], 0, 30),
+      q('c12cs2303', 'What is Test-Driven Development (TDD)?', ['A software development process where automated unit tests are written and failing *before* writing the actual functional code to pass them', 'Testing software only after customer complaints', 'Manual clicking through user interfaces', 'Running security audits after deployment'], 0, 30),
+      q('c12cs2304', 'What is "Continuous Integration / Continuous Deployment" (CI/CD)?', ['Automated pipelines that build, test, and deploy code changes frequently into staging or production environments upon every git commit', 'Manual server updates once per year', 'Shipping software on physical CDs', 'Writing documentation in Word files'], 0, 30),
+      q('c12cs2305', 'What is "technical debt" in software engineering?', ['The implied cost of additional rework caused by choosing an easy, quick, suboptimal code solution now instead of using a proper sustainable design', 'Bank loans taken by tech startups', 'Server hosting bills', 'Copyright licensing fees'], 0, 30),
+      q('c12cs2306', 'What is "Refactoring" in software maintenance?', ['The process of restructuring existing computer code—changing its internal structure—without altering its external observable behavior', 'Rewriting entire applications from scratch in a new language', 'Deleting old log files', 'Adding new feature buttons to GUI'], 0, 30),
+      q('c12cs2307', 'What is the distinction between White-Box Testing and Black-Box Testing?', ['White-box tests internal code logic, paths, and structures; black-box tests software functionality and requirements from the user perspective without seeing internal code', 'White-box is written in white text; black-box in black', 'White-box is manual; black-box is automated', 'There is zero difference'], 0, 30),
+      q('c12cs2308', 'What is "Git" in software version control?', ['A distributed version control system designed to track changes in source code during software development among multiple programmers', 'A cloud database storage server', 'An automated compiler tool', 'A bug tracking ticketing system'], 0, 30),
+      q('c12cs2309', 'What is the purpose of code "Mocking" in unit testing?', ['Replacing complex external dependencies (e.g., databases, APIs, network services) with simulated controlled objects to test components in isolation', 'Insulting inefficient code', 'Translating code into foreign languages', 'Hiding bugs from managers'], 0, 30),
+      q('c12cs2310', 'What does the "O" (Open-Closed Principle) in SOLID object-oriented design state?', ['Software entities should be open for extension, but closed for modification', 'Classes must be opened and modified directly', 'Objects must be open-source', 'Functions must take open parameters'], 0, 30),
+    ],
+  },
+
+  // 12. Computer Science 24
+  {
+    id: 'c12-cs-24',
+    title: 'Distributed Systems: CAP Theorem, Consensus Protocols & Microservices',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12cs2401', 'What does the CAP Theorem state for distributed data stores during network partitions?', ['You can simultaneously guarantee at most two of the three properties: Consistency, Availability, and Partition Tolerance', 'All three properties are guaranteed simultaneously', 'Consistency and availability are impossible', 'Partition tolerance is optional'], 0, 30),
+      q('c12cs2402', 'What is a "Microservices Architecture"?', ['Structuring an application as a collection of loosely coupled, independently deployable, specialized small services communicating over APIs', 'A single monolithic codebase running on one server', 'Writing code using tiny font sizes', 'Microchips installed in computer motherboards'], 0, 30),
+      q('c12cs2403', 'What is "Eventual Consistency" in distributed databases?', ['If no new updates are made, all replicas will eventually converge and return the same consistent value across the cluster over time', 'Data is consistent instantly across all nodes', 'Transactions fail immediately', 'Database tables are never synchronized'], 0, 30),
+      q('c12cs2404', 'What is the Raft Consensus Algorithm used for in distributed clusters?', ['Electing a cluster leader and ensuring distributed log replication across server nodes to achieve fault-tolerant consensus', 'Encrypting web traffic with SSL', 'Routing packets across routers', 'Compressing video streaming data'], 0, 30),
+      q('c12cs2405', 'What is a "Load Balancer" in scalable distributed systems?', ['Distributes incoming network traffic or computational workloads across multiple backend server nodes to prevent overload and ensure high availability', 'Balances power grids during blackouts', 'Weighs server hard drives', 'Regulates internet bandwidth costs'], 0, 30),
+      q('c12cs2406', 'What is "Horizontal Scaling" (scaling out) versus "Vertical Scaling" (scaling up)?', ['Horizontal scaling adds more server machines to a cluster; vertical scaling adds more CPU/RAM resources to a single existing server', 'Horizontal scaling is faster than vertical', 'Vertical scaling adds multiple datacenters', 'There is zero difference'], 0, 30),
+      q('c12cs2407', 'What is "Idempotency" in API design and distributed transactions?', ['An operation that can be applied multiple times without changing the result beyond the initial application (e.g., retrying a failed payment request safely)', 'An operation that executes only once per century', 'An API that requires zero authentication', 'A function that crashes upon retry'], 0, 30),
+      q('c12cs2408', 'What is a "Circuit Breaker" pattern in microservices resilience?', ['Prevents cascading failures by detecting persistent downstream service failures and failing fast without hammering the failing service', 'Shuts off electricity to servers during storms', 'Encrypts database passwords', 'Reboots operating systems'], 0, 30),
+      q('c12cs2409', 'What is "Containerization" using technologies like Docker?', ['Packaging an application together with its entire runtime environment and dependencies into a lightweight, isolated container that runs uniformly anywhere', 'Shipping servers across oceans in metal boxes', 'Compressing files into ZIP archives', 'Encrypting hard drives'], 0, 30),
+      q('c12cs2410', 'What is Kubernetes used for in cloud computing?', ['An open-source container orchestration system for automating deployment, scaling, and management of containerized applications across clusters', 'A database query language', 'A web browser rendering engine', 'A programming language for AI'], 0, 30),
+    ],
+  },
+
+  // 13. Economics 23
+  {
+    id: 'c12-econ-23',
+    title: 'Macroeconomic Theories: Keynesian Multiplier, Phillips Curve & Inflation Dynamics',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12ec2301', 'What does the Keynesian Investment Multiplier (k = 1 / (1 - MPC)) measure?', ['The magnified impact on total national income (GDP) resulting from an initial change in autonomous investment spending', 'The interest rate charged by central banks', 'The national debt growth rate', 'The rate of inflation'], 0, 30),
+      q('c12ec2302', 'What trade-off did the original empirical Phillips Curve (1958) illustrate between inflation and unemployment?', ['An inverse empirical relationship: lower unemployment rates were associated with higher wage inflation rates', 'Inflation and unemployment always move in the exact same direction', 'Zero relationship exists between them', 'Unemployment causes deflation'], 0, 30),
+      q('c12ec2303', 'How did Milton Friedman and Edmund Phelps challenge the traditional Phillips curve in the late 1960s?', ['Argued that the trade-off is temporary and that in the long run the Phillips curve is vertical at the Natural Rate of Unemployment (NAIRU)', 'Proved that inflation is always zero', 'Argued that unemployment does not exist', 'Stated that money supply has no effect on prices'], 0, 30),
+      q('c12ec2304', 'What is "Stagflation" (experienced during the 1970s oil shocks)?', ['An economic condition combining stagnant economic growth (recession), high unemployment, and high inflation simultaneously', 'Rapid growth with zero inflation', 'Deflation and economic boom', 'Stable prices and full employment'], 0, 30),
+      q('c12ec2305', 'What is "Cost-Push Inflation"?', ['Inflation driven by an increase in the cost of wages or raw materials (e.g., oil price spikes), shifting aggregate supply to the left', 'Inflation caused by excessive money printing', 'Inflation caused by consumer spending booms', 'Inflation caused by government tax cuts'], 0, 30),
+      q('c12ec2306', 'What is "Demand-Pull Inflation"?', ['Inflation that occurs when aggregate demand for goods and services outpaces aggregate supply ("too much money chasing too few goods")', 'Inflation caused by rising oil production costs', 'Inflation caused by falling consumer demand', 'Inflation caused by stagnant manufacturing'], 0, 30),
+      q('c12ec2307', 'What is the "Quantity Theory of Money" expressed by the Fisher Equation of Exchange (M · V = P · Y)?', ['States that growth in the money supply (M) multiplied by velocity (V) equals price level (P) multiplied by real output (Y), implying money growth drives inflation', 'States that interest rates determine output', 'Shows government debt equals tax revenue', 'Proves money supply has zero impact on prices'], 0, 30),
+      q('c12ec2308', 'What is "Adaptive Expectations" versus "Rational Expectations"?', ['Adaptive expectations form forecasts based solely on past historical trends; rational expectations use all available economic information including policy announcements and models', 'Adaptive expectations use future models; rational use past data', 'There is zero difference', 'Rational expectations ignore inflation'], 0, 30),
+      q('c12ec2309', 'What is the "Sacrifice Ratio" in monetary policy analysis?', ['The percentage of annual real GDP output (or employment) that must be sacrificed to achieve a 1 percentage point reduction in inflation', 'The ratio of tax cuts to government spending', 'The national debt to GDP ratio', 'The bank reserve requirement percentage'], 0, 30),
+      q('c12ec2310', 'What is "Inflation Targeting" as a modern monetary policy framework used by many central banks?', ['The central bank publicly announces an explicit target inflation rate (e.g., 2% per year) and adjusts interest rates to achieve it', 'Targeting zero unemployment regardless of inflation', 'Fixing the exchange rate to gold', 'Controlling stock market prices'], 0, 30),
+    ],
+  },
+
+  // 14. Economics 24
+  {
+    id: 'c12-econ-24',
+    title: 'Economic Growth Models: Solow-Swan Model & Technological Innovation',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12ec2401', 'What is the foundational neoclassical growth model developed by Robert Solow and Trevor Swan?', ['Examines long-term economic growth via capital accumulation, labor population growth, and technological progress, predicting conditional convergence', 'A model of trade tariffs and quotas', 'A theory of business inventory cycles', 'A model of consumer utility maximization'], 0, 30),
+      q('c12ec2402', 'What is the "Steady State" in the Solow-Swan growth model?', ['A long-run equilibrium state where capital-per-worker (k) and output-per-worker (y) remain constant because net investment exactly equals capital depreciation and dilution from population growth', 'A state of permanent economic depression', 'Zero population growth', 'Infinite economic growth without capital'], 0, 30),
+      q('c12ec2403', 'According to the Solow model, what is the impact of a higher savings rate (s) on an economy’s steady-state output per worker?', ['Raises the steady-state level of capital and output per worker, but does not alter the long-term steady-state rate of technological growth', 'Reduces output to zero', 'Causes runaway hyperinflation', 'Has zero impact on output'], 0, 30),
+      q('c12ec2404', 'What is the "Golden Rule Level of Capital Accumulation" in the Solow model?', ['The steady-state capital stock that maximizes steady-state consumption per worker (where the marginal product of capital equals depreciation plus population growth rate)', 'The capital level that maximizes total savings', 'The tax rate that maximizes government revenue', 'The interest rate set by central banks'], 0, 30),
+      q('c12ec2405', 'In the basic Solow-Swan model without technological change, what happens to long-term per capita economic growth due to diminishing marginal returns to capital?', ['Per capita growth eventually approaches zero in the steady state (exhausting catch-up growth)', 'Per capita growth accelerates infinitely', 'Per capita output drops to negative values', 'Capital depreciation ceases'], 0, 30),
+      q('c12ec2406', 'What is "Endogenous Growth Theory" (New Growth Theory) developed by Paul Romer and Robert Lucas?', ['Models economic growth as endogenous (arising from within the system) driven by investments in human capital, knowledge spill-overs, and R&D innovation that overcome diminishing returns', 'Assumes technological progress is an exogenous external shock', 'Rejects investment in education', 'Claims capital accumulation is useless'], 0, 30),
+      q('c12ec2407', 'Why are ideas and technological knowledge classified as "non-rival goods" in endogenous growth economics?', ['Use of an idea or formula by one person or firm does not prevent others from using it simultaneously', 'Ideas cannot be patented', 'Ideas cost nothing to research', 'Ideas are physical machinery'], 0, 30),
+      q('c12ec2408', 'What is "Human Capital" formation and its economic significance?', ['The stock of knowledge, skills, health, and education embodied in workers, which drives labor productivity and endogenous innovation', 'Physical factory machinery and assembly lines', 'Financial bank accounts', 'Government infrastructure bonds'], 0, 30),
+      q('c12ec2409', 'What is "Conditional Convergence" predicted by neoclassical growth theory?', ['Poorer countries tend to grow faster per capita than richer countries if they share similar structural characteristics (savings rates, population growth, technology)', 'All countries reach identical GDP simultaneously', 'Rich countries always get poorer', 'Growth rates are completely random'], 0, 30),
+      q('c12ec2410', 'What is Joseph Schumpeter’s concept of "Creative Destruction" in economic growth?', ['The incessant gale of industrial innovation that continuously revolutionizes the economic structure from within, destroying old obsolete firms and creating new ones', 'The destruction of factories during wartime wars', 'Monopoly price-fixing', 'A government tax on corporate profits'], 0, 30),
+    ],
+  },
+
+  // 15. History 23
+  {
+    id: 'c12-hist-23',
+    title: 'Global Geopolitics Since 1945: UN Security Council, Regional Blocs & Diplomacy',
+    grade: 12,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c12hi2301', 'What is the primary responsibility of the United Nations Security Council (UNSC) under the UN Charter?', ['Maintenance of international peace and security, with the authority to issue binding resolutions and authorize sanctions or military interventions', 'Providing microfinance loans to farmers', 'Writing international copyright laws', 'Regulating global postal mail delivery'], 0, 30),
+      q('c12hi2302', 'Who are the five permanent members (P5) of the United Nations Security Council, each holding veto power?', ['United States, United Kingdom, France, Russia, and China', 'United States, Germany, Japan, India, and Brazil', 'Britain, Canada, Australia, South Africa, and New Zealand', 'China, Russia, India, Pakistan, and Japan'], 0, 30),
+      q('c12hi2303', 'What is the "veto power" held by each of the P5 members in the UN Security Council?', ['The constitutional power to defeat any substantive draft resolution with a single negative vote, regardless of majority support', 'The power to dissolve the General Assembly', 'The power to print global currency', 'The power to rewrite the UN Charter alone'], 0, 30),
+      q('c12hi2304', 'What was the European Union (EU) originally founded as in 1951 (Treaty of Paris) before evolving into a political and economic union?', ['European Coal and Steel Community (ECSC)', 'North Atlantic Treaty Organization (NATO)', 'Warsaw Pact', 'Benelux Customs Union'], 0, 30),
+      q('c12hi2305', 'What landmark 1992 treaty established the European Union officially and paved the way for the creation of the single Euro currency?', ['Maastricht Treaty', 'Treaty of Rome', 'Lisbon Treaty', 'Schengen Agreement'], 0, 30),
+      q('c12hi2306', 'What is the Association of Southeast Asian Nations (ASEAN), founded in 1967?', ['A regional intergovernmental organization promoting economic, political, and security cooperation among Southeast Asian nations', 'A military defense pact against Europe', 'A single currency monetary union', 'A free trade zone in South America'], 0, 30),
+      q('c12hi2307', 'What is the African Union (AU), established in 2002 to succeed the Organization of African Unity (OAU)?', ['A continental union promoting socioeconomic integration, democracy, human rights, and conflict resolution across African states', 'A military alliance of North African monarchies', 'A European colonial administrative office', 'A commercial shipping cartel'], 0, 30),
+      q('c12hi2308', 'What is "Multilateralism" in international relations and diplomacy?', ['Diplomacy and policy coordination conducted collaboratively by multiple nations working through international institutions and treaties', 'Unilateral military intervention by a superpower', 'Bilateral secret trade deals between two countries', 'Isolationist withdrawal from global affairs'], 0, 30),
+      q('c12hi2309', 'What is "Soft Power" (a term coined by Joseph Nye)?', ['The ability of a nation to persuade and attract others through culture, political values, and foreign policies rather than coercion or military force', 'Military missile defense systems', 'Economic trade embargoes', 'Naval blockade maneuvers'], 0, 30),
+      q('c12hi2310', 'What is "Hard Power" in geopolitics?', ['Coercive military might and economic sanctions used to compel or influence other states', 'Cultural diplomacy and educational exchanges', 'Moral persuasion and public speaking', 'International sports competitions'], 0, 30),
+    ],
+  },
+
+  // 16. History 24
+  {
+    id: 'c12-hist-24',
+    title: 'International Humanitarian Law: Geneva Conventions & War Crimes Tribunals',
+    grade: 12,
+    subject: 'History',
+    isBuiltIn: true,
+    questions: [
+      q('c12hi2401', 'What are the Geneva Conventions of 1949 foundational to?', ['International Humanitarian Law (IHL), establishing legal protections and humane treatment for wounded soldiers, prisoners of war, and civilians during armed conflict', 'International maritime shipping lanes', 'Global intellectual property patents', 'Commercial diplomatic immunity treaties'], 0, 30),
+      q('c12hi2402', 'How many core Geneva Conventions make up the foundational 1949 treaties governing wartime humanitarian protections?', ['Four Conventions', 'Two Conventions', 'Seven Conventions', 'Ten Conventions'], 0, 30),
+      q('c12hi2403', 'What does "Common Article 3" shared across all four 1949 Geneva Conventions apply to?', ['Non-international (internal) armed conflicts, guaranteeing basic humane treatment, prohibition of torture, and fair trial for all combatants and civilians', 'International naval warfare only', 'Peaceful trade disputes between neutral nations', 'Commercial maritime salvage rights'], 0, 30),
+      q('c12hi2404', 'What is the role of the International Committee of the Red Cross (ICRC) under international humanitarian law?', ['An impartial, neutral humanitarian organization mandated to protect victims of armed conflict and visit prisoners of war', 'A military command center for UN peacekeeping troops', 'A court that prosecutes war criminals', 'An international arms manufacturing agency'], 0, 30),
+      q('c12hi2405', 'What is a "War Crime" under international criminal law?', ['A serious violation of the laws and customs of war (IHL) during armed conflict, such as targeting civilians or torture of prisoners', 'Any political disagreement between diplomats', 'Failing to pay international trade tariffs', 'Declaring war without parliamentary consent'], 0, 30),
+      q('c12hi2406', 'What is the International Criminal Court (ICC) established by the 1998 Rome Statute?', ['A permanent international tribunal located in The Hague that prosecutes individuals for genocide, crimes against humanity, war crimes, and the crime of aggression', 'A court settling boundary disputes between sovereign states', 'A UN trade dispute arbitration panel', 'A municipal appellate court for Europe'], 0, 30),
+      q('c12hi2407', 'What is the principle of "Command Responsibility" (Superior Responsibility) in war crimes jurisprudence?', ['Military commanders and civilian superiors can be held criminally responsible for war crimes committed by subordinates if they knew or should have known and failed to prevent or punish them', 'Commanders are immune from all legal liability', 'Soldiers are solely responsible for all military orders', 'Heads of state cannot be tried in court'], 0, 30),
+      q('c12hi2408', 'What ad-hoc international tribunals were established by the UN Security Council in the 1990s to prosecute atrocities committed during regional conflicts?', ['ICTY (International Criminal Tribunal for the former Yugoslavia) and ICTR (for Rwanda)', 'Nuremberg and Tokyo Tribunals', 'Tokyo and Manila Commissions', 'Geneva Peace Arbitration Board'], 0, 30),
+      q('c12hi2409', 'What is the "Principle of Distinction" in international humanitarian law?', ['Belligerents must at all times distinguish between civilian populations/objects and military objectives, directing attacks solely against military targets', 'Combatants must wear identical uniforms', 'Civilians must carry weapons for self-defense', 'Battles must be fought only at night'], 0, 30),
+      q('c12hi2410', 'What is the prohibition of "Perpety of Indiscriminate Attacks" (Proportionality principle in IHL)?', ['Attacks are prohibited if they may be expected to cause incidental loss of civilian life or injury excessive in relation to the concrete and direct military advantage anticipated', 'All military attacks require 100% precision', 'Proportionality applies only to economic sanctions', 'Military force must equal enemy force exactly'], 0, 30),
+    ],
+  },
+
+  // 17. Geography 23
+  {
+    id: 'c12-geo-23',
+    title: 'Geomorphology: Fluvial Terraces, Karst Topography & Glacial Landforms',
+    grade: 12,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c12ge2301', 'What is "Karst Topography" and how is it formed?', ['A landscape shaped by the dissolution of soluble bedrock such as limestone, dolomite, or gypsum, characterized by sinkholes, caves, sinking streams, and tower karst', 'Landscapes carved by glacial ice sheets', 'Volcanic lava flow plateaus', 'Windblown sand desert dunes'], 0, 30),
+      q('c12ge2302', 'What are "stalactites" and "stalagmites" found inside limestone caves?', ['Stalactites hang from cave ceilings; stalagmites grow upward from cave floors, formed by calcium carbonate precipitation from dripping water', 'Stalactites are ice crystals; stalagmites are volcanic lava', 'Stalactites grow upward; stalagmites hang down', 'Both are underground tree roots'], 0, 30),
+      q('c12ge2303', 'What is a "sinkhole" (doline) in karst geomorphology?', ['A depression or hole in the ground caused by the collapse of a limestone cave roof or subsurface dissolution of soluble rock', 'A volcanic crater lake', 'An artificial water reservoir', 'A wind deflation hollow in deserts'], 0, 30),
+      q('c12ge2304', 'What is a "U-shaped valley" (glacial trough)?', ['A steep-sided, flat-bottomed valley carved by the erosive passage of a massive alpine glacier', 'A V-shaped valley carved by rushing rivers', 'A tectonic rift valley fault', 'A coastal marine estuary'], 0, 30),
+      q('c12ge2305', 'What is a "moraine" in glacial geomorphology?', ['An accumulation of unsorted glacial till (rock debris, boulders, gravel) deposited by moving or retreating glacial ice', 'A flat river delta deposit', 'A windblown loess plateau', 'A sand spit along marine coasts'], 0, 30),
+      q('c12ge2306', 'What is a "drumlin"?', ['An elongated, teardrop-shaped hill of glacial till formed under moving ice sheets with its steeper end facing the direction from which the ice advanced', 'A circular limestone sinkhole', 'A sharp mountain peak horn', 'A deep glacial lake basin'], 0, 30),
+      q('c12ge2307', 'What is a "fjord"?', ['A long, deep, narrow U-shaped glacial valley flooded by the sea, formed when glaciers carve below sea level', 'A coral atoll in the tropical ocean', 'A coastal sand dune spit', 'An inland freshwater lake'], 0, 30),
+      q('c12ge2308', 'What is a "cirque" (corrie)?', ['A bowl-shaped, steep-walled amphitheater depression eroded into a mountain headwall by the accumulation center of an alpine glacier', 'A flat river floodplain', 'A coastal wave-cut platform', 'A desert salt flat'], 0, 30),
+      q('c12ge2309', 'What is an "erratic" in glacial geology?', ['An oversized boulder transported and deposited by a glacier far from its native bedrock source, differing from local bedrock geology', 'A volcanic pumice stone', 'A limestone stalactite fragment', 'A wind-polished yardang'], 0, 30),
+      q('c12ge2310', 'What is "glacial plucking" (quarrying)?', ['An erosional process where moving glacier ice freezes onto fractured bedrock blocks, ripping them loose and incorporating them into the basal ice', 'Melting ice water flowing into rivers', 'Wind erosion of moraines', 'Chemical dissolution of limestone'], 0, 30),
+    ],
+  },
+
+  // 18. Geography 24
+  {
+    id: 'c12-geo-24',
+    title: 'Economic Geography: Energy Resources, Manufacturing Belts & Global Supply Chains',
+    grade: 12,
+    subject: 'Geography',
+    isBuiltIn: true,
+    questions: [
+      q('c12ge2401', 'What is the distinction between "primary energy sources" and "secondary energy sources"?', ['Primary sources are raw natural fuels (coal, crude oil, natural gas, uranium, solar); secondary sources are converted forms like electricity and refined gasoline', 'Primary sources are renewable; secondary are fossil fuels', 'Primary sources are used in homes; secondary in factories', 'There is zero difference'], 0, 30),
+      q('c12ge2402', 'What is Alfred Weber’s "Least Cost Theory" of industrial location?', ['Industrial location is determined by minimizing three core costs: transportation costs, labor costs, and agglomeration economies', 'Factories must be built inside capital cities', 'Industry location depends solely on water supply', 'Transport costs are ignored in modern manufacturing'], 0, 30),
+      q('c12ge2403', 'What is the difference between "weight-losing" (material-oriented) and "weight-gaining" (market-oriented) manufacturing industries?', ['Weight-losing industries (e.g., steel, copper smelting) locate near raw material sources to reduce bulk freight costs; weight-gaining industries (e.g., beverage bottling, assembly) locate near consumer markets', 'Weight-losing industries locate inside big cities', 'Weight-gaining industries require zero transport', 'Both locate at random points'], 0, 30),
+      q('c12ge2404', 'What are "agglomeration economies" in economic geography?', ['Cost savings and competitive advantages that firms enjoy by clustering together in close geographic proximity (e.g., Silicon Valley tech hub, Detroit automotive belt)', 'Tax penalties for locating in cities', 'Higher transport costs from rural factories', 'Isolation of remote manufacturing plants'], 0, 30),
+      q('c12ge2405', 'What is a "global supply chain" (global value chain)?', ['The international network of organizations, transportation, manufacturing, and distribution steps involved in producing and delivering a product worldwide', 'A local delivery truck route', 'A domestic warehouse inventory list', 'A shipping contract between two neighbors'], 0, 30),
+      q('c12ge2406', 'What is "just-in-time" (JIT) manufacturing and inventory management?', ['An inventory strategy where materials and components are received and manufactured only as they are needed in the production process, minimizing warehousing costs', 'Storing 10 years of spare parts in warehouses', 'Manufacturing goods without blueprints', 'Shipping products by slow cargo ships'], 0, 30),
+      q('c12ge2407', 'What is "deindustrialization" in advanced economies?', ['The long-term relative decline of manufacturing employment and industrial output accompanied by growth of the service and knowledge economy', 'The rapid expansion of steel mills', 'The building of new automobile factories', 'Zero economic activity'], 0, 30),
+      q('c12ge2408', 'What are "Special Economic Zones" (SEZs) utilized effectively in nations like China?', ['Designated geographic areas offering special tax incentives, duty-free imports, and flexible regulations to attract foreign direct investment (FDI) and export manufacturing', 'Protected national parks for wildlife', 'Military restricted border zones', 'Agricultural collective farms'], 0, 30),
+      q('c12ge2409', 'What is "peak oil"?', ['The hypothetical point in time when the maximum global rate of petroleum extraction is reached, after which production enters terminal decline', 'The highest price of gasoline in history', 'The total volume of oil in oceans', 'The discovery of a new oil field'], 0, 30),
+      q('c12ge2410', 'Why is the transition toward "critical minerals" (e.g., lithium, cobalt, rare earth elements) reshaping modern economic geography?', ['These minerals are indispensable for manufacturing electric vehicle batteries, wind turbines, and renewable energy storage, sparking geopolitical competition for supply', 'They are used to manufacture plastic toys', 'They replace all steel in construction', 'They generate nuclear power directly'], 0, 30),
+    ],
+  },
+
+  // 19. Islamic Studies 23
+  {
+    id: 'c12-isl-23',
+    title: 'Objectives of Shariah (Maqasid al-Shariah) & Public Welfare Ethics',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12is2301', 'What are the *Maqasid al-Shariah* (Objectives and Higher Purposes of Islamic Law) formulated by classical scholars like Al-Shatibi?', ['The foundational underlying public welfare goals and purposes that Islamic law seeks to safeguard and promote for humanity', 'Detailed procedural rules of prayer', 'Arabic grammar declension rules', 'Royal tax collection decrees'], 0, 30),
+      q('c12is2302', 'What are the five classical core necessities (*Al-Daruriyyat al-Khamsah*) protected by the objectives of Shariah?', ['Preservation of Faith (*Din*), Life (*Nafs*), Intellect (*Aql*), Lineage/Family (*Nasl*), and Wealth (*Mal*); some scholars add Honor (*Ird* or *Hurriyyah* as sixth)', 'Agriculture, Shipping, Trade, Banking, and Defense', 'Prayer, Fasting, Pilgrimage, Charity, and Monasticism', 'Language, Architecture, Poetry, Music, and Astronomy'], 0, 30),
+      q('c12is2303', 'How does the preservation of Life (*Hifz al-Nafs*) manifest across Islamic ethics and law?', ['Mandates strict prohibitions against murder, suicide, and unjust harm while enjoining life-saving healthcare, public safety, and famine relief', 'Permits capital punishment without trial', 'Forbids all medical surgeries', 'Requires military service for all citizens'], 0, 30),
+      q('c12is2304', 'How does the preservation of Intellect (*Hifz al-Aql*) manifest in Shariah rulings?', ['Prohibits intoxicants, narcotics, and mind-altering substances that cloud reasoning, while mandating education, freedom of thought, and scientific inquiry', 'Bans all book printing', 'Requires blind obedience to rulers', 'Forbids studying mathematics'], 0, 30),
+      q('c12is2305', 'What is the distinction between *Daruriyyat* (Necessities), *Hajiyyat* (Needs/Conveniences), and *Tahsiniyat* (Enhancements/Refinements) in Maqasid theory?', ['Daruriyyat are indispensable for survival and faith; Hajiyyat remove hardship; Tahsiniyat promote moral excellence, ethics, and refinement', 'All three categories carry identical legal weight', 'Daruriyyat are optional; Tahsiniyat are mandatory', 'There is zero distinction'], 0, 30),
+      q('c12is2306', 'How does the Maqasid approach guide contemporary Islamic jurists when addressing unprecedented modern dilemmas (e.g., biotechnology or digital privacy)?', ['Evaluates whether new practices protect or violate the core five necessities (*Maqasid*), deriving rulings that prioritize public welfare and human dignity (*Maslahah*)', 'Rejects all modern technology automatically', 'Relies exclusively on 8th-century tribal customs', 'Bans internet usage'], 0, 30),
+      q('c12is2307', 'What is *Maslahah* (Public Interest / Welfare) in relation to the objectives of Shariah?', ['Any ruling or action that secures public benefit, prevents harm, and fulfills the higher purposes (*Maqasid*) of divine law', 'Personal selfish desires', 'State tax revenue collection', 'Tribal pride and revenge'], 0, 30),
+      q('c12is2308', 'What is the relationship between textual rulings (*Nusus*) and the higher objectives (*Maqasid*) in advanced Fiqh?', ['Texts and objectives work in profound harmony; specific rulings are interpreted in light of overarching objectives like justice, mercy, and ease', 'Objectives override all textual commandments', 'Texts are literal and ignore objectives entirely', 'Objectives apply only to non-Muslims'], 0, 30),
+      q('c12is2309', 'How does the preservation of Wealth (*Hifz al-Mal*) shape Islamic economic and property ethics?', ['Protects private property rights, prohibits theft, fraud, usury (*Riba*), and unfair exploitation while mandating Zakat and transparent commerce', 'Abolishes all private property ownership', 'Mandates state monopolies on all goods', 'Permits financial scams'], 0, 30),
+      q('c12is2310', 'What did Imam Al-Shatibi emphasize regarding the ultimate intent of the Lawgiver (Allah) in revealing Shariah?', ['To secure the well-being and welfare (*Maslahah*) of human beings in both this world and the Hereafter, freeing them from hardship and oppression', 'To test humans with impossible burdens', 'To establish a global empire of conquest', 'To restrict all human happiness'], 0, 30),
+    ],
+  },
+
+  // 20. Islamic Studies 24
+  {
+    id: 'c12-isl-24',
+    title: 'Islamic Bioethics: Organ Transplants, Genetic Engineering & Medical Ethics',
+    grade: 12,
+    subject: 'General Knowledge',
+    isBuiltIn: true,
+    questions: [
+      q('c12is2401', 'What is the consensus ruling of contemporary Islamic scholarly councils (e.g., Fiqh Academy) regarding organ donation and transplantation?', ['Permissible and lauded as an act of immense charity (*Sadaqah Jariyah*) to save human life, provided donor consent is clear and no commercial sale occurs', 'Strictly forbidden (*Haram*) under all circumstances', 'Mandatory for all citizens upon turning 18', 'Permissible only between family members'], 0, 30),
+      q('c12is2402', 'What ethical conditions must be met for a deceased person’s organ donation to be valid in Islamic medical jurisprudence?', ['Absolute verification of brain death/irreversible cessation of life, explicit consent of the donor (or family), and total absence of financial purchase/sale of organs', 'Permission from local tribal leaders', 'Consent of police authorities only', 'Performance of ritual burial first'], 0, 30),
+      q('c12is2403', 'What is the Islamic ethical stance on therapeutic cloning and genetic engineering for curing hereditary diseases?', ['Permissible for therapeutic healing and disease eradication (protecting *Hifz al-Nafs*), but strictly forbidden for reproductive human cloning', 'Banned as absolute heresy', 'Mandatory for all children', 'Permissible for cloning livestock only'], 0, 30),
+      q('c12is2404', 'How does Islamic medical ethics view In-Vitro Fertilization (IVF) and assisted reproductive technologies (ART) for married couples?', ['Permissible (*Halal*) provided the sperm and egg come strictly from the legal husband and wife during the active marriage contract, with no third-party donors or surrogates', 'Strictly forbidden under all medical conditions', 'Mandatory for infertile couples', 'Permissible with anonymous sperm donors'], 0, 30),
+      q('c12is2405', 'What is the Islamic ethical stance on abortion in the case of a pregnancy that severely threatens the mother’s life (*Dharurah*)?', ['Permitted under the principle of lesser of two evils to save the mother’s life, since the mother is the established root and the fetus is the branch', 'Forbidden even if the mother will die', 'Permitted up to the 9th month for any reason', 'Left to hospital insurance companies'], 0, 30),
+      q('c12is2406', 'What is the ethical ruling regarding euthanasia (mercy killing) and assisted suicide in Islamic medical jurisprudence?', ['Strictly forbidden (*Haram*); human life is sacred and created by Allah, and hastening death violates the sanctity of life (Quran 5:32: "Whoever kills a soul... it is as if he had slain mankind entirely")', 'Permitted for elderly patients', 'Encouraged during incurable terminal illness', 'Left to family voting'], 0, 30),
+      q('c12is2407', 'What is the Islamic medical definition of death (*Wafat*) determining when life support may be withdrawn?', ['Irreversible cessation of all brain function (brain death) or irreversible cessation of cardiopulmonary respiration', 'When a patient falls asleep', 'When heart stops for 10 seconds', 'When family members sign discharge forms'], 0, 30),
+      q('c12is2408', 'What is the Islamic ethical position on palliative care and pain management for terminally ill patients?', ['Highly encouraged and obligatory upon physicians to alleviate suffering and pain, as long as medication dosages do not intentionally accelerate death (euthanasia)', 'Pain relief is forbidden as interference with divine trials', 'Patients must endure pain without medicine', 'Hospice care is discouraged'], 0, 30),
+      q('c12is2409', 'What did Prophet Muhammad (PBUH) teach regarding seeking medical treatment and cures for illnesses?', ['"O servants of Allah, seek medical treatment, for Allah has not created any disease without creating a cure for it, except old age"', 'Medicine is useless against divine decree', 'Only prayer replaces hospital visits', 'Herbal remedies are forbidden'], 0, 30),
+      q('c12is2410', 'How does the overarching objective of preserving human life (*Hifz al-Nafs*) guide all Islamic bioethical decisions?', ['Every medical intervention must prioritize saving life, restoring health, alleviating suffering, and upholding human dignity, balancing risk versus therapeutic benefit', 'Medical doctors have absolute unchecked authority', 'Patients have zero say in medical treatment', 'Cost of treatment is the sole ethical factor'], 0, 30),
+    ],
+  },
+];
+
+export const READY_QUIZZES: Quiz[] = [...BASE_QUIZZES, ...SENIOR_QUIZZES, ...SENIOR_QUIZZES_2, ...SENIOR_QUIZZES_3, ...SENIOR_QUIZZES_4, ...SENIOR_QUIZZES_5, ...SENIOR_QUIZZES_6, ...SENIOR_QUIZZES_7, ...SENIOR_QUIZZES_8, ...SENIOR_QUIZZES_9, ...SENIOR_QUIZZES_10, ...SENIOR_QUIZZES_11, ...SENIOR_QUIZZES_12];
